@@ -23,6 +23,7 @@ import Search from '@/types/Search';
 import { getDubbedSearchList } from '@/functions/search';
 import { MonsterInfoContext, MonsterInfos } from '@/context/monsterInfo';
 import { games } from '@/functions/games';
+import { proxyImages } from '@/functions/images';
 import { Families } from '@/types/Monster';
 import useTranslate from '@/hooks/useTranslate';
 
@@ -160,7 +161,7 @@ const PageBuild: React.FC<Props> = ({ images = {}, search, monsterInfos = {} }) 
 
 export const getStaticProps: GetStaticProps = async () => {
 	try {
-		const images = require('../json/monstersImages.json');
+		const images = proxyImages(require('../json/monstersImages.json'));
 		const translatedMonsters = require('../json/monsterTranslations.json');
 		const searchList: string[] = Object.keys(images);
 		const search: Search = getDubbedSearchList(searchList, translatedMonsters);

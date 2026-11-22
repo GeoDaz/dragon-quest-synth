@@ -45,7 +45,10 @@ const Layout: React.FC<Props> = ({
 		locale == 'fr' ? `${SITE_URL}/fr${page == '/' ? '' : page}` : `${SITE_URL}${page}`;
 	const url = localeUrl(router.locale);
 	const indexable = router.pathname != '/404';
-	const image = /^https?:/.test(metaimg) ? metaimg : `${SITE_URL}/images/${metaimg}`;
+	const image =
+		/^https?:/.test(metaimg) ? metaimg
+		: metaimg.startsWith('/') ? `${SITE_URL}${metaimg}`
+		: `${SITE_URL}/images/${metaimg}`;
 	const description = metadescription || DEFAULT_DESCRIPTION;
 	const breadcrumbJsonLd = breadcrumb && {
 		'@context': 'https://schema.org',

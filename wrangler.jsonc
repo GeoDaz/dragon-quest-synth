@@ -8,6 +8,12 @@
 		"directory": ".open-next/assets",
 		"binding": "ASSETS"
 	},
+	"r2_buckets": [
+		{
+			"binding": "MONSTER_IMAGES",
+			"bucket_name": "dragon-quest-synth-images"
+		}
+	],
 	"routes": [
 		{ "pattern": "dragon-quest-synth.com", "custom_domain": true },
 		{ "pattern": "www.dragon-quest-synth.com", "custom_domain": true }

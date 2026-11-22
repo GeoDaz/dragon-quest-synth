@@ -15,10 +15,19 @@ export const familiesImageNames = (families: Families): string[] => {
 	return Array.from(names);
 };
 
+export const imageSrc = (url: string): string =>
+	url.startsWith('https://') ? `/api/image/${url.slice('https://'.length)}` : url;
+
+export const proxyImages = (images: StringObject): StringObject => {
+	const proxied: StringObject = {};
+	for (const [name, url] of Object.entries(images)) proxied[name] = imageSrc(url);
+	return proxied;
+};
+
 export const pickImages = (images: StringObject, names: Iterable<string>): StringObject => {
 	const picked: StringObject = {};
 	for (const name of Array.from(names)) {
-		if (images[name]) picked[name] = images[name];
+		if (images[name]) picked[name] = imageSrc(images[name]);
 	}
 	return picked;
 };
