@@ -22,6 +22,7 @@
 		"eslint": "^9.39.5",
 		"eslint-config-next": "^16.4.6",
 		"jsdom": "^22.1.0",
+		"oxfmt": "0.80.0",
 		"sharp": "^0.35.4",
 		"web-vitals": "^2.1.4",
 		"wrangler": "^4.156.0"
@@ -32,6 +33,8 @@
 		"prebuild": "node scripts/generateSitemap.js",
 		"build": "next build --webpack",
 		"daemon": "next start",
+		"format": "oxfmt",
+		"format:check": "oxfmt --check",
 		"preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
 		"deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
 		"upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
