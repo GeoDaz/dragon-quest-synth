@@ -132,9 +132,9 @@ const MonsterFinder: React.FC<Props> = ({
 			}
 		} else if (visible > 0) {
 			setSelection(
-				e.key === 'ArrowDown' ?
-					(selection + 1) % visible
-				:	(selection - 1 + visible) % visible
+				e.key === 'ArrowDown'
+					? (selection + 1) % visible
+					: (selection - 1 + visible) % visible
 			);
 		}
 	};
@@ -230,10 +230,14 @@ const MonsterFinderItem: React.FC<{
 					{dubName && dubName !== base && (
 						<span className="fw-normal"> / {dubName}</span>
 					)}
-					{!!variant && <span className="monster-finder-variant">{variant}</span>}
+					{!!variant && (
+						<span className="monster-finder-variant">{variant}</span>
+					)}
 				</span>
 				{details.length > 0 && (
-					<small className="monster-finder-details">{details.join(' · ')}</small>
+					<small className="monster-finder-details">
+						{details.join(' · ')}
+					</small>
 				)}
 			</span>
 		</button>

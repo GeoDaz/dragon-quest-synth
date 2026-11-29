@@ -31,7 +31,8 @@ const gameFiles = game =>
 		.readdirSync(JSON_DIR)
 		.filter(
 			file =>
-				file == `${game}.json` || new RegExp(`^${game}[A-Z]\\w*\\.json$`).test(file)
+				file == `${game}.json` ||
+				new RegExp(`^${game}[A-Z]\\w*\\.json$`).test(file)
 		)
 		.map(file => path.join(JSON_DIR, file));
 
@@ -56,7 +57,9 @@ const monsterSlug = name =>
 		.replace(/^-|-$/g, '');
 
 const monsterSlugs = game => {
-	const families = JSON.parse(fs.readFileSync(path.join(JSON_DIR, `${game}.json`), 'utf8'));
+	const families = JSON.parse(
+		fs.readFileSync(path.join(JSON_DIR, `${game}.json`), 'utf8')
+	);
 	const names = Object.values(families).flatMap(ranks =>
 		Object.values(ranks).flatMap(monsters => monsters.map(monster => monster.name))
 	);
@@ -65,7 +68,10 @@ const monsterSlugs = game => {
 
 const hasAreas = game => {
 	const file = path.join(JSON_DIR, `${game}Spawns.json`);
-	return fs.existsSync(file) && Object.keys(JSON.parse(fs.readFileSync(file, 'utf8'))).length > 0;
+	return (
+		fs.existsSync(file) &&
+		Object.keys(JSON.parse(fs.readFileSync(file, 'utf8'))).length > 0
+	);
 };
 
 const games = Object.values(

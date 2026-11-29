@@ -219,7 +219,11 @@ const LineRow: React.FC<RowProps> = ({ column, x, y }) => {
 					>
 						<Icon name="plus-lg" />
 					</Button>
-					<Button variant="danger" title={translateUI('remove column')} onClick={handleRemove}>
+					<Button
+						variant="danger"
+						title={translateUI('remove column')}
+						onClick={handleRemove}
+					>
 						<Icon name="trash3-fill" />
 					</Button>
 				</>

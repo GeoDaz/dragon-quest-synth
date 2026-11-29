@@ -39,11 +39,17 @@ export default function App({ Component, pageProps }: AppProps) {
 				<Header />
 				<LanguageRedirect />
 				<GameContext.Provider value={pageProps.game?.key}>
-					{loading ?
+					{loading ? (
 						<div className="spinner-wrapper text-center mt-5 mb-5">
-							<Spinner animation="border" className="xl" variant="primary" />
+							<Spinner
+								animation="border"
+								className="xl"
+								variant="primary"
+							/>
 						</div>
-					:	<Component {...pageProps} />}
+					) : (
+						<Component {...pageProps} />
+					)}
 				</GameContext.Provider>
 				<Donate />
 				<Footer />

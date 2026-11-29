@@ -21,7 +21,16 @@ const data = rows.filter((r, i) => i > 1 && r[2] && r[2] !== 'Name');
 const familyMap = { Devil: 'Demon', Zombie: 'Undead', Special: '???' };
 const mapFamily = name => familyMap[name] || name;
 
-const familyOrder = ['Slime', 'Dragon', 'Beast', 'Nature', 'Material', 'Demon', 'Undead', '???'];
+const familyOrder = [
+	'Slime',
+	'Dragon',
+	'Beast',
+	'Nature',
+	'Material',
+	'Demon',
+	'Undead',
+	'???',
+];
 const rankOrder = ['F', 'E', 'D', 'C', 'B', 'A', 'S', 'SS'];
 
 // Turn one recipe component into synthesis tokens, treating families like DQMTDP.

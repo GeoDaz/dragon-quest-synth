@@ -40,7 +40,9 @@ const documentOf = html => new JSDOM(html).window.document;
 const text = node => node?.textContent.replace(/\s+/g, ' ').trim() || '';
 
 const ourNames = key => {
-	const families = JSON.parse(fs.readFileSync(path.join(JSON_DIR, `${key}.json`), 'utf8'));
+	const families = JSON.parse(
+		fs.readFileSync(path.join(JSON_DIR, `${key}.json`), 'utf8')
+	);
 	const names = Object.values(families).flatMap(ranks =>
 		Object.values(ranks).flatMap(monsters => monsters.map(monster => monster.name))
 	);
@@ -84,8 +86,8 @@ const run = async () => {
 		const list = documentOf(await fetchPage(`${SITE}/${slug}/monsters?lang=en`));
 		const links = [
 			...new Set(
-				[...list.querySelectorAll(`[data-href^="/${slug}/monsters/"]`)].map(row =>
-					row.getAttribute('data-href').split(/[?#]/)[0]
+				[...list.querySelectorAll(`[data-href^="/${slug}/monsters/"]`)].map(
+					row => row.getAttribute('data-href').split(/[?#]/)[0]
 				)
 			),
 		];
@@ -108,7 +110,8 @@ const run = async () => {
 		}
 		fs.writeFileSync(path.join(JSON_DIR, `${key}Spawns.json`), stringify(spawns));
 		console.log(`${key}: ${Object.keys(spawns).length} monsters with habitats`);
-		if (unmatched.length) console.log(`${key} unmatched:\n  ${unmatched.join('\n  ')}`);
+		if (unmatched.length)
+			console.log(`${key} unmatched:\n  ${unmatched.join('\n  ')}`);
 	}
 };
 

@@ -61,9 +61,7 @@ const orderRecipes = <T extends [string, GameTalent]>(list: T[]): T[] => {
 	const finals = list.filter(([name]) => !used.has(name));
 	const groupKey = (name: string) => name.split(' ').pop() || name;
 	const rank = ([name, talent]: T) =>
-		isBonus(talent) ? 2
-		: name.endsWith(' Virtuoso') ? 1
-		: 0;
+		isBonus(talent) ? 2 : name.endsWith(' Virtuoso') ? 1 : 0;
 	const groupStart = new Map<string, number>();
 	finals.forEach(([name], i) => {
 		if (!groupStart.has(groupKey(name))) groupStart.set(groupKey(name), i);
@@ -216,14 +214,14 @@ const TalentsPage: React.FC<Props> = ({
 				</>
 			}
 			metatitle={
-				isFr ?
-					`${translateUI('Skill sets')} – ${translateGame(game)}`
-				:	`${translateGame(game)} ${translateUI('Skill sets')}`
+				isFr
+					? `${translateUI('Skill sets')} – ${translateGame(game)}`
+					: `${translateGame(game)} ${translateUI('Skill sets')}`
 			}
 			metadescription={
-				isFr ?
-					`${translateGame(game)} : tous les talents obtenus en faisant évoluer ou en combinant des talents maxés, avec les points nécessaires et les compétences et traits qu’ils débloquent.`
-				:	`${game.title}: every skill set obtained by evolving or combining maxed skill sets, with the SP needed and the skills and traits they unlock.`
+				isFr
+					? `${translateGame(game)} : tous les talents obtenus en faisant évoluer ou en combinant des talents maxés, avec les points nécessaires et les compétences et traits qu’ils débloquent.`
+					: `${game.title}: every skill set obtained by evolving or combining maxed skill sets, with the SP needed and the skills and traits they unlock.`
 			}
 			breadcrumb={[
 				{ name: translateGame(game), path: `/game/${game.key}` },
@@ -244,9 +242,9 @@ const TalentsPage: React.FC<Props> = ({
 								game={_game}
 								currentGame={game.key}
 								href={
-									talentGames.includes(_game.key) ?
-										`/game/${_game.key}/talents`
-									:	undefined
+									talentGames.includes(_game.key)
+										? `/game/${_game.key}/talents`
+										: undefined
 								}
 							/>
 						</div>
@@ -267,9 +265,9 @@ const TalentsPage: React.FC<Props> = ({
 							!!selectedCategory && 'filter-active'
 						)}
 						title={translateUI(
-							selectedCategory ?
-								categoryLabel(selectedCategory)
-							:	'Category'
+							selectedCategory
+								? categoryLabel(selectedCategory)
+								: 'Category'
 						)}
 					>
 						{!!selectedCategory && (
@@ -300,7 +298,7 @@ const TalentsPage: React.FC<Props> = ({
 			</div>
 			<FiltersContext.Provider value={{ resetFilters, navigate }}>
 				<DetailsContext.Provider value={detailsValue}>
-					{filtered.length > 0 ?
+					{filtered.length > 0 ? (
 						categories.map(category => {
 							const list = orderRecipes(
 								filtered.filter(
@@ -322,9 +320,9 @@ const TalentsPage: React.FC<Props> = ({
 										<span className="talent-recipes-count">
 											{list.length}&nbsp;
 											{translateUI(
-												list.length > 1 ?
-													'skill sets'
-												:	'skill set'
+												list.length > 1
+													? 'skill sets'
+													: 'skill set'
 											)}
 										</span>
 									</h2>
@@ -346,7 +344,9 @@ const TalentsPage: React.FC<Props> = ({
 								</section>
 							);
 						})
-					:	<p>{translateUI('No skill set found')}.</p>}
+					) : (
+						<p>{translateUI('No skill set found')}.</p>
+					)}
 				</DetailsContext.Provider>
 			</FiltersContext.Provider>
 		</Layout>
@@ -379,9 +379,9 @@ const ELEMENTS = ['Frizz', 'Bang', 'Woosh', 'Crack', 'Sizz', 'Zap', 'Zam'];
 
 const elementsOf = (talent: string): string[] | undefined => {
 	const m = talent.match(/^(\w+) & (\w+)(?: [\w]+)?$/);
-	return m && ELEMENTS.includes(m[1]) && ELEMENTS.includes(m[2]) ?
-			[m[1], m[2]]
-		:	undefined;
+	return m && ELEMENTS.includes(m[1]) && ELEMENTS.includes(m[2])
+		? [m[1], m[2]]
+		: undefined;
 };
 
 const elementRule = (from: string[][]) => {
@@ -504,9 +504,9 @@ const TalentRecipe = ({
 					<>
 						<span className="talent-recipe-or">
 							{translateUI(
-								rule.min == rule.max ?
-									'{min} among the following'
-								:	'{min} to {max} among the following'
+								rule.min == rule.max
+									? '{min} among the following'
+									: '{min} to {max} among the following'
 							)
 								.replace('{min}', String(rule.min))
 								.replace('{max}', String(rule.max))}

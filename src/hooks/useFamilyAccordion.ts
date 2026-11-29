@@ -1,6 +1,14 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import {
+	useCallback,
+	useEffect,
+	useLayoutEffect,
+	useMemo,
+	useRef,
+	useState,
+} from 'react';
 
-const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
+const useIsomorphicLayoutEffect =
+	typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 type Pivot = { family: string; top: number };
 
@@ -10,9 +18,11 @@ const useFamilyAccordion = (families: string[]) => {
 		() => ({ signature, family: families[0] ?? null })
 	);
 	const open =
-		families.length === 1 ? families[0]
-		: state.signature === signature ? state.family
-		: (families[0] ?? null);
+		families.length === 1
+			? families[0]
+			: state.signature === signature
+				? state.family
+				: (families[0] ?? null);
 
 	const headersRef = useRef<Map<string, HTMLElement>>(new Map());
 	const familiesRef = useRef(families);

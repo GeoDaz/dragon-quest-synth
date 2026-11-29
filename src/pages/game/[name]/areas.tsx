@@ -124,16 +124,27 @@ const AreaBlock = ({ area, game }: { area: GameArea; game: string }) => {
 			<ul className="monster-tiles">
 				{area.monsters.map(({ name, spawn, version }, i) => (
 					<li key={`${name}-${i}`}>
-						<Link href={monsterPath(game, name)} className="monster-tile-link">
+						<Link
+							href={monsterPath(game, name)}
+							className="monster-tile-link"
+						>
 							<span className="into-tile line-point pictured">
-								<MonsterImg name={name} small title={translateMonster(name)} />
+								<MonsterImg
+									name={name}
+									small
+									title={translateMonster(name)}
+								/>
 							</span>
 							<span className="monster-tile-name">
-									{translateMonster(name)}
-									{version && <span className="monster-version"> ({version})</span>}
-								</span>
+								{translateMonster(name)}
+								{version && (
+									<span className="monster-version"> ({version})</span>
+								)}
+							</span>
 						</Link>
-						{(!!spawn.time || !!spawn.seasons?.length || !!spawn.weathers?.length) && (
+						{(!!spawn.time ||
+							!!spawn.seasons?.length ||
+							!!spawn.weathers?.length) && (
 							<span className="area-conditions">
 								{!!spawn.time && (
 									<Icon

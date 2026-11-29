@@ -33,9 +33,7 @@ const Boss = ({ boss }: { boss: BossInterface }) => {
 			<span className={makeClassName('badge', badgeColor(boss.role))}>
 				{translateUI(boss.role)}
 			</span>
-			{!!boss.note && (
-				<div className="small text-muted mt-1">{boss.note}</div>
-			)}
+			{!!boss.note && <div className="small text-muted mt-1">{boss.note}</div>}
 		</div>
 	);
 };

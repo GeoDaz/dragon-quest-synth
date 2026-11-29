@@ -44,10 +44,11 @@ export const parseRecipe = (list: string[]): Parent[] => {
 	return list
 		.filter(token => !isCondition(token))
 		.map(token =>
-			token == LOWER ? { lower: true, plus }
-			: token.includes('Family') ?
-				{ family: token.replace(' Family', ''), rank, plus }
-			:	{ name: token, plus }
+			token == LOWER
+				? { lower: true, plus }
+				: token.includes('Family')
+					? { family: token.replace(' Family', ''), rank, plus }
+					: { name: token, plus }
 		);
 };
 
@@ -108,9 +109,13 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 						<MonsterImg name={monster.name} title={displayName} />
 					</div>
 					<span className="monster-name">
-						{game ?
-							<Link href={monsterPath(game, monster.name)}>{displayName}</Link>
-						:	displayName}
+						{game ? (
+							<Link href={monsterPath(game, monster.name)}>
+								{displayName}
+							</Link>
+						) : (
+							displayName
+						)}
 						{monster.version && (
 							<span className="monster-version">({monster.version})</span>
 						)}
@@ -195,7 +200,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 					{/* </div> */}
 				</div>
 				{open &&
-					(hasDetails ?
+					(hasDetails ? (
 						<MonsterDetailsModal
 							monster={monster}
 							details={details[monster.name]}
@@ -205,11 +210,13 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 							open
 							handleClose={() => setOpen(false)}
 						/>
-					:	<MonsterImgModal
+					) : (
+						<MonsterImgModal
 							name={monster.name}
 							open
 							handleClose={() => setOpen(false)}
-						/>)}
+						/>
+					))}
 			</td>
 			<td className="cell-family">
 				<div className="family-icons">
@@ -225,13 +232,15 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 			</td>
 			{hasSkills && (
 				<td className="cell-skill">
-					{skills.length ?
+					{skills.length ? (
 						skills.map(skill => (
 							<div key={skill}>
 								<Talent name={skill} />
 							</div>
 						))
-					:	<span className="cell-empty">&mdash;</span>}
+					) : (
+						<span className="cell-empty">&mdash;</span>
+					)}
 				</td>
 			)}
 			<td className="cell-synthesis">
@@ -269,7 +278,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 				)}
 			</td>
 			<td className="cell-rev-synthesis">
-				{monster.revSynthesis?.length > 0 ?
+				{monster.revSynthesis?.length > 0 ? (
 					<div className="into-tiles">
 						{monster.revSynthesis.map((name: string, i: number) => (
 							<AnchorLink
@@ -290,13 +299,17 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 							</AnchorLink>
 						))}
 					</div>
-				:	<span className="cell-empty">&mdash;</span>}
+				) : (
+					<span className="cell-empty">&mdash;</span>
+				)}
 			</td>
 			{hasSpawns && (
 				<td className="cell-spawn">
-					{places?.length ?
+					{places?.length ? (
 						places.map(place => <SpawnChip key={place.area} spawn={place} />)
-					:	<span className="cell-empty">&mdash;</span>}
+					) : (
+						<span className="cell-empty">&mdash;</span>
+					)}
 				</td>
 			)}
 		</>
@@ -398,10 +411,9 @@ export const ParentChip = ({
 	// required rank is spelled out. Without a rank there is nothing left to label.
 	if (parent.family) {
 		const family = translateUI(parent.family);
-		const rank =
-			parent.rank ?
-				`${translateUI('Rank')} ${parent.rank.length > 1 ? translateUI(parent.rank) : parent.rank}`
-			:	translateUI('Any rank');
+		const rank = parent.rank
+			? `${translateUI('Rank')} ${parent.rank.length > 1 ? translateUI(parent.rank) : parent.rank}`
+			: translateUI('Any rank');
 		const content = (
 			<>
 				<Family name={parent.family} />
@@ -409,22 +421,24 @@ export const ParentChip = ({
 				<span className="chip-label">{rank}</span>
 			</>
 		);
-		return linkedGame ?
-				<Link
-					href={`/game/${linkedGame}#${parent.family}${parent.rank ? `-${parent.rank}` : ''}`}
-					className="parent-chip"
-					title={`${family} · ${rank}`}
-				>
-					{content}
-				</Link>
-			:	<AnchorLink
-					hash={`${parent.family}-${parent.rank}`}
-					className="parent-chip"
-					title={`${family} · ${rank}`}
-					onNavigate={onNavigate}
-				>
-					{content}
-				</AnchorLink>;
+		return linkedGame ? (
+			<Link
+				href={`/game/${linkedGame}#${parent.family}${parent.rank ? `-${parent.rank}` : ''}`}
+				className="parent-chip"
+				title={`${family} · ${rank}`}
+			>
+				{content}
+			</Link>
+		) : (
+			<AnchorLink
+				hash={`${parent.family}-${parent.rank}`}
+				className="parent-chip"
+				title={`${family} · ${rank}`}
+				onNavigate={onNavigate}
+			>
+				{content}
+			</AnchorLink>
+		);
 	}
 
 	const name = parent.name as string;
@@ -440,22 +454,24 @@ export const ParentChip = ({
 			<span className="sr-only">{label}</span>
 		</>
 	);
-	return linkedGame ?
-			<Link
-				href={monsterPath(linkedGame, name)}
-				className="parent-tile line-point pictured"
-				title={label}
-			>
-				{content}
-			</Link>
-		:	<AnchorLink
-				hash={name}
-				className="parent-tile line-point pictured"
-				title={label}
-				onNavigate={onNavigate}
-			>
-				{content}
-			</AnchorLink>;
+	return linkedGame ? (
+		<Link
+			href={monsterPath(linkedGame, name)}
+			className="parent-tile line-point pictured"
+			title={label}
+		>
+			{content}
+		</Link>
+	) : (
+		<AnchorLink
+			hash={name}
+			className="parent-tile line-point pictured"
+			title={label}
+			onNavigate={onNavigate}
+		>
+			{content}
+		</AnchorLink>
+	);
 };
 
 const PlusBadge = ({ plus }: { plus: string }) => (

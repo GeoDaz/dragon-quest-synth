@@ -221,7 +221,11 @@ const SettingPoint: React.FC<{
 	return (
 		<div className={className}>
 			<h4 className="text-capitalize break-word mb-3">
-				{point.name} <ButtonRemove onClick={handleRemove} title={translateUI('remove monster')} />{' '}
+				{point.name}{' '}
+				<ButtonRemove
+					onClick={handleRemove}
+					title={translateUI('remove monster')}
+				/>{' '}
 				<Button title={translateUI('mirror mode')} onClick={handleMirror}>
 					<Icon name="symmetry-vertical" />
 				</Button>
@@ -289,7 +293,10 @@ const SettingFrom: React.FC<{
 					</Dropdown.Item>
 				))}
 			</DropdownButton>{' '}
-			<ButtonRemove onClick={e => handleRemove(number)} title={translateUI('remove line')} />
+			<ButtonRemove
+				onClick={e => handleRemove(number)}
+				title={translateUI('remove line')}
+			/>
 		</div>
 	);
 };

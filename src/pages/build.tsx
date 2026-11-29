@@ -33,7 +33,10 @@ interface Props {
 	monsterInfos: MonsterInfos;
 }
 const PageBuild: React.FC<Props> = ({ images = {}, search, monsterInfos = {} }) => {
-	const [line, dispatchState] = useReducer<Line, [Record<string, any>]>(lineReducer, defaultLine);
+	const [line, dispatchState] = useReducer<Line, [Record<string, any>]>(
+		lineReducer,
+		defaultLine
+	);
 	const setLine = (line: Line) => dispatchState(setLineAction(line));
 	const { setItemToStorage } = useLocalStorage('line', line, setLine);
 	const [zoom, setZoom] = useState<number>(100);
@@ -89,32 +92,33 @@ const PageBuild: React.FC<Props> = ({ images = {}, search, monsterInfos = {} }) 
 			title={translateUI('Make your synthesis tree')}
 			metatitle={translateUI('Synthesis tree builder')}
 			metadescription={
-				isFr ?
-					'Construisez votre propre arbre de synthèse Dragon Quest Monsters sur une grille, puis exportez-le en image ou en fichier de code pour le reprendre plus tard.'
-				:	'Build your own Dragon Quest Monsters synthesis tree on a grid, then export it as an image or as a code file to rework it later.'
+				isFr
+					? 'Construisez votre propre arbre de synthèse Dragon Quest Monsters sur une grille, puis exportez-le en image ou en fichier de code pour le reprendre plus tard.'
+					: 'Build your own Dragon Quest Monsters synthesis tree on a grid, then export it as an image or as a code file to rework it later.'
 			}
 		>
-			{isFr ?
+			{isFr ? (
 				<blockquote className="blockquote">
 					<b>Cliquez</b> sur une case de la grille pour y placer un monstre.
 					<br /> Vous pouvez relier les monstres comme vous le souhaitez.
-					<br /> Utilisez <b>Enregistrer en</b> pour exporter votre travail, soit
-					en fichier de code à réimporter plus tard, soit en image.
+					<br /> Utilisez <b>Enregistrer en</b> pour exporter votre travail,
+					soit en fichier de code à réimporter plus tard, soit en image.
 					<br /> Votre travail est sauvegardé dans le navigateur, un arbre à la
 					fois, mais vous pouvez l&apos;exporter sur votre ordinateur avec le
 					bouton <b>Enregistrer en</b> et le reprendre plus tard avec le bouton{' '}
 					<b>Importer depuis</b>.
 				</blockquote>
-			:	<blockquote className="blockquote">
+			) : (
+				<blockquote className="blockquote">
 					<b>Click</b> on a case from the grid to set a Monster.
 					<br /> You can make any relations between a monsters.
-					<br /> Use <b>Save as</b> to export your work, either as a code file you
-					can import back later, or as an image.
-					<br /> Your work is saved on the browser for one line at a time but you
-					can export it on your computer with the <b>Save</b> button and rework it
-					later with the <b>Import</b> button.
+					<br /> Use <b>Save as</b> to export your work, either as a code file
+					you can import back later, or as an image.
+					<br /> Your work is saved on the browser for one line at a time but
+					you can export it on your computer with the <b>Save</b> button and
+					rework it later with the <b>Import</b> button.
 				</blockquote>
-			}
+			)}
 			<div className="line-filters align-items-center">
 				<BoostrapSwitch
 					checked={edition}
@@ -176,7 +180,11 @@ export const getStaticProps: GetStaticProps = async () => {
 						monsters.forEach(({ name }) => {
 							const info = (monsterInfos[name] ||= [family, '']);
 							const entry = `${game.key} ${rank}`;
-							if (!info[1].split(', ').some(e => e.startsWith(`${game.key} `))) {
+							if (
+								!info[1]
+									.split(', ')
+									.some(e => e.startsWith(`${game.key} `))
+							) {
 								info[1] = info[1] ? `${info[1]}, ${entry}` : entry;
 							}
 						})

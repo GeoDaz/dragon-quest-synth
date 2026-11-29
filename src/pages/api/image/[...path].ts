@@ -3,7 +3,13 @@ import monstersImages from '@/json/monstersImages.json';
 
 const MAX_BYTES = 5 * 1024 * 1024;
 const LONG_CACHE = 'public, max-age=31536000, immutable';
-const CONTENT_TYPES = ['image/png', 'image/jpeg', 'image/webp', 'image/gif', 'image/avif'];
+const CONTENT_TYPES = [
+	'image/png',
+	'image/jpeg',
+	'image/webp',
+	'image/gif',
+	'image/avif',
+];
 const USER_AGENT = 'dragon-quest-synth-image-cache';
 const REFERER = 'https://dragon-quest-synth.com/';
 
@@ -102,7 +108,9 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 		}
 		if (bucket) {
 			await bucket
-				.put(storageKey, image.body, { httpMetadata: { contentType: image.contentType } })
+				.put(storageKey, image.body, {
+					httpMetadata: { contentType: image.contentType },
+				})
 				.catch(() => null);
 		}
 	}

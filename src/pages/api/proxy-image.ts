@@ -30,7 +30,9 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 		});
 		const contentType = response.headers.get('content-type') || '';
 		if (!response.ok || !contentType.startsWith('image/')) {
-			return res.status(502).json({ error: 'Not an image', status: response.status });
+			return res
+				.status(502)
+				.json({ error: 'Not an image', status: response.status });
 		}
 
 		const buffer = await response.arrayBuffer();

@@ -28,7 +28,7 @@ const GameCard = ({
 			)}
 		>
 			<div className="flex-grow-1 d-flex justify-content-center align-items-center">
-				{game.extension ?
+				{game.extension ? (
 					<Image
 						className="card-img-top"
 						src={`/images/${game.key}.${game.extension}`}
@@ -43,7 +43,8 @@ const GameCard = ({
 							maxHeight: '100%',
 						}}
 					/>
-				:	<h2 className="text-primary text-center fw-bold mb-0 p-4">
+				) : (
+					<h2 className="text-primary text-center fw-bold mb-0 p-4">
 						<Icon
 							name="discord"
 							className="display-4"
@@ -51,7 +52,7 @@ const GameCard = ({
 						/>{' '}
 						{title}
 					</h2>
-				}
+				)}
 			</div>
 			{caption && !!game.extension && (
 				<span className="game-card-caption d-none d-sm-block">{title}</span>

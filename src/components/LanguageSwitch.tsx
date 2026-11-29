@@ -14,7 +14,10 @@ const LanguageSwitch = () => {
 					hrefLang={code}
 					onClick={() => storeLanguage(code)}
 					aria-current={code == locale ? 'true' : undefined}
-					className={makeClassName('language-switch-item', code == locale && 'active')}
+					className={makeClassName(
+						'language-switch-item',
+						code == locale && 'active'
+					)}
 				>
 					{code.toUpperCase()}
 				</Link>

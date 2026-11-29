@@ -26,10 +26,14 @@ const TrailMock = () => (
 			<ol className="home-trail-steps">
 				{steps.map((parents, i) => (
 					<li key={i} className="home-trail-step">
-						{i > 0 && <Icon name="chevron-right" className="home-trail-arrow" />}
+						{i > 0 && (
+							<Icon name="chevron-right" className="home-trail-arrow" />
+						)}
 						{parents.map((name, j) => (
 							<Fragment key={j}>
-								{j > 0 && <Icon name="plus-lg" className="home-trail-arrow" />}
+								{j > 0 && (
+									<Icon name="plus-lg" className="home-trail-arrow" />
+								)}
 								<MockMonster name={name} size="sm" />
 							</Fragment>
 						))}

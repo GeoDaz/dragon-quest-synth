@@ -74,7 +74,9 @@ const HeroGraph = ({ className }: { className?: string }) => (
 						cx={x}
 						cy={y}
 						r={r}
-						fill={result ? 'url(#home-graph-result)' : 'url(#home-graph-node)'}
+						fill={
+							result ? 'url(#home-graph-result)' : 'url(#home-graph-node)'
+						}
 					/>
 				</g>
 			);

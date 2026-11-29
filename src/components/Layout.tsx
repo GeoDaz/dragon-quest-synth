@@ -36,31 +36,36 @@ const Layout: React.FC<Props> = ({
 	twitterCard = 'summary_large_image',
 }) => {
 	const router = useRouter();
-	const trueMetaTitle =
-		!metatitle ? 'Dragon Quest Synthesis'
-		: fullMetatitle ? metatitle
-		: `${metatitle} | Dragon Quest Synthesis`;
+	const trueMetaTitle = !metatitle
+		? 'Dragon Quest Synthesis'
+		: fullMetatitle
+			? metatitle
+			: `${metatitle} | Dragon Quest Synthesis`;
 	const path = router.asPath.split(/[?#]/)[0];
 	const localeUrl = (locale?: string, page = path) =>
-		locale == 'fr' ? `${SITE_URL}/fr${page == '/' ? '' : page}` : `${SITE_URL}${page}`;
+		locale == 'fr'
+			? `${SITE_URL}/fr${page == '/' ? '' : page}`
+			: `${SITE_URL}${page}`;
 	const url = localeUrl(router.locale);
 	const indexable = router.pathname != '/404';
-	const image =
-		/^https?:/.test(metaimg) ? metaimg
-		: metaimg.startsWith('/') ? `${SITE_URL}${metaimg}`
-		: `${SITE_URL}/images/${metaimg}`;
+	const image = /^https?:/.test(metaimg)
+		? metaimg
+		: metaimg.startsWith('/')
+			? `${SITE_URL}${metaimg}`
+			: `${SITE_URL}/images/${metaimg}`;
 	const description = metadescription || DEFAULT_DESCRIPTION;
 	const breadcrumbJsonLd = breadcrumb && {
 		'@context': 'https://schema.org',
 		'@type': 'BreadcrumbList',
-		itemListElement: [{ name: 'Dragon Quest Synthesis', path: '/' }, ...breadcrumb].map(
-			(item, i) => ({
-				'@type': 'ListItem',
-				position: i + 1,
-				name: item.name,
-				item: localeUrl(router.locale, item.path),
-			})
-		),
+		itemListElement: [
+			{ name: 'Dragon Quest Synthesis', path: '/' },
+			...breadcrumb,
+		].map((item, i) => ({
+			'@type': 'ListItem',
+			position: i + 1,
+			name: item.name,
+			item: localeUrl(router.locale, item.path),
+		})),
 	};
 	return (
 		<>
@@ -91,7 +96,9 @@ const Layout: React.FC<Props> = ({
 				{indexable && breadcrumbJsonLd && (
 					<script
 						type="application/ld+json"
-						dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+						dangerouslySetInnerHTML={{
+							__html: JSON.stringify(breadcrumbJsonLd),
+						}}
 					/>
 				)}
 			</Head>

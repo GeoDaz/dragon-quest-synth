@@ -13,40 +13,42 @@ const Talent = memo(function Talent({ name }: { name: string }) {
 	const term = terms.skills[name];
 	const label = translateSkill(term?.en || name);
 	const desc = localised(term?.desc);
-	const talent = talents.talents[name]?.moves.length ? talents.talents[name] : undefined;
+	const talent = talents.talents[name]?.moves.length
+		? talents.talents[name]
+		: undefined;
 
-	const content =
-		talent ?
-			<>
-				{!!desc && <p className="talent-desc">{desc}</p>}
-				<table className="talent-steps">
-					<thead>
-						<tr>
-							<th className="pe-1">{translateUI('Skill')}</th>
-							<th className="ps-1">{translateUI('Level')}</th>
-						</tr>
-					</thead>
-					<tbody>
-						{talent.moves.map(({ move, sp }, i) => {
-							const isTrait = !!talent.traits?.includes(move);
-							const moveName =
-								isTrait ?
-									translateTrait(terms.traits[move]?.en || move)
-								:	translateMove(talents.moves[move]?.en || move);
-							return (
-								<tr
-									key={`${sp}-${i}`}
-									className={makeClassName(isTrait && 'talent-trait')}
-								>
-									<td className="talent-move">{moveName}</td>
-									<td className="talent-sp">{sp}</td>
-								</tr>
-							);
-						})}
-					</tbody>
-				</table>
-			</>
-		:	desc;
+	const content = talent ? (
+		<>
+			{!!desc && <p className="talent-desc">{desc}</p>}
+			<table className="talent-steps">
+				<thead>
+					<tr>
+						<th className="pe-1">{translateUI('Skill')}</th>
+						<th className="ps-1">{translateUI('Level')}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{talent.moves.map(({ move, sp }, i) => {
+						const isTrait = !!talent.traits?.includes(move);
+						const moveName = isTrait
+							? translateTrait(terms.traits[move]?.en || move)
+							: translateMove(talents.moves[move]?.en || move);
+						return (
+							<tr
+								key={`${sp}-${i}`}
+								className={makeClassName(isTrait && 'talent-trait')}
+							>
+								<td className="talent-move">{moveName}</td>
+								<td className="talent-sp">{sp}</td>
+							</tr>
+						);
+					})}
+				</tbody>
+			</table>
+		</>
+	) : (
+		desc
+	);
 
 	return (
 		<Described

@@ -335,11 +335,11 @@ export const MonsterDetailsBody = ({
 									}}
 								/>
 							)}
-							{details.eggColor ?
-								translateUI(details.eggColor)
-							: details.egg ?
-								translateUI('Yes')
-							:	translateUI('No')}
+							{details.eggColor
+								? translateUI(details.eggColor)
+								: details.egg
+									? translateUI('Yes')
+									: translateUI('No')}
 						</b>
 					</div>
 				</div>
@@ -418,7 +418,7 @@ export const MonsterDetailsBody = ({
 			<header className="details-card-header">
 				<h5>{translateUI('Traits')}</h5>
 			</header>
-			{splitTraits ?
+			{splitTraits ? (
 				<div className="details-trait-columns">
 					<div className="details-trait-column">
 						<span className="details-size-tag">
@@ -433,7 +433,8 @@ export const MonsterDetailsBody = ({
 						{largeTraitList}
 					</div>
 				</div>
-			:	<>
+			) : (
+				<>
 					{!!largeTraits.length && (
 						<span className="details-size-tag large">
 							{translateUI('Large size')}
@@ -442,7 +443,7 @@ export const MonsterDetailsBody = ({
 					{smallTraitList}
 					{largeTraitList}
 				</>
-			}
+			)}
 		</section>
 	);
 
@@ -450,7 +451,7 @@ export const MonsterDetailsBody = ({
 		<div className="details-body">
 			{!factsBeside && factsSection}
 
-			{splitTraits ?
+			{splitTraits ? (
 				<>
 					{(!!stats || factsBeside) && (
 						<div className="details-grid">
@@ -460,13 +461,14 @@ export const MonsterDetailsBody = ({
 					)}
 					{traitsCard}
 				</>
-			:	(!!stats || !!traits.length) && (
+			) : (
+				(!!stats || !!traits.length) && (
 					<div className="details-grid">
 						{statsCard}
 						{traitsCard}
 					</div>
 				)
-			}
+			)}
 
 			{!!resisted.length && (
 				<section className="details-card">

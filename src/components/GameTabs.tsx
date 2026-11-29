@@ -25,13 +25,17 @@ const GameTabs = ({
 			{tabs
 				.filter(
 					tab =>
-						(hasTalents || tab.key != 'talents') && (hasAreas || tab.key != 'areas')
+						(hasTalents || tab.key != 'talents') &&
+						(hasAreas || tab.key != 'areas')
 				)
 				.map(tab => (
 					<Link
 						key={tab.key}
 						href={`/game/${game}${tab.path}`}
-						className={makeClassName('game-tab', tab.key == active && 'active')}
+						className={makeClassName(
+							'game-tab',
+							tab.key == active && 'active'
+						)}
 						aria-current={tab.key == active ? 'page' : undefined}
 					>
 						{translateUI(tab.label)}

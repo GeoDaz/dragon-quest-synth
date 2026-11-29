@@ -346,7 +346,8 @@ const useTranslate = () => {
 	const translateSkill = useCallback(
 		(name: string): string =>
 			(isFr &&
-				((game && gameTranslatedSkills[game]?.[name]) || translatedSkills[name])) ||
+				((game && gameTranslatedSkills[game]?.[name]) ||
+					translatedSkills[name])) ||
 			name,
 		[isFr, game]
 	);

@@ -25,7 +25,10 @@ const MonsterRowLoading = ({
 	return (
 		<tr
 			id={id}
-			className={makeClassName('monster transition', hash == id && 'active-outline')}
+			className={makeClassName(
+				'monster transition',
+				hash == id && 'active-outline'
+			)}
 		>
 			<td className="cell-monster">
 				<div className="monster-identity">
@@ -37,9 +40,13 @@ const MonsterRowLoading = ({
 						</div>
 					</div>
 					<span className="monster-name">
-						{game ?
-							<Link href={monsterPath(game, monster.name)}>{displayName}</Link>
-						:	displayName}
+						{game ? (
+							<Link href={monsterPath(game, monster.name)}>
+								{displayName}
+							</Link>
+						) : (
+							displayName
+						)}
 					</span>
 				</div>
 			</td>

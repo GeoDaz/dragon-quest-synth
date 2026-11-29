@@ -27,7 +27,9 @@ const readGoals = (game: string): string[] => {
 		const stored = localStorage.getItem(goalsKey(game));
 		if (!stored) return [];
 		const parsed = JSON.parse(stored);
-		return Array.isArray(parsed) ? parsed.filter(name => typeof name == 'string') : [];
+		return Array.isArray(parsed)
+			? parsed.filter(name => typeof name == 'string')
+			: [];
 	} catch (error) {
 		console.error(error);
 		return [];
@@ -75,9 +77,9 @@ const useReserve = (game: string) => {
 
 	const toggleGoal = useCallback((name: string) => {
 		setGoals(current =>
-			current.includes(name) ?
-				current.filter(goal => goal != name)
-			:	[...current, name]
+			current.includes(name)
+				? current.filter(goal => goal != name)
+				: [...current, name]
 		);
 	}, []);
 
@@ -85,11 +87,11 @@ const useReserve = (game: string) => {
 
 	const addToReserve = useCallback((name: string) => {
 		setEntries(current =>
-			current.some(entry => entry.name == name) ?
-				current.map(entry =>
-					entry.name == name ? { ...entry, count: entry.count + 1 } : entry
-				)
-			:	[...current, { name, count: 1 }]
+			current.some(entry => entry.name == name)
+				? current.map(entry =>
+						entry.name == name ? { ...entry, count: entry.count + 1 } : entry
+					)
+				: [...current, { name, count: 1 }]
 		);
 		setGoals(current =>
 			current.includes(name) ? current.filter(goal => goal != name) : current
@@ -132,7 +134,14 @@ const useReserve = (game: string) => {
 	const stock = useMemo(() => toStock(entries), [entries]);
 
 	const reserve = useMemo(
-		() => ({ stock, goals, addToReserve, removeFromReserve, openReserve, toggleGoal }),
+		() => ({
+			stock,
+			goals,
+			addToReserve,
+			removeFromReserve,
+			openReserve,
+			toggleGoal,
+		}),
 		[stock, goals, addToReserve, removeFromReserve, openReserve, toggleGoal]
 	);
 

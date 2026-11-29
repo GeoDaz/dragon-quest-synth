@@ -5,8 +5,18 @@ import { makeClassName } from '@/functions';
 import MockMonster from './MockMonster';
 
 const goals = [
-	{ name: 'Slime Knight', rank: 'F', parents: ['Slime Stack', 'Gloomy Grublin'], missing: [] },
-	{ name: 'She-Slime', rank: 'F', parents: ['Slime', 'Firespirit'], missing: ['Firespirit'] },
+	{
+		name: 'Slime Knight',
+		rank: 'F',
+		parents: ['Slime Stack', 'Gloomy Grublin'],
+		missing: [],
+	},
+	{
+		name: 'She-Slime',
+		rank: 'F',
+		parents: ['Slime', 'Firespirit'],
+		missing: ['Firespirit'],
+	},
 ];
 
 const reserve = [
@@ -17,7 +27,12 @@ const reserve = [
 ];
 
 const syntheses = [
-	{ name: 'Slime Knight', rank: 'F', parents: ['Slime Stack', 'Gloomy Grublin'], gain: 1 },
+	{
+		name: 'Slime Knight',
+		rank: 'F',
+		parents: ['Slime Stack', 'Gloomy Grublin'],
+		gain: 1,
+	},
 	{ name: 'Mottle Slime', rank: 'F', parents: ['Slime', 'Gloomy Grublin'], gain: 1 },
 	{ name: 'Healslime', rank: 'G', parents: ['Slime', 'Dracky'], gain: 0 },
 ];
@@ -44,10 +59,18 @@ const ReserveMock = () => {
 					{goals.map(goal => {
 						const ready = !goal.missing.length;
 						return (
-							<li key={goal.name} className={makeClassName('home-reserve-row goal', ready && 'ready')}>
+							<li
+								key={goal.name}
+								className={makeClassName(
+									'home-reserve-row goal',
+									ready && 'ready'
+								)}
+							>
 								<MockMonster name={goal.name} size="sm" />
 								<span className="home-reserve-main">
-									<span className="home-reserve-name">{translateMonster(goal.name)}</span>
+									<span className="home-reserve-name">
+										{translateMonster(goal.name)}
+									</span>
 									<span className="home-reserve-parents">
 										{goal.parents.map(parent => (
 											<MockMonster
@@ -60,10 +83,23 @@ const ReserveMock = () => {
 									</span>
 								</span>
 								<span
-									className={makeClassName('home-reserve-status', ready && 'ready')}
-									title={translateUI(ready ? 'Ready to synthesize' : 'Missing components')}
+									className={makeClassName(
+										'home-reserve-status',
+										ready && 'ready'
+									)}
+									title={translateUI(
+										ready
+											? 'Ready to synthesize'
+											: 'Missing components'
+									)}
 								>
-									<Icon name={ready ? 'check-circle-fill' : 'hourglass-split'} />
+									<Icon
+										name={
+											ready
+												? 'check-circle-fill'
+												: 'hourglass-split'
+										}
+									/>
 								</span>
 								<Rank name={goal.rank} />
 							</li>
@@ -90,15 +126,24 @@ const ReserveMock = () => {
 						<li key={option.name} className="home-reserve-row">
 							<MockMonster name={option.name} size="sm" />
 							<span className="home-reserve-main">
-								<span className="home-reserve-name">{translateMonster(option.name)}</span>
+								<span className="home-reserve-name">
+									{translateMonster(option.name)}
+								</span>
 								<span className="home-reserve-parents">
 									{option.parents.map(parent => (
-										<MockMonster key={parent} name={parent} size="xs" />
+										<MockMonster
+											key={parent}
+											name={parent}
+											size="xs"
+										/>
 									))}
 								</span>
 							</span>
 							{option.gain > 0 && (
-								<span className="home-reserve-gain" title={translateUI('Rank up')}>
+								<span
+									className="home-reserve-gain"
+									title={translateUI('Rank up')}
+								>
 									<Icon name="arrow-up" />
 									{option.gain}
 								</span>

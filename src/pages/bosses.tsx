@@ -22,9 +22,9 @@ const PageBosses: React.FC<Props> = ({ games, images }) => {
 			title={translateUI('Bosses')}
 			metatitle={translateUI('Bosses')}
 			metadescription={
-				isFr ?
-					'Les boss majeurs de chaque jeu de la saga principale Dragon Quest, de I à XI.'
-				:	'The main bosses of every game in the main Dragon Quest saga, from I to XI.'
+				isFr
+					? 'Les boss majeurs de chaque jeu de la saga principale Dragon Quest, de I à XI.'
+					: 'The main bosses of every game in the main Dragon Quest saga, from I to XI.'
 			}
 		>
 			<blockquote className="blockquote">

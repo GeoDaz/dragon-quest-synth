@@ -390,9 +390,10 @@ const PageLines: React.FC<Props> = props => {
 					const nextRanks = Object.entries(ranks).reduce(
 						(acc, [rank, monsters]) => {
 							const nextMonsters = monsters.filter(monster =>
-								only ?
-									monster.name === only
-								:	!!search && searchIndex[monster.name]?.includes(search)
+								only
+									? monster.name === only
+									: !!search &&
+										searchIndex[monster.name]?.includes(search)
 							);
 							if (nextMonsters.length > 0) {
 								acc[rank] = nextMonsters;
@@ -461,9 +462,9 @@ const PageLines: React.FC<Props> = props => {
 				</>
 			}
 			metatitle={
-				isFr ?
-					`${translateUI('Synthesis chart')} – ${translateGame(game)}`
-				:	`${translateGame(game)} ${translateUI('Synthesis chart')}`
+				isFr
+					? `${translateUI('Synthesis chart')} – ${translateGame(game)}`
+					: `${translateGame(game)} ${translateUI('Synthesis chart')}`
 			}
 			metadescription={gameMetaDescription(
 				game,
@@ -508,9 +509,9 @@ const PageLines: React.FC<Props> = props => {
 						!!selectedFamily && 'filter-active'
 					)}
 					title={
-						selectedFamily ?
-							translateUI(selectedFamily)
-						:	translateUI('Family')
+						selectedFamily
+							? translateUI(selectedFamily)
+							: translateUI('Family')
 					}
 				>
 					{!!selectedFamily && (
@@ -535,9 +536,9 @@ const PageLines: React.FC<Props> = props => {
 						!!selectedRank && 'filter-active'
 					)}
 					title={
-						selectedRank ?
-							`${translateUI('Rank')} ${selectedRank}`
-						:	translateUI('Rank')
+						selectedRank
+							? `${translateUI('Rank')} ${selectedRank}`
+							: translateUI('Rank')
 					}
 				>
 					{!!selectedRank && (
@@ -570,7 +571,7 @@ const PageLines: React.FC<Props> = props => {
 					<DetailsContext.Provider value={detailsValue}>
 						<TrailContext.Provider value={walk}>
 							<ReserveContext.Provider value={reserve}>
-								{filtered.total > 0 ?
+								{filtered.total > 0 ? (
 									<>
 										<div className="synthesis-list">
 											{Object.entries(listFamilies).map(
@@ -597,7 +598,9 @@ const PageLines: React.FC<Props> = props => {
 											)}
 										</div>
 									</>
-								:	<p>{translateUI('No synthesis found')}.</p>}
+								) : (
+									<p>{translateUI('No synthesis found')}.</p>
+								)}
 								<SynthesisTrail
 									trees={trees}
 									preferred={preferred}
@@ -724,15 +727,15 @@ const FamilySection = ({
 						</thead>
 						{/* selectedRank is used here to avoid calling useIsVisible */}
 						{Object.entries(ranks).map(([rank, ranking]) =>
-							selectedRank && selectedRank != rank ?
-								null
-							:	<RankSection
+							selectedRank && selectedRank != rank ? null : (
+								<RankSection
 									key={rank}
 									family={family}
 									rank={rank}
 									ranking={ranking}
 									hash={hash}
 								/>
+							)
 						)}
 					</table>
 				</div>
@@ -804,12 +807,14 @@ const RankSection = ({
 			</tr>
 			{ranking.map((monster, i) => {
 				const id =
-					ranking.findIndex(m => m.name === monster.name) === i ?
-						monster.name
-					:	`${monster.name}-${monster.version}`;
-				return visible ?
-						<MonsterRow key={id} id={id} monster={monster} hash={hash} />
-					:	<MonsterRowLoading key={id} id={id} monster={monster} hash={hash} />;
+					ranking.findIndex(m => m.name === monster.name) === i
+						? monster.name
+						: `${monster.name}-${monster.version}`;
+				return visible ? (
+					<MonsterRow key={id} id={id} monster={monster} hash={hash} />
+				) : (
+					<MonsterRowLoading key={id} id={id} monster={monster} hash={hash} />
+				);
 			})}
 		</tbody>
 	);

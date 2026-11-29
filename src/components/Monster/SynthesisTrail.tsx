@@ -49,9 +49,9 @@ interface TrailLine {
 }
 
 const capped = (node: TrailNode, left: number): TrailNode =>
-	left <= 0 || !node.parents?.length ?
-		{ name: node.name, rank: node.rank, plus: node.plus, lower: node.lower }
-	:	{ ...node, parents: node.parents.map(parent => capped(parent, left - 1)) };
+	left <= 0 || !node.parents?.length
+		? { name: node.name, rank: node.rank, plus: node.plus, lower: node.lower }
+		: { ...node, parents: node.parents.map(parent => capped(parent, left - 1)) };
 
 export const buildTrailLine = (trees: TrailNode[]): TrailLine => {
 	const shown = trees.map(tree => capped(tree, RENDER_HEIGHT));
@@ -88,7 +88,10 @@ export const buildTrailLine = (trees: TrailNode[]): TrailLine => {
 		});
 		return {
 			centre,
-			width: Math.max(offset - left, Math.ceil(centre + (between ? 1.5 : 1) - left)),
+			width: Math.max(
+				offset - left,
+				Math.ceil(centre + (between ? 1.5 : 1) - left)
+			),
 		};
 	};
 
@@ -104,10 +107,11 @@ export const buildTrailLine = (trees: TrailNode[]): TrailLine => {
 	const paths: Record<string, number[]> = {};
 	placed.forEach(({ node, col, row, xSize, from, path }) => {
 		paths[`${col},${row}`] = path;
-		const image =
-			node.lower ? LOWER_IMAGE
-			: isFamily(node.name) ? familyImage(node.name)
-			: undefined;
+		const image = node.lower
+			? LOWER_IMAGE
+			: isFamily(node.name)
+				? familyImage(node.name)
+				: undefined;
 		columns[col][row] = {
 			name: node.name,
 			from,
@@ -144,9 +148,9 @@ interface Step extends Placement {
 const spine = (tree: TrailNode, t: number, preferred?: TrailPick): Step[] => {
 	const steps: Step[] = [];
 	let follow =
-		preferred?.path[0] == t && nodeAt([tree], preferred.path)?.name == preferred.name ?
-			preferred.path.slice(1)
-		:	[];
+		preferred?.path[0] == t && nodeAt([tree], preferred.path)?.name == preferred.name
+			? preferred.path.slice(1)
+			: [];
 	let node: TrailNode = tree;
 	let path = [t];
 	while (true) {
@@ -185,7 +189,13 @@ interface Props {
 	onClear: () => void;
 	onCut: (path: number[]) => void;
 }
-const SynthesisTrail: React.FC<Props> = ({ trees, preferred, onPick, onClear, onCut }) => {
+const SynthesisTrail: React.FC<Props> = ({
+	trees,
+	preferred,
+	onPick,
+	onClear,
+	onCut,
+}) => {
 	const [open, setOpen] = useState(false);
 	const [zoom, setZoom] = useState(TRAIL_ZOOM);
 	const [previewHeight, setPreviewHeight] = useState<number | undefined>();
@@ -289,11 +299,11 @@ const SynthesisTrail: React.FC<Props> = ({ trees, preferred, onPick, onClear, on
 						ref={previewRef}
 						className="trail-preview"
 						style={
-							previewHeight ?
-								({
-									'--dl-trail-preview-height': `${previewHeight}px`,
-								} as React.CSSProperties)
-							:	undefined
+							previewHeight
+								? ({
+										'--dl-trail-preview-height': `${previewHeight}px`,
+									} as React.CSSProperties)
+								: undefined
 						}
 					>
 						<LineGrid line={line} zoom={zoom} handleCut={handleCut} />
@@ -318,7 +328,10 @@ const SynthesisTrail: React.FC<Props> = ({ trees, preferred, onPick, onClear, on
 								<li key={`${node.name}-${i}`} className="trail-step">
 									{mates.map((mate, j) => (
 										<span key={j} className="trail-step">
-											<Icon name="plus-lg" className="trail-arrow" />
+											<Icon
+												name="plus-lg"
+												className="trail-arrow"
+											/>
 											<TrailTile
 												node={mate.node}
 												path={mate.path}
@@ -327,7 +340,10 @@ const SynthesisTrail: React.FC<Props> = ({ trees, preferred, onPick, onClear, on
 										</span>
 									))}
 									{i > 0 && (
-										<Icon name="chevron-right" className="trail-arrow" />
+										<Icon
+											name="chevron-right"
+											className="trail-arrow"
+										/>
 									)}
 									<TrailTile node={node} path={path} onPick={onPick} />
 								</li>
@@ -342,9 +358,11 @@ const SynthesisTrail: React.FC<Props> = ({ trees, preferred, onPick, onClear, on
 					disabled={downloading}
 					title={error || translateUI('Download the image')}
 				>
-					{downloading ?
+					{downloading ? (
 						<Spinner animation="border" size="sm" />
-					:	<Icon name="download" />}
+					) : (
+						<Icon name="download" />
+					)}
 				</button>
 				<button
 					type="button"
@@ -385,10 +403,9 @@ const TrailTile = ({
 
 	if (isFamily(node.name)) {
 		const family = familyName(node.name);
-		const rank =
-			node.rank ?
-				`${translateUI('Rank')} ${node.rank}`
-			:	translateUI('Any rank');
+		const rank = node.rank
+			? `${translateUI('Rank')} ${node.rank}`
+			: translateUI('Any rank');
 		return (
 			<AnchorLink
 				hash={`${family}-${node.rank}`}

@@ -15,7 +15,8 @@ const ReportABugLink: React.FC = () => {
 			title="discord"
 			color="primary"
 		>
-			<Icon name="bug-fill" /> <span className="mx-1">{translateUI('Report a bug')}</span>{' '}
+			<Icon name="bug-fill" />{' '}
+			<span className="mx-1">{translateUI('Report a bug')}</span>{' '}
 			<Icon name="discord" />
 		</Button>
 	);

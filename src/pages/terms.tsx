@@ -20,9 +20,7 @@ const PageTerms = () => {
 				metatitle="Conditions d'utilisation"
 				metadescription="Les règles d'utilisation de Dragon Quest Synthesis."
 			>
-				<p className="text-muted">
-					Dernière mise à jour : {LEGAL_UPDATED_AT_FR}
-				</p>
+				<p className="text-muted">Dernière mise à jour : {LEGAL_UPDATED_AT_FR}</p>
 
 				<p>
 					Ces conditions régissent votre utilisation de Dragon Quest Synthesis à
@@ -36,8 +34,8 @@ const PageTerms = () => {
 					Dragon Quest Synthesis est un projet de fan gratuit et non commercial
 					qui permet de consulter les tables de synthèse des jeux Dragon Quest
 					Monsters et de construire ses propres lignées. Il n&apos;y a ni offre
-					payante ni publicité. Les dons sont volontaires et n&apos;ouvrent aucun
-					droit, aucune garantie et aucune priorité d&apos;aucune sorte.
+					payante ni publicité. Les dons sont volontaires et n&apos;ouvrent
+					aucun droit, aucune garantie et aucune priorité d&apos;aucune sorte.
 				</p>
 
 				<h2>2. Pas de compte</h2>
@@ -52,11 +50,11 @@ const PageTerms = () => {
 				<h2>3. Ce que vous construisez</h2>
 				<p>
 					<strong>Vos lignées vous appartiennent.</strong> Nous ne revendiquons
-					aucune propriété sur ce que vous créez et nous ne le stockons pas. Nous
-					n&apos;avons besoin que d&apos;une permission technique ponctuelle :
-					traiter le contenu d&apos;une lignée lorsque vous nous demandez de la
-					convertir en image. Cette permission s&apos;arrête dès le fichier
-					produit.
+					aucune propriété sur ce que vous créez et nous ne le stockons pas.
+					Nous n&apos;avons besoin que d&apos;une permission technique
+					ponctuelle : traiter le contenu d&apos;une lignée lorsque vous nous
+					demandez de la convertir en image. Cette permission s&apos;arrête dès
+					le fichier produit.
 				</p>
 				<p>
 					Si vous partagez le code ou l&apos;image d&apos;une lignée, vous le
@@ -92,8 +90,8 @@ const PageTerms = () => {
 					marques déposées de Square Enix Co., Ltd. © SQUARE ENIX. Dragon Quest
 					Synthesis n&apos;est ni affilié à, ni sponsorisé, ni soutenu, ni
 					approuvé par Square Enix Co., Ltd., Bird Studio ou l&apos;une de leurs
-					filiales ou sociétés affiliées. Les éléments issus de la franchise sont
-					utilisés ici dans un cadre de fan non commercial.
+					filiales ou sociétés affiliées. Les éléments issus de la franchise
+					sont utilisés ici dans un cadre de fan non commercial.
 				</p>
 
 				<h2>6. Disponibilité et garantie</h2>
@@ -153,8 +151,8 @@ const PageTerms = () => {
 
 			<p>
 				These terms govern your use of Dragon Quest Synthesis at{' '}
-				<Link href="/">{SITE_URL}</Link>. By using the site you accept them. If you
-				do not, please do not use the site.
+				<Link href="/">{SITE_URL}</Link>. By using the site you accept them. If
+				you do not, please do not use the site.
 			</p>
 
 			<h2>1. What this service is</h2>
@@ -197,19 +195,19 @@ const PageTerms = () => {
 					probe, overload, or disrupt the site or its image rendering service;
 				</li>
 				<li>
-					automate bulk requests or scrape the site in a way that degrades it for
-					others.
+					automate bulk requests or scrape the site in a way that degrades it
+					for others.
 				</li>
 			</ul>
 
 			<h2>5. Intellectual property</h2>
 			<p>
-				Dragon Quest, Dragon Quest Monsters, and all related names, characters, and
-				images are trademarks or registered trademarks of Square Enix Co., Ltd. ©
-				SQUARE ENIX. Dragon Quest Synthesis is not affiliated with, sponsored,
-				endorsed, or approved by Square Enix Co., Ltd., Bird Studio, or any of
-				their subsidiaries or affiliates. Franchise material is used here in a
-				non-commercial fan context.
+				Dragon Quest, Dragon Quest Monsters, and all related names, characters,
+				and images are trademarks or registered trademarks of Square Enix Co.,
+				Ltd. © SQUARE ENIX. Dragon Quest Synthesis is not affiliated with,
+				sponsored, endorsed, or approved by Square Enix Co., Ltd., Bird Studio, or
+				any of their subsidiaries or affiliates. Franchise material is used here
+				in a non-commercial fan context.
 			</p>
 
 			<h2>6. Availability and warranty</h2>
@@ -225,8 +223,8 @@ const PageTerms = () => {
 			<p>
 				To the fullest extent permitted by law, we are not liable for indirect or
 				consequential damages arising from your use of the site, including lost
-				content. Nothing here limits liability that cannot lawfully be limited, and
-				your statutory rights as a consumer are unaffected.
+				content. Nothing here limits liability that cannot lawfully be limited,
+				and your statutory rights as a consumer are unaffected.
 			</p>
 
 			<h2>8. Changes</h2>

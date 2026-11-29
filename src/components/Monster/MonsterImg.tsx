@@ -7,11 +7,7 @@ interface MonsterImgProps extends LineImageProps {
 	small?: boolean;
 	expandable?: boolean;
 }
-const MonsterImg = ({
-	small = false,
-	expandable = false,
-	...props
-}: MonsterImgProps) => {
+const MonsterImg = ({ small = false, expandable = false, ...props }: MonsterImgProps) => {
 	const size = (small ? 45 : 90) - 6;
 	const [open, setOpen] = useState(false);
 	return (

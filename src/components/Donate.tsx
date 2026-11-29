@@ -9,7 +9,7 @@ const Donate = () => {
 
 	return (
 		<div className="donate">
-			{isFr ?
+			{isFr ? (
 				<>
 					Soutenez-nous sur{' '}
 					<a
@@ -23,7 +23,8 @@ const Donate = () => {
 					— Dragon Quest Synthesis est un projet de fan sans profits. Vos dons
 					aident à payer l&apos;hébergement et à maintenir le site en ligne
 				</>
-			:	<>
+			) : (
+				<>
 					Support us on{' '}
 					<a
 						href={DONATE_URL}
@@ -37,7 +38,7 @@ const Donate = () => {
 					donations help support hosting and maintenance costs to keep the site
 					online.
 				</>
-			}
+			)}
 		</div>
 	);
 };

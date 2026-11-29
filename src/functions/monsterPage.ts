@@ -124,11 +124,12 @@ export const monsterPageData = (game: string, slug: string): MonsterPageData | n
 	});
 
 	const items: GameItems = {};
-	[...(detail?.drops || []).map(drop => drop.item), ...data.farewell.items.map(entry => entry.item)].forEach(
-		item => {
-			if (data.items[item]) items[item] = data.items[item];
-		}
-	);
+	[
+		...(detail?.drops || []).map(drop => drop.item),
+		...data.farewell.items.map(entry => entry.item),
+	].forEach(item => {
+		if (data.items[item]) items[item] = data.items[item];
+	});
 
 	const main = entries[0];
 	const related = data.monsters
@@ -183,9 +184,9 @@ export const gameHasAreas = (game: string): boolean => {
 };
 
 const addedVersion = (entries: Monster[]): string | undefined =>
-	entries.length && entries.every(entry => entry.version && entry.version != 'Non-Pro') ?
-		entries[0].version
-	:	undefined;
+	entries.length && entries.every(entry => entry.version && entry.version != 'Non-Pro')
+		? entries[0].version
+		: undefined;
 
 const areaProgress = (area: string, worlds: string[]): number[] => {
 	const index = (world: string) => {
@@ -195,27 +196,40 @@ const areaProgress = (area: string, worlds: string[]): number[] => {
 	const cleared = area.match(/\(after clearing (.*)\)$/)?.[1];
 	return [
 		index(area.split(' : ')[0]),
-		!cleared ? -1
-		: cleared == 'the story' ? worlds.length + 1
-		: index(cleared),
+		!cleared ? -1 : cleared == 'the story' ? worlds.length + 1 : index(cleared),
 	];
 };
 
-export const gameAreasData = (game: string): { areas: GameArea[]; images: StringObject } => {
+export const gameAreasData = (
+	game: string
+): { areas: GameArea[]; images: StringObject } => {
 	const data = loadGame(game);
 	const worlds = worldsOrder[game] || [];
 	const areas: { [area: string]: AreaMonster[] } = {};
 	Object.entries(data.spawns).forEach(([name, spawns]) => {
-		const version = addedVersion(data.monsters.filter(monster => monster.name == name));
+		const version = addedVersion(
+			data.monsters.filter(monster => monster.name == name)
+		);
 		spawns.forEach(spawn =>
-			(areas[spawn.area] ??= []).push(version ? { name, spawn, version } : { name, spawn })
+			(areas[spawn.area] ??= []).push(
+				version ? { name, spawn, version } : { name, spawn }
+			)
 		);
 	});
 	return {
 		areas: Object.entries(areas)
-			.map(([area, monsters]) => ({ area, monsters, progress: areaProgress(area, worlds) }))
-			.sort((a, b) => a.progress[0] - b.progress[0] || a.progress[1] - b.progress[1])
+			.map(([area, monsters]) => ({
+				area,
+				monsters,
+				progress: areaProgress(area, worlds),
+			}))
+			.sort(
+				(a, b) => a.progress[0] - b.progress[0] || a.progress[1] - b.progress[1]
+			)
 			.map(({ area, monsters }) => ({ area, monsters })),
-		images: pickImages(require('../json/monstersImages.json'), Object.keys(data.spawns)),
+		images: pickImages(
+			require('../json/monstersImages.json'),
+			Object.keys(data.spawns)
+		),
 	};
 };

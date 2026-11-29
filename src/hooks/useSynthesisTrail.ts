@@ -28,10 +28,12 @@ export const findNode = (node: TrailNode, name: string): TrailNode | undefined =
 	node.name == name ? node : node.parents?.map(p => findNode(p, name)).find(Boolean);
 
 export const nodeAt = (roots: TrailNode[], path: number[]): TrailNode | undefined =>
-	path.slice(1).reduce<TrailNode | undefined>(
-		(node, step) => node?.parents?.[step],
-		roots[path[0]]
-	);
+	path
+		.slice(1)
+		.reduce<TrailNode | undefined>(
+			(node, step) => node?.parents?.[step],
+			roots[path[0]]
+		);
 
 const recipeParents = (recipe: string[]): TrailNode[] => {
 	const rank = recipe.find(isRank)?.split(' ').pop();
@@ -39,9 +41,11 @@ const recipeParents = (recipe: string[]): TrailNode[] => {
 	return recipe
 		.filter(token => !isCondition(token))
 		.map(token =>
-			isLower(token) ? { name: token, lower: true, plus }
-			: isFamily(token) ? { name: token, rank, plus }
-			: { name: token, plus }
+			isLower(token)
+				? { name: token, lower: true, plus }
+				: isFamily(token)
+					? { name: token, rank, plus }
+					: { name: token, plus }
 		);
 };
 
@@ -54,27 +58,31 @@ const recipeCost = (recipe: string[]) => {
 const bestRecipe = (recipes: string[][]) =>
 	recipes.slice().sort((a, b) => recipeCost(a) - recipeCost(b))[0];
 
-const defaultRecipe = (monster: Monster | undefined) => bestRecipe(monster?.synthesis || []);
+const defaultRecipe = (monster: Monster | undefined) =>
+	bestRecipe(monster?.synthesis || []);
 
 const simplestRecipe = (result: Monster | undefined, parent: string) =>
 	bestRecipe((result?.synthesis || []).filter(recipe => recipe.includes(parent)));
 
 const hasLeaf = (node: TrailNode, name: string): boolean =>
-	node.parents?.length ?
-		node.parents.some(parent => hasLeaf(parent, name))
-	:	node.name == name;
+	node.parents?.length
+		? node.parents.some(parent => hasLeaf(parent, name))
+		: node.name == name;
 
 const fillLeaf = (node: TrailNode, subtree: TrailNode): TrailNode =>
-	node.parents?.length ?
-		{ ...node, parents: node.parents.map(parent => fillLeaf(parent, subtree)) }
-	: node.name == subtree.name ? subtree
-	: node;
+	node.parents?.length
+		? { ...node, parents: node.parents.map(parent => fillLeaf(parent, subtree)) }
+		: node.name == subtree.name
+			? subtree
+			: node;
 
 const expandedNode = (roots: TrailNode[], name: string): TrailNode | undefined => {
 	const find = (node: TrailNode): TrailNode | undefined =>
-		!node.parents?.length ? undefined
-		: node.name == name ? node
-		: node.parents.map(find).find(Boolean);
+		!node.parents?.length
+			? undefined
+			: node.name == name
+				? node
+				: node.parents.map(find).find(Boolean);
 	return roots.map(find).find(Boolean);
 };
 
@@ -86,7 +94,9 @@ const prune = (node: TrailNode, steps: number[]): TrailNode => {
 	const [step, ...rest] = steps;
 	return {
 		...node,
-		parents: node.parents?.map((parent, i) => (i == step ? prune(parent, rest) : parent)),
+		parents: node.parents?.map((parent, i) =>
+			i == step ? prune(parent, rest) : parent
+		),
 	};
 };
 

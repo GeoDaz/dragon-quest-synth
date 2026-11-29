@@ -13,7 +13,13 @@ const MockMonster = ({
 }) => {
 	const { translateMonster } = useTranslate();
 	return (
-		<span className={makeClassName('home-mon', `home-mon-${size}`, missing && 'missing')}>
+		<span
+			className={makeClassName(
+				'home-mon',
+				`home-mon-${size}`,
+				missing && 'missing'
+			)}
+		>
 			<LineImage name={name} title={translateMonster(name)} loadable={false} />
 		</span>
 	);

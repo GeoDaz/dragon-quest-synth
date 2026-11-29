@@ -40,9 +40,7 @@ async function scrapeImage(name, url) {
 		return;
 	}
 
-	const image = doc.querySelector(
-		'.portable-infobox .image-thumbnail img'
-	);
+	const image = doc.querySelector('.portable-infobox .image-thumbnail img');
 	if (image) {
 		const src = image.src;
 		let value;

@@ -47,16 +47,16 @@ const SearchBar: React.FC<Props> = ({
 					selection === null
 						? 0
 						: selection == NB_PREVIEW - 1
-						? null
-						: selection + 1
+							? null
+							: selection + 1
 				);
 			} else if (e.key == 'ArrowUp') {
 				setSelection(
 					selection === null
 						? NB_PREVIEW - 1
 						: selection === 0
-						? null
-						: selection - 1
+							? null
+							: selection - 1
 				);
 			}
 		}

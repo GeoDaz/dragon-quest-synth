@@ -25,7 +25,11 @@ const GameHeader = ({
 						key={_game.key}
 						className="game-card-col col-4 col-sm-3 d-flex mb-2 mb-md-3 mb-lg-4"
 					>
-						<GameCard game={_game} currentGame={game.key} href={cardHref(_game)} />
+						<GameCard
+							game={_game}
+							currentGame={game.key}
+							href={cardHref(_game)}
+						/>
 					</div>
 				))}
 		</div>

@@ -15,17 +15,34 @@ const parse = file => {
 	return pairs;
 };
 
-const all = [...parse('./src/json/ignored/DQMJ2-history.diff'), ...parse('./src/json/ignored/DQMJ3Pro-history.diff')];
+const all = [
+	...parse('./src/json/ignored/DQMJ2-history.diff'),
+	...parse('./src/json/ignored/DQMJ3Pro-history.diff'),
+];
 
 // collapse chains (old->mid, mid->new) and dedupe; keep last (newest) target per old
 const map = {};
 for (const [o, n] of all) map[o] = n;
 // resolve chains
-const resolve = k => { const seen = new Set(); let v = k; while (map[v] && !seen.has(v)) { seen.add(v); v = map[v]; } return v; };
+const resolve = k => {
+	const seen = new Set();
+	let v = k;
+	while (map[v] && !seen.has(v)) {
+		seen.add(v);
+		v = map[v];
+	}
+	return v;
+};
 const final = {};
-for (const o of Object.keys(map)) { const r = resolve(o); if (r !== o) final[o] = r; }
+for (const o of Object.keys(map)) {
+	const r = resolve(o);
+	if (r !== o) final[o] = r;
+}
 
 console.log('raw in-place rename pairs:', all.length);
 console.log('distinct old->new (chain-resolved):', Object.keys(final).length);
 for (const [o, n] of Object.entries(final).sort()) console.log(`  "${o}" -> "${n}"`);
-fs.writeFileSync('./src/json/ignored/manual-renames.json', JSON.stringify(final, null, 2));
+fs.writeFileSync(
+	'./src/json/ignored/manual-renames.json',
+	JSON.stringify(final, null, 2)
+);

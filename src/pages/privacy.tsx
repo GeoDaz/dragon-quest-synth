@@ -21,16 +21,14 @@ const PagePrivacy = () => {
 				metatitle="Politique de confidentialité"
 				metadescription="Les données que Dragon Quest Synthesis traite, et celles qu'il ne traite pas."
 			>
-				<p className="text-muted">
-					Dernière mise à jour : {LEGAL_UPDATED_AT_FR}
-				</p>
+				<p className="text-muted">Dernière mise à jour : {LEGAL_UPDATED_AT_FR}</p>
 
 				<p>
 					Dragon Quest Synthesis est un projet de fan gratuit et non commercial,
 					accessible à l&apos;adresse <Link href="/">{SITE_URL}</Link>. Cette
 					page explique ce que nous collectons, pourquoi, et ce que vous pouvez
-					y faire. La réponse courte : il n&apos;y a pas de compte, pas de mot de
-					passe, pas de base de données de membres. Vous pouvez utiliser la
+					y faire. La réponse courte : il n&apos;y a pas de compte, pas de mot
+					de passe, pas de base de données de membres. Vous pouvez utiliser la
 					totalité du site sans nous donner quoi que ce soit.
 				</p>
 
@@ -64,19 +62,19 @@ const PagePrivacy = () => {
 				<p>
 					Lorsque vous demandez le téléchargement d&apos;une ligne au format
 					image, le contenu de cette ligne — y compris les images personnalisées
-					qu&apos;elle contient — est transmis à notre service de rendu, le temps
-					de produire le fichier PNG qui vous est renvoyé. Ce contenu n&apos;est
-					pas conservé après la génération, et il n&apos;est associé à aucune
-					identité puisque nous n&apos;en avons aucune. Si vous préférez que rien
-					ne sorte de votre navigateur, l&apos;export au format code reste
-					entièrement local.
+					qu&apos;elle contient — est transmis à notre service de rendu, le
+					temps de produire le fichier PNG qui vous est renvoyé. Ce contenu
+					n&apos;est pas conservé après la génération, et il n&apos;est associé
+					à aucune identité puisque nous n&apos;en avons aucune. Si vous
+					préférez que rien ne sorte de votre navigateur, l&apos;export au
+					format code reste entièrement local.
 				</p>
 
 				<h2>4. Mesure d&apos;audience</h2>
 				<p>
-					Nous utilisons Vercel Analytics, qui compte les pages vues sans cookie,
-					sans identifiant publicitaire et sans construire de profil. Cet outil
-					ne vous suit pas sur d&apos;autres sites.
+					Nous utilisons Vercel Analytics, qui compte les pages vues sans
+					cookie, sans identifiant publicitaire et sans construire de profil.
+					Cet outil ne vous suit pas sur d&apos;autres sites.
 				</p>
 
 				<h2>5. Hébergement</h2>
@@ -85,44 +83,46 @@ const PagePrivacy = () => {
 					l&apos;emplacement le plus proche de vous. Comme tout serveur web,
 					celui qui vous répond voit votre adresse IP le temps de la requête.
 					Certaines images de monstres sont chargées directement par votre
-					navigateur depuis des sources externes, qui voient donc également votre
-					adresse IP, comme pour n&apos;importe quelle image sur le web.
+					navigateur depuis des sources externes, qui voient donc également
+					votre adresse IP, comme pour n&apos;importe quelle image sur le web.
 				</p>
 
 				<h2>6. Base légale (visiteurs de l&apos;EEE et du Royaume-Uni)</h2>
 				<ul>
 					<li>
 						<strong>Statistiques agrégées</strong> — intérêt légitime à savoir
-						si le site fonctionne et s&apos;il est utilisé, à partir de données
-						qui ne vous identifient pas.
+						si le site fonctionne et s&apos;il est utilisé, à partir de
+						données qui ne vous identifient pas.
 					</li>
 					<li>
-						<strong>Génération d&apos;images</strong> — exécution du service que
-						vous demandez : nous ne pouvons pas produire l&apos;image sans
+						<strong>Génération d&apos;images</strong> — exécution du service
+						que vous demandez : nous ne pouvons pas produire l&apos;image sans
 						recevoir la ligne à dessiner.
 					</li>
 				</ul>
 
 				<h2>7. Durée de conservation</h2>
 				<p>
-					Nous ne conservons pas de données vous concernant. Le contenu envoyé au
-					service de rendu est traité puis abandonné. Les statistiques
+					Nous ne conservons pas de données vous concernant. Le contenu envoyé
+					au service de rendu est traité puis abandonné. Les statistiques
 					d&apos;audience sont agrégées et ne permettent pas de revenir à un
 					visiteur.
 				</p>
 
 				<h2>8. Vos droits</h2>
 				<p>
-					Vous pouvez nous demander l&apos;accès, la rectification, l&apos;export
-					ou la suppression de vos données, et vous opposer à leur traitement.
-					Comme nous ne détenons aucun compte, il n&apos;y a en pratique rien à
-					extraire ni à supprimer de notre côté, mais écrivez-nous sur notre{' '}
+					Vous pouvez nous demander l&apos;accès, la rectification,
+					l&apos;export ou la suppression de vos données, et vous opposer à leur
+					traitement. Comme nous ne détenons aucun compte, il n&apos;y a en
+					pratique rien à extraire ni à supprimer de notre côté, mais
+					écrivez-nous sur notre{' '}
 					<a href={DISCORD_URL} target="_blank" rel="noreferrer">
 						serveur Discord
 					</a>{' '}
 					et nous répondrons sous 30 jours. Si vous résidez dans l&apos;EEE et
-					estimez que nous avons mal traité vos données, vous pouvez saisir votre
-					autorité nationale de protection des données — en France, la CNIL.
+					estimez que nous avons mal traité vos données, vous pouvez saisir
+					votre autorité nationale de protection des données — en France, la
+					CNIL.
 				</p>
 
 				<h2>9. Mineurs</h2>
@@ -142,16 +142,16 @@ const PagePrivacy = () => {
 						lignes, à votre demande.
 					</li>
 					<li>
-						<strong>Ko-fi</strong> — dons, uniquement si vous choisissez d&apos;y
-						aller.
+						<strong>Ko-fi</strong> — dons, uniquement si vous choisissez
+						d&apos;y aller.
 					</li>
 				</ul>
 
 				<h2>11. Modifications</h2>
 				<p>
-					Si nous modifions cette politique d&apos;une manière qui vous concerne,
-					nous mettrons à jour la date en haut de cette page et l&apos;annoncerons
-					sur notre serveur Discord.
+					Si nous modifions cette politique d&apos;une manière qui vous
+					concerne, nous mettrons à jour la date en haut de cette page et
+					l&apos;annoncerons sur notre serveur Discord.
 				</p>
 
 				<h2>12. Contact</h2>
@@ -162,7 +162,8 @@ const PagePrivacy = () => {
 				</p>
 
 				<p className="mt-4">
-					Voir aussi nos <Link href="/terms">conditions d&apos;utilisation</Link>.
+					Voir aussi nos{' '}
+					<Link href="/terms">conditions d&apos;utilisation</Link>.
 				</p>
 			</Layout>
 		);
@@ -197,9 +198,9 @@ const PagePrivacy = () => {
 			<p>
 				We set no advertising or analytics cookies. The line you build in the{' '}
 				<Link href="/build">Builder</Link> is saved in your browser&apos;s local
-				storage so you find it again when you come back. It is never sent to us and
-				never leaves your device: clearing the site&apos;s data in your browser
-				erases it for good.
+				storage so you find it again when you come back. It is never sent to us
+				and never leaves your device: clearing the site&apos;s data in your
+				browser erases it for good.
 			</p>
 			<p>
 				The same goes for images you add to a line yourself — your browser reads
@@ -209,8 +210,8 @@ const PagePrivacy = () => {
 			<h2>3. The image rendering service</h2>
 			<p>
 				When you ask to download a line as an image, that line&apos;s content —
-				including any custom images in it — is sent to our rendering service for as
-				long as it takes to produce the PNG returned to you. The content is not
+				including any custom images in it — is sent to our rendering service for
+				as long as it takes to produce the PNG returned to you. The content is not
 				kept after rendering, and it is tied to no identity because we hold none.
 				If you would rather nothing left your browser, the code export is entirely
 				local.
@@ -219,17 +220,17 @@ const PagePrivacy = () => {
 			<h2>4. Audience measurement</h2>
 			<p>
 				We use Vercel Analytics, which counts page views without cookies, without
-				advertising identifiers, and without building a profile of you. It does not
-				track you across other websites.
+				advertising identifiers, and without building a profile of you. It does
+				not track you across other websites.
 			</p>
 
 			<h2>5. Hosting</h2>
 			<p>
 				The site is served by Vercel&apos;s content delivery network from the
-				location nearest to you. As with any web server, the one answering you sees
-				your IP address for the duration of the request. Some monster artwork is
-				loaded directly from external sources by your browser, which means those
-				servers also see your IP address, as with any image on the web.
+				location nearest to you. As with any web server, the one answering you
+				sees your IP address for the duration of the request. Some monster artwork
+				is loaded directly from external sources by your browser, which means
+				those servers also see your IP address, as with any image on the web.
 			</p>
 
 			<h2>6. Why we are allowed to process it (EEA/UK visitors)</h2>
@@ -240,23 +241,23 @@ const PagePrivacy = () => {
 					you.
 				</li>
 				<li>
-					<strong>Image rendering</strong> — performing the service you asked for:
-					we cannot draw the image without receiving the line to draw.
+					<strong>Image rendering</strong> — performing the service you asked
+					for: we cannot draw the image without receiving the line to draw.
 				</li>
 			</ul>
 
 			<h2>7. How long we keep it</h2>
 			<p>
 				We keep no data about you. Content sent to the rendering service is
-				processed and then discarded. Audience figures are aggregated and cannot be
-				traced back to a visitor.
+				processed and then discarded. Audience figures are aggregated and cannot
+				be traced back to a visitor.
 			</p>
 
 			<h2>8. Your rights</h2>
 			<p>
 				You can ask us to access, correct, export, or delete your data, and object
-				to its processing. Since we hold no account, there is in practice nothing on
-				our side to extract or erase, but write to us on our{' '}
+				to its processing. Since we hold no account, there is in practice nothing
+				on our side to extract or erase, but write to us on our{' '}
 				<a href={DISCORD_URL} target="_blank" rel="noreferrer">
 					Discord server
 				</a>{' '}
@@ -267,8 +268,8 @@ const PagePrivacy = () => {
 
 			<h2>9. Children</h2>
 			<p>
-				The site is open to everyone and collects no sign-up data, therefore no data
-				from children.
+				The site is open to everyone and collects no sign-up data, therefore no
+				data from children.
 			</p>
 
 			<h2>10. Third parties we rely on</h2>
@@ -278,8 +279,8 @@ const PagePrivacy = () => {
 					audience measurement.
 				</li>
 				<li>
-					<strong>Our rendering service</strong> — generates line images, at your
-					request.
+					<strong>Our rendering service</strong> — generates line images, at
+					your request.
 				</li>
 				<li>
 					<strong>Ko-fi</strong> — donations, only if you choose to go there.
@@ -288,8 +289,8 @@ const PagePrivacy = () => {
 
 			<h2>11. Changes</h2>
 			<p>
-				If we change this policy in a way that affects you, we will update the date
-				at the top of this page and announce it on our Discord server.
+				If we change this policy in a way that affects you, we will update the
+				date at the top of this page and announce it on our Discord server.
 			</p>
 
 			<h2>12. Contact</h2>

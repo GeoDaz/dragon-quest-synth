@@ -74,14 +74,14 @@ const ReserveSidebar: React.FC<Props> = ({
 	}, [entries, monsters, ranks]);
 	const goalItems = useMemo(
 		() =>
-			open ?
-				goals
-					.filter(name => monsters[name])
-					.map(name => ({
-						goal: monsters[name],
-						recipes: goalRecipes(monsters[name], monsters, stock, ranks),
-					}))
-			:	[],
+			open
+				? goals
+						.filter(name => monsters[name])
+						.map(name => ({
+							goal: monsters[name],
+							recipes: goalRecipes(monsters[name], monsters, stock, ranks),
+						}))
+				: [],
 		[open, goals, monsters, stock, ranks]
 	);
 	const total = entries.reduce((sum, entry) => sum + entry.count, 0);
@@ -196,7 +196,7 @@ const ReserveSidebar: React.FC<Props> = ({
 										<Icon name="trash" />
 									</button>
 								</h3>
-								{filteredGoals.length ?
+								{filteredGoals.length ? (
 									<ul className="reserve-options">
 										{filteredGoals.map(({ goal, recipes }) => (
 											<GoalRow
@@ -207,10 +207,11 @@ const ReserveSidebar: React.FC<Props> = ({
 											/>
 										))}
 									</ul>
-								:	<p className="reserve-empty">
+								) : (
+									<p className="reserve-empty">
 										{translateUI('No result.')}
 									</p>
-								}
+								)}
 							</section>
 						)}
 						<section className="reserve-section">
@@ -221,7 +222,7 @@ const ReserveSidebar: React.FC<Props> = ({
 									<span className="reserve-count">{total}</span>
 								)}
 							</h3>
-							{filteredEntries.length ?
+							{filteredEntries.length ? (
 								<ul className="reserve-list">
 									{filteredEntries.map(entry => (
 										<ReserveRow
@@ -234,17 +235,18 @@ const ReserveSidebar: React.FC<Props> = ({
 										/>
 									))}
 								</ul>
-							: entries.length ?
+							) : entries.length ? (
 								<p className="reserve-empty">
 									{translateUI('No result.')}
 								</p>
-							:	<p className="reserve-empty">
+							) : (
+								<p className="reserve-empty">
 									{translateUI('Your reserve is empty.')}{' '}
 									{translateUI(
 										'Add monsters from the list to see what you can synthesize.'
 									)}
 								</p>
-							}
+							)}
 						</section>
 						{!!entries.length && (
 							<section className="reserve-section">
@@ -254,7 +256,7 @@ const ReserveSidebar: React.FC<Props> = ({
 										{filteredOptions.length}
 									</span>
 								</h3>
-								{filteredOptions.length ?
+								{filteredOptions.length ? (
 									<>
 										<ul className="reserve-options">
 											{filteredOptions
@@ -279,16 +281,17 @@ const ReserveSidebar: React.FC<Props> = ({
 											</button>
 										)}
 									</>
-								: options.length ?
+								) : options.length ? (
 									<p className="reserve-empty">
 										{translateUI('No result.')}
 									</p>
-								:	<p className="reserve-empty">
+								) : (
+									<p className="reserve-empty">
 										{translateUI(
 											'No synthesis available with this reserve.'
 										)}
 									</p>
-								}
+								)}
 							</section>
 						)}
 					</div>
@@ -380,14 +383,15 @@ const GoalRow = ({
 				<MonsterImg name={goal.name} small title={label} />
 				<span className="reserve-option-body">
 					<span className="reserve-name">{label}</span>
-					{recipes.length ?
+					{recipes.length ? (
 						(unfolded ? recipes : recipes.slice(0, 1)).map((recipe, i) => (
 							<GoalRecipeLine key={i} recipe={recipe} />
 						))
-					:	<span className="reserve-goal-none">
+					) : (
+						<span className="reserve-goal-none">
 							{translateUI('No synthesis for this monster.')}
 						</span>
-					}
+					)}
 				</span>
 			</AnchorLink>
 			<span className="reserve-option-marks">
@@ -410,9 +414,7 @@ const GoalRow = ({
 							unfolded ? 'Hide other syntheses' : 'Show other syntheses'
 						)}
 					>
-						{unfolded ?
-							<Icon name="chevron-up" />
-						:	`+${recipes.length - 1}`}
+						{unfolded ? <Icon name="chevron-up" /> : `+${recipes.length - 1}`}
 					</button>
 				)}
 			</span>
@@ -438,40 +440,40 @@ const GoalRecipeLine = ({ recipe }: { recipe: GoalRecipe }) => {
 				!!combo && 'ready'
 			)}
 		>
-			{combo ?
-				combo.map(parent => (
-					<span key={parent.name} className="reserve-parent">
-						<MonsterImg
-							name={parent.name}
-							small
-							title={translateMonster(parent.name)}
-						/>
-						{parent.count > 1 && (
-							<span className="reserve-times">×{parent.count}</span>
-						)}
-					</span>
-				))
-			:	parts.map((part, i) => (
-					<span
-						key={i}
-						className={makeClassName(
-							'reserve-parent reserve-goal-part',
-							part.ok ? 'owned' : 'missing'
-						)}
-					>
-						{part.kind == 'lower' ?
-							<Lower />
-						: part.kind == 'family' ?
-							<Family name={familyOf(part.token)} />
-						:	<MonsterImg
-								name={part.token}
+			{combo
+				? combo.map(parent => (
+						<span key={parent.name} className="reserve-parent">
+							<MonsterImg
+								name={parent.name}
 								small
-								title={translateMonster(part.token)}
+								title={translateMonster(parent.name)}
 							/>
-						}
-					</span>
-				))
-			}
+							{parent.count > 1 && (
+								<span className="reserve-times">×{parent.count}</span>
+							)}
+						</span>
+					))
+				: parts.map((part, i) => (
+						<span
+							key={i}
+							className={makeClassName(
+								'reserve-parent reserve-goal-part',
+								part.ok ? 'owned' : 'missing'
+							)}
+						>
+							{part.kind == 'lower' ? (
+								<Lower />
+							) : part.kind == 'family' ? (
+								<Family name={familyOf(part.token)} />
+							) : (
+								<MonsterImg
+									name={part.token}
+									small
+									title={translateMonster(part.token)}
+								/>
+							)}
+						</span>
+					))}
 			{!!rank && (
 				<span
 					className={makeClassName(
