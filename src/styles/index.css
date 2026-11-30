@@ -339,7 +339,7 @@ a .spinner-grow {
 
 .navbar > .container-fluid {
 	--bs-gutter-x: 1.5em;
-	gap: 1.5em;
+	gap: 0 1em;
 }
 
 .navbar.navbar-dark {
@@ -4805,4 +4805,13 @@ a.talent-recipe-link:focus-visible {
 .navbar .licence-panel .nav-link.active {
 	background-color: rgba(var(--bs-primary-rgb), 0.35);
 	color: white;
+}
+
+.navbar .licence-nav-measure {
+	position: absolute;
+	top: 0;
+	left: 0;
+	flex-direction: row;
+	visibility: hidden;
+	pointer-events: none;
 }
