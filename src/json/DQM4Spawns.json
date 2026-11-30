@@ -5,6 +5,16 @@
 			"time": "always"
 		}
 	],
+	"Bludgerigar": [
+		{
+			"area": "KarekiPlain",
+			"time": "always"
+		},
+		{
+			"area": "KarekiWetland",
+			"time": "always"
+		}
+	],
 	"Bubble Slime": [
 		{
 			"area": "KarekiShrineB1F",
@@ -79,6 +89,16 @@
 			"time": "night"
 		}
 	],
+	"Gloomy Grublin": [
+		{
+			"area": "KarekiPlain",
+			"time": "always"
+		},
+		{
+			"area": "KarekiWetland",
+			"time": "always"
+		}
+	],
 	"Hammerhood": [
 		{
 			"area": "KarekiPlain",
@@ -137,6 +157,12 @@
 			"time": "always"
 		}
 	],
+	"Platypup": [
+		{
+			"area": "KarekiPlain",
+			"time": "always"
+		}
+	],
 	"Pteranodon": [
 		{
 			"area": "KarekiWasteland",
@@ -181,7 +207,21 @@
 			"time": "always"
 		}
 	],
+	"Slime Stack": [
+		{
+			"area": "KarekiPlain",
+			"time": "always"
+		},
+		{
+			"area": "KarekiWetland",
+			"time": "always"
+		}
+	],
 	"Stark Raven": [
+		{
+			"area": "KarekiPlain",
+			"time": "always"
+		},
 		{
 			"area": "KarekiWasteland",
 			"time": "always"
