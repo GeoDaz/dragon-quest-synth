@@ -211,6 +211,12 @@
 				]
 			},
 			{
+				"name": "Slick Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [["Bubble Slime", "Molten Slime"]]
+			},
+			{
 				"name": "Dark Slime",
 				"rank": "E",
 				"family": "Slime",
@@ -346,6 +352,15 @@
 			}
 		],
 		"C": [
+			{
+				"name": "Pasty Pastry",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Goonache Goodie", "Shivery Shrubbery"],
+					["Goonache Goodie", "Slimecicle"]
+				]
+			},
 			{
 				"name": "Jester Slime",
 				"rank": "C",
@@ -962,16 +977,34 @@
 				"synthesis": [["Icy Dragling", "Phoenix"]]
 			},
 			{
+				"name": "Indignus",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Rugius", "Dread Dragooner"]]
+			},
+			{
 				"name": "Dread Dragon",
 				"rank": "A",
 				"family": "Dragon",
 				"synthesis": [["Green Dragon", "Golem"]]
 			},
 			{
+				"name": "Alizarin",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Cactolotl", "Fouler Jowler"]]
+			},
+			{
 				"name": "Alabast Dragon",
 				"rank": "A",
 				"family": "Dragon",
 				"synthesis": [["Great Dragon", "Emperor Slime"]]
+			},
+			{
+				"name": "Rugius",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Hyperanemon", "Mandrake Marshal"]]
 			},
 			{
 				"name": "Mechan-O'-Wyrm",
@@ -990,6 +1023,12 @@
 			}
 		],
 		"S": [
+			{
+				"name": "King Korol",
+				"rank": "S",
+				"family": "Dragon",
+				"synthesis": [["Hargon", "Rashaverak"]]
+			},
 			{
 				"name": "Greygnarl",
 				"rank": "S",
@@ -1423,6 +1462,24 @@
 				"synthesis": [["Ursa Major", "Silvapithecus"]]
 			},
 			{
+				"name": "Maniacal Mole",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Mischievous Mole", "Stainless Scrapper"]]
+			},
+			{
+				"name": "くろももじゃ",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Splatypunk", "Devil Maru"]]
+			},
+			{
+				"name": "ごわごわコットン",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Rotten Cotton", "Grudge Djinn"]]
+			},
+			{
 				"name": "Hippoblockomus",
 				"rank": "C",
 				"family": "Beast",
@@ -1498,6 +1555,21 @@
 				]
 			},
 			{
+				"name": "Kon The Knight",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [["Revaulting Horse", "Orobas"]]
+			},
+			{
+				"name": "Don Mole",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Maniacal Mole", "Greater Platypunk"],
+					["Maniacal Mole", "Hammerhood Honcho"]
+				]
+			},
+			{
 				"name": "Eyevory Tusk-Tusk",
 				"rank": "B",
 				"family": "Beast",
@@ -1545,6 +1617,12 @@
 		],
 		"A": [
 			{
+				"name": "Fouler Jowler",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Jowler", "King Slick Slime"]]
+			},
+			{
 				"name": "Purrgatroyd",
 				"rank": "A",
 				"family": "Beast",
@@ -1561,6 +1639,12 @@
 				"rank": "A",
 				"family": "Beast",
 				"synthesis": [["Panda Pilgrim", "Mandrake Marshal"]]
+			},
+			{
+				"name": "Evil Sir Leopold",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Dark Sabrecat", "Wight King"]]
 			}
 		],
 		"S": [
@@ -1569,6 +1653,14 @@
 				"rank": "S",
 				"family": "Beast",
 				"synthesis": [["Eyevory Tusk-Tusk", "Wyrmhole Dragon"]]
+			},
+			{
+				"name": "Greater Platypink",
+				"rank": "S",
+				"family": "Beast",
+				"synthesis": [
+					["Greater Platypunk", "くろももじゃ", "Slime Snack", "Slabbit"]
+				]
 			}
 		]
 	},
@@ -1841,6 +1933,12 @@
 				"synthesis": [["Cyclown", "Wyrtle"]]
 			},
 			{
+				"name": "枯れころがし",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [["Cactiball", "Karebana Drago"]]
+			},
+			{
 				"name": "Zaptile",
 				"rank": "D",
 				"family": "Nature",
@@ -1992,6 +2090,12 @@
 		],
 		"B": [
 			{
+				"name": "Arachtagon",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [["Armoured Scorpion", "Jerkules"]]
+			},
+			{
 				"name": "Cosmic Chimaera",
 				"rank": "B",
 				"family": "Nature",
@@ -2000,6 +2104,12 @@
 					["Chimaera", "Luneyetic"],
 					["Chimaera", "Drackyma"]
 				]
+			},
+			{
+				"name": "Slayer Of The Sands",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [["Kriller Killer", "Cactolotl"]]
 			},
 			{
 				"name": "Tuffpoise",
@@ -2082,6 +2192,12 @@
 				"rank": "A",
 				"family": "Nature",
 				"synthesis": [["Armoured Scorpion", "Metal King Slime"]]
+			},
+			{
+				"name": "Gripevine",
+				"rank": "A",
+				"family": "Nature",
+				"synthesis": [["Chewlip", "Fluzula"]]
 			}
 		],
 		"S": [
@@ -2090,6 +2206,12 @@
 				"rank": "S",
 				"family": "Nature",
 				"synthesis": [["Firebird", "Snowbird", "Gangleclaw", "Phoenix"]]
+			},
+			{
+				"name": "Snipevine",
+				"rank": "S",
+				"family": "Nature",
+				"synthesis": [["Gripevine", "King Jester Slime"]]
 			}
 		]
 	},
@@ -2649,6 +2771,12 @@
 				"synthesis": [["Metal Heavy", "Killing Machine"]]
 			},
 			{
+				"name": "Gyldygga",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [["Balhib", "Buffalogre"]]
+			},
+			{
 				"name": "DrakMachine",
 				"rank": "A",
 				"family": "Material",
@@ -2909,6 +3037,15 @@
 				"synthesis": [
 					["Demon Family", "Undead Family", "Rank E"],
 					["Hangelabra", "Prestidigitator (Alt)"]
+				]
+			},
+			{
+				"name": "Wizened Wizard",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Prestidigitator (Alt)", "Shell Slime"],
+					["Prestidigitator (Alt)", "Undead Family"]
 				]
 			},
 			{
@@ -3218,6 +3355,12 @@
 				"synthesis": [["Merman", "Belial"]]
 			},
 			{
+				"name": "Gemon",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Gryphon", "Dark Sabrecat"]]
+			},
+			{
 				"name": "Lieutenant Hootingham-Gore",
 				"rank": "A",
 				"family": "Demon",
@@ -3261,6 +3404,12 @@
 					["Delusionist", "Cumulus Rex"],
 					["Delusionist", "Baleen Mage"]
 				]
+			},
+			{
+				"name": "Booga",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Pruslas", "Arachtagon"]]
 			},
 			{
 				"name": "Garboyle",
@@ -3531,6 +3680,12 @@
 		],
 		"D": [
 			{
+				"name": "Devil Maru",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Mummy Boy", "Bodkin Fletcher"]]
+			},
+			{
 				"name": "Soulspawn",
 				"rank": "D",
 				"family": "Undead",
@@ -3566,6 +3721,12 @@
 				"rank": "D",
 				"family": "Undead",
 				"synthesis": [["Skeleton Soldier", "Lump Shaman"]]
+			},
+			{
+				"name": "ドクロイド",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Skeleton Soldier", "Cannonbrawler"]]
 			},
 			{
 				"name": "Dragon Zombie",
@@ -3661,6 +3822,15 @@
 				"synthesis": [["Skeleton Swordsman", "Harmour"]]
 			},
 			{
+				"name": "Grudge Djinn",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Hex Hellmet", "Sculptrice"],
+					["Hex Hellmet", "Living Statue"]
+				]
+			},
+			{
 				"name": "Grincinerator",
 				"rank": "C",
 				"family": "Undead",
@@ -3681,6 +3851,12 @@
 			}
 		],
 		"B": [
+			{
+				"name": "Haunted Housekeeper",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Prestidigitator (Alt)", "Cross Bones"]]
+			},
 			{
 				"name": "Wight Prowler",
 				"rank": "B",
@@ -3767,6 +3943,18 @@
 		],
 		"A": [
 			{
+				"name": "Tyriant",
+				"rank": "A",
+				"family": "Undead",
+				"synthesis": [["Night Knight", "Slayer Of The Sands"]]
+			},
+			{
+				"name": "Night Knight",
+				"rank": "A",
+				"family": "Undead",
+				"synthesis": [["Fright Knight", "Alarmour"]]
+			},
+			{
 				"name": "Hell Gladiator",
 				"rank": "A",
 				"family": "Undead",
@@ -3780,6 +3968,14 @@
 				"rank": "A",
 				"family": "Undead",
 				"synthesis": [["Shadow", "Demon-At-Arms"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Bones Of Baramos",
+				"rank": "S",
+				"family": "Undead",
+				"synthesis": [["Baramos", "Drakenstein"]]
 			}
 		]
 	},
@@ -3814,6 +4010,14 @@
 				"synthesis": [["Vampire Succubat", "Mariella"]]
 			},
 			{
+				"name": "グルゴーマ",
+				"rank": "A",
+				"family": "???",
+				"synthesis": [
+					["枯れころがし", "むくろむしゃ", "ごわごわコットン", "バエジェンヌ"]
+				]
+			},
+			{
 				"name": "Damniuni",
 				"rank": "A",
 				"family": "???",
@@ -3840,6 +4044,12 @@
 		],
 		"S": [
 			{
+				"name": "Rhapthorne II",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Dhoulmagus", "Gemon"]]
+			},
+			{
 				"name": "Orgodemir",
 				"rank": "S",
 				"family": "???",
@@ -3848,10 +4058,35 @@
 				]
 			},
 			{
+				"name": "凶座長グルゴーマ",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["グルゴーマ", "DarkCrystal"]]
+			},
+			{
+				"name": "Bishop Ladja",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [
+					[
+						"Slon The Rook",
+						"Kon The Knight",
+						"Haunted Housekeeper",
+						"Winter Queen"
+					]
+				]
+			},
+			{
 				"name": "Malroth",
 				"rank": "S",
 				"family": "???",
 				"synthesis": [["Hargon", "True Dragonlord"]]
+			},
+			{
+				"name": "邪黒鳥テペル",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["聖鳥テペル", "凶座長グルゴーマ"]]
 			},
 			{
 				"name": "Razerburn",
@@ -3864,6 +4099,18 @@
 				"rank": "S",
 				"family": "???",
 				"synthesis": [["Prism Peacock", "Mono-Pod"]]
+			},
+			{
+				"name": "聖鳥テペル",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["聖鳥エルロ", "Fluffy", "Scruffy", "Fuzzy"]]
+			},
+			{
+				"name": "Mordegon",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Jasper", "Alizarin", "Gyldygga", "Booga"]]
 			},
 			{
 				"name": "Corvus",
@@ -3879,16 +4126,40 @@
 				]
 			},
 			{
+				"name": "Mortamor",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Murdaw", "Uberkilling Machine"]]
+			},
+			{
 				"name": "Psaro The Manslayer",
 				"rank": "S",
 				"family": "???",
 				"synthesis": [["Aamon", "Pruslas", "Rashaverak", "Barbatos"]]
 			},
 			{
+				"name": "Dhoulmagus",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Evil Sir Leopold", "Don Mole"]]
+			},
+			{
 				"name": "Hargon",
 				"rank": "S",
 				"family": "???",
 				"synthesis": [["Atlas", "Pazuzu", "Belial", "Mariella"]]
+			},
+			{
+				"name": "Fuzzy",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Greater Platypink", "Kamashki"]]
+			},
+			{
+				"name": "Jasper",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Indignus", "Tyriant"]]
 			},
 			{
 				"name": "Nimzo",
