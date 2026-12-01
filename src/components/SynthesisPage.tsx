@@ -54,7 +54,7 @@ import useReserve from '@/hooks/useReserve';
 import ScrollUp from '@/components/ScrollUp';
 import GameCard from '@/components/GameCard';
 import { Game } from '@/types/Game';
-import { games, gameMetaDescription } from '@/functions/games';
+import { games, gameMetaDescription, gameMetaImage } from '@/functions/games';
 import Rank from '@/components/Monster/Rank';
 import useFamilyAccordion from '@/hooks/useFamilyAccordion';
 import useStickyBar from '@/hooks/useStickyBar';
@@ -473,6 +473,7 @@ const PageLines: React.FC<Props> = props => {
 				hasSpawns,
 				isFr
 			)}
+			metaimg={gameMetaImage(game)}
 			breadcrumb={[{ name: translateGame(game), path: `/game/${game.key}` }]}
 			className="overflow-visible"
 		>

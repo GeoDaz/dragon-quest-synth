@@ -10,7 +10,7 @@ import { SpawnWhen, TIME_ICONS, TIME_LABELS } from '@/components/Monster/Monster
 import { gameHasTalentRecipes } from '@/components/SynthesisPage';
 import { ImagesContext } from '@/context/images';
 import { gameAreasData, gameHasAreas, GameArea } from '@/functions/monsterPage';
-import { games } from '@/functions/games';
+import { games, gameMetaImage } from '@/functions/games';
 import { monsterPath } from '@/functions';
 import { areasNames, seasonsIcons, weathersIcons } from '@/consts/data';
 import useTranslate from '@/hooks/useTranslate';
@@ -57,6 +57,7 @@ const PageAreas: React.FC<Props> = ({ game, areas, images, hasTalents, areaGames
 				`Every area of ${title} with the monsters you can meet there, and when: time of day, seasons and weather.`,
 				`Tous les lieux de ${title} avec les monstres qu’on peut y rencontrer, et quand : moment de la journée, saisons et météo.`
 			)}
+			metaimg={gameMetaImage(game)}
 			breadcrumb={[
 				{ name: title, path: `/game/${game.key}` },
 				{ name: translateUI('Areas'), path: `/game/${game.key}/areas` },
