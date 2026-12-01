@@ -823,34 +823,14 @@
 			],
 			"unofficial": true,
 			"jp": "風と電撃の達人",
-			"traits": [
-				"Attack +12",
-				"Max. MP +40",
-				"Attack +24",
-				"Max. MP +60"
-			],
+			"traits": ["Attack +12", "Max. MP +40", "Attack +24", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Woosh EX",
-					"Zap EX"
-				],
-				[
-					"Woosh & Zap",
-					"Uber Attack Boost"
-				],
-				[
-					"Woosh & Zap",
-					"剣豪"
-				],
-				[
-					"Woosh & Zap",
-					"Assassin"
-				],
-				[
-					"Woosh & Zap",
-					"Champion"
-				]
+				["Woosh EX", "Zap EX"],
+				["Woosh & Zap", "Uber Attack Boost"],
+				["Woosh & Zap", "剣豪"],
+				["Woosh & Zap", "Assassin"],
+				["Woosh & Zap", "Champion"]
 			]
 		},
 		"Woosh & Zap+": {
@@ -898,33 +878,14 @@
 			],
 			"unofficial": true,
 			"jp": "風と電撃の探究者",
-			"traits": [
-				"Wisdom +24",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Wisdom +24", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Woosh SP",
-					"Zap SP"
-				],
-				[
-					"Woosh & Zap",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Woosh & Zap",
-					"Druid"
-				],
-				[
-					"Woosh & Zap",
-					"司祭"
-				],
-				[
-					"Woosh & Zap",
-					"スーパースター"
-				]
+				["Woosh SP", "Zap SP"],
+				["Woosh & Zap", "Uber Wisdom Boost"],
+				["Woosh & Zap", "Druid"],
+				["Woosh & Zap", "司祭"],
+				["Woosh & Zap", "スーパースター"]
 			]
 		},
 		"Woosh & Zap": {
@@ -968,41 +929,16 @@
 			],
 			"unofficial": true,
 			"jp": "風と電撃の名手",
-			"traits": [
-				"Attack +16",
-				"Wisdom +32",
-				"Max. MP +48"
-			],
+			"traits": ["Attack +16", "Wisdom +32", "Max. MP +48"],
 			"category": "Combination",
 			"from": [
-				[
-					"Woosh+",
-					"Zap+"
-				],
-				[
-					"Woosh+",
-					"Zap SP"
-				],
-				[
-					"Woosh+",
-					"Zap EX"
-				],
-				[
-					"Woosh SP",
-					"Zap+"
-				],
-				[
-					"Woosh SP",
-					"Zap EX"
-				],
-				[
-					"Woosh EX",
-					"Zap+"
-				],
-				[
-					"Woosh EX",
-					"Zap SP"
-				]
+				["Woosh+", "Zap+"],
+				["Woosh+", "Zap SP"],
+				["Woosh+", "Zap EX"],
+				["Woosh SP", "Zap+"],
+				["Woosh SP", "Zap EX"],
+				["Woosh EX", "Zap+"],
+				["Woosh EX", "Zap SP"]
 			]
 		},
 		"Woosh EX": {
@@ -1061,22 +997,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Woosh+",
-					"Uber Attack Boost"
-				],
-				[
-					"Woosh+",
-					"剣豪"
-				],
-				[
-					"Woosh+",
-					"Champion"
-				],
-				[
-					"Woosh+",
-					"Assassin"
-				]
+				["Woosh+", "Uber Attack Boost"],
+				["Woosh+", "剣豪"],
+				["Woosh+", "Champion"],
+				["Woosh+", "Assassin"]
 			]
 		},
 		"Woosh SP": {
@@ -1135,22 +1059,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Woosh+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Woosh+",
-					"Druid"
-				],
-				[
-					"Woosh+",
-					"司祭"
-				],
-				[
-					"Woosh+",
-					"スーパースター"
-				]
+				["Woosh+", "Uber Wisdom Boost"],
+				["Woosh+", "Druid"],
+				["Woosh+", "司祭"],
+				["Woosh+", "スーパースター"]
 			]
 		},
 		"Gravity EX": {
@@ -1209,22 +1121,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Gravity+",
-					"Uber Attack Boost"
-				],
-				[
-					"Gravity+",
-					"剣豪"
-				],
-				[
-					"Gravity+",
-					"Champion"
-				],
-				[
-					"Gravity+",
-					"Assassin"
-				]
+				["Gravity+", "Uber Attack Boost"],
+				["Gravity+", "剣豪"],
+				["Gravity+", "Champion"],
+				["Gravity+", "Assassin"]
 			]
 		},
 		"Gravity SP": {
@@ -1283,22 +1183,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Gravity+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Gravity+",
-					"Druid"
-				],
-				[
-					"Gravity+",
-					"司祭"
-				],
-				[
-					"Gravity+",
-					"スーパースター"
-				]
+				["Gravity+", "Uber Wisdom Boost"],
+				["Gravity+", "Druid"],
+				["Gravity+", "司祭"],
+				["Gravity+", "スーパースター"]
 			]
 		},
 		"Quake & Gravity SP": {
@@ -1346,34 +1234,14 @@
 			],
 			"unofficial": true,
 			"jp": "地と重力の達人",
-			"traits": [
-				"Attack +12",
-				"Max. MP +40",
-				"Attack +24",
-				"Max. MP +60"
-			],
+			"traits": ["Attack +12", "Max. MP +40", "Attack +24", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Quake EX",
-					"Gravity EX"
-				],
-				[
-					"Quake & Gravity",
-					"Uber Attack Boost"
-				],
-				[
-					"Quake & Gravity",
-					"剣豪"
-				],
-				[
-					"Quake & Gravity",
-					"Champion"
-				],
-				[
-					"Quake & Gravity",
-					"Assassin"
-				]
+				["Quake EX", "Gravity EX"],
+				["Quake & Gravity", "Uber Attack Boost"],
+				["Quake & Gravity", "剣豪"],
+				["Quake & Gravity", "Champion"],
+				["Quake & Gravity", "Assassin"]
 			]
 		},
 		"Quake & Gravity+": {
@@ -1421,33 +1289,14 @@
 			],
 			"unofficial": true,
 			"jp": "地と重力の探究者",
-			"traits": [
-				"Wisdom +24",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Wisdom +24", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Quake SP",
-					"Gravity SP"
-				],
-				[
-					"Quake & Gravity",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Quake & Gravity",
-					"Druid"
-				],
-				[
-					"Quake & Gravity",
-					"司祭"
-				],
-				[
-					"Quake & Gravity",
-					"スーパースター"
-				]
+				["Quake SP", "Gravity SP"],
+				["Quake & Gravity", "Uber Wisdom Boost"],
+				["Quake & Gravity", "Druid"],
+				["Quake & Gravity", "司祭"],
+				["Quake & Gravity", "スーパースター"]
 			]
 		},
 		"Quake & Gravity": {
@@ -1491,41 +1340,16 @@
 			],
 			"unofficial": true,
 			"jp": "地と重力の名手",
-			"traits": [
-				"Attack +16",
-				"Wisdom +32",
-				"Max. MP +48"
-			],
+			"traits": ["Attack +16", "Wisdom +32", "Max. MP +48"],
 			"category": "Combination",
 			"from": [
-				[
-					"Quake+",
-					"Gravity+"
-				],
-				[
-					"Quake+",
-					"Gravity SP"
-				],
-				[
-					"Quake+",
-					"Gravity EX"
-				],
-				[
-					"Quake SP",
-					"Gravity+"
-				],
-				[
-					"Quake SP",
-					"Gravity EX"
-				],
-				[
-					"Quake EX",
-					"Gravity+"
-				],
-				[
-					"Quake EX",
-					"Gravity SP"
-				]
+				["Quake+", "Gravity+"],
+				["Quake+", "Gravity SP"],
+				["Quake+", "Gravity EX"],
+				["Quake SP", "Gravity+"],
+				["Quake SP", "Gravity EX"],
+				["Quake EX", "Gravity+"],
+				["Quake EX", "Gravity SP"]
 			]
 		},
 		"Quake EX": {
@@ -1584,22 +1408,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Quake+",
-					"Uber Attack Boost"
-				],
-				[
-					"Quake+",
-					"剣豪"
-				],
-				[
-					"Quake+",
-					"Champion"
-				],
-				[
-					"Quake+",
-					"Assassin"
-				]
+				["Quake+", "Uber Attack Boost"],
+				["Quake+", "剣豪"],
+				["Quake+", "Champion"],
+				["Quake+", "Assassin"]
 			]
 		},
 		"Quake SP": {
@@ -1658,22 +1470,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Quake+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Quake+",
-					"Druid"
-				],
-				[
-					"Quake+",
-					"司祭"
-				],
-				[
-					"Quake+",
-					"スーパースター"
-				]
+				["Quake+", "Uber Wisdom Boost"],
+				["Quake+", "Druid"],
+				["Quake+", "司祭"],
+				["Quake+", "スーパースター"]
 			]
 		},
 		"Zap EX": {
@@ -1732,22 +1532,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Zap+",
-					"Uber Attack Boost"
-				],
-				[
-					"Zap+",
-					"剣豪"
-				],
-				[
-					"Zap+",
-					"Champion"
-				],
-				[
-					"Zap+",
-					"Assassin"
-				]
+				["Zap+", "Uber Attack Boost"],
+				["Zap+", "剣豪"],
+				["Zap+", "Champion"],
+				["Zap+", "Assassin"]
 			]
 		},
 		"Zap SP": {
@@ -1806,22 +1594,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Zap+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Zap+",
-					"Druid"
-				],
-				[
-					"Zap+",
-					"司祭"
-				],
-				[
-					"Zap+",
-					"スーパースター"
-				]
+				["Zap+", "Uber Wisdom Boost"],
+				["Zap+", "Druid"],
+				["Zap+", "司祭"],
+				["Zap+", "スーパースター"]
 			]
 		},
 		"Bang EX": {
@@ -1880,22 +1656,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Bang+",
-					"Uber Attack Boost"
-				],
-				[
-					"Bang+",
-					"剣豪"
-				],
-				[
-					"Bang+",
-					"Champion"
-				],
-				[
-					"Bang+",
-					"Assassin"
-				]
+				["Bang+", "Uber Attack Boost"],
+				["Bang+", "剣豪"],
+				["Bang+", "Champion"],
+				["Bang+", "Assassin"]
 			]
 		},
 		"Bang SP": {
@@ -1954,22 +1718,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Bang+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Bang+",
-					"Druid"
-				],
-				[
-					"Bang+",
-					"司祭"
-				],
-				[
-					"Bang+",
-					"スーパースター"
-				]
+				["Bang+", "Uber Wisdom Boost"],
+				["Bang+", "Druid"],
+				["Bang+", "司祭"],
+				["Bang+", "スーパースター"]
 			]
 		},
 		"Sizz EX": {
@@ -2028,22 +1780,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Sizz+",
-					"Uber Attack Boost"
-				],
-				[
-					"Sizz+",
-					"剣豪"
-				],
-				[
-					"Sizz+",
-					"Champion"
-				],
-				[
-					"Sizz+",
-					"Assassin"
-				]
+				["Sizz+", "Uber Attack Boost"],
+				["Sizz+", "剣豪"],
+				["Sizz+", "Champion"],
+				["Sizz+", "Assassin"]
 			]
 		},
 		"Sizz SP": {
@@ -2102,22 +1842,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Sizz+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Sizz+",
-					"Druid"
-				],
-				[
-					"Sizz+",
-					"司祭"
-				],
-				[
-					"Sizz+",
-					"スーパースター"
-				]
+				["Sizz+", "Uber Wisdom Boost"],
+				["Sizz+", "Druid"],
+				["Sizz+", "司祭"],
+				["Sizz+", "スーパースター"]
 			]
 		},
 		"Frizz & Bang SP": {
@@ -2165,34 +1893,14 @@
 			],
 			"unofficial": true,
 			"jp": "火と爆発の達人",
-			"traits": [
-				"Attack +12",
-				"Max. MP +40",
-				"Attack +24",
-				"Max. MP +60"
-			],
+			"traits": ["Attack +12", "Max. MP +40", "Attack +24", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Frizz EX",
-					"Bang EX"
-				],
-				[
-					"Frizz & Bang",
-					"Uber Attack Boost"
-				],
-				[
-					"Frizz & Bang",
-					"剣豪"
-				],
-				[
-					"Frizz & Bang",
-					"Champion"
-				],
-				[
-					"Frizz & Bang",
-					"Assassin"
-				]
+				["Frizz EX", "Bang EX"],
+				["Frizz & Bang", "Uber Attack Boost"],
+				["Frizz & Bang", "剣豪"],
+				["Frizz & Bang", "Champion"],
+				["Frizz & Bang", "Assassin"]
 			]
 		},
 		"Frizz & Bang+": {
@@ -2240,33 +1948,14 @@
 			],
 			"unofficial": true,
 			"jp": "火と爆発の探究者",
-			"traits": [
-				"Wisdom +24",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Wisdom +24", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Frizz SP",
-					"Bang SP"
-				],
-				[
-					"Frizz & Bang",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Frizz & Bang",
-					"Druid"
-				],
-				[
-					"Frizz & Bang",
-					"司祭"
-				],
-				[
-					"Frizz & Bang",
-					"スーパースター"
-				]
+				["Frizz SP", "Bang SP"],
+				["Frizz & Bang", "Uber Wisdom Boost"],
+				["Frizz & Bang", "Druid"],
+				["Frizz & Bang", "司祭"],
+				["Frizz & Bang", "スーパースター"]
 			]
 		},
 		"Frizz & Bang": {
@@ -2310,41 +1999,16 @@
 			],
 			"unofficial": true,
 			"jp": "火と爆発の名手",
-			"traits": [
-				"Attack +16",
-				"Wisdom +32",
-				"Max. MP +48"
-			],
+			"traits": ["Attack +16", "Wisdom +32", "Max. MP +48"],
 			"category": "Combination",
 			"from": [
-				[
-					"Frizz+",
-					"Bang+"
-				],
-				[
-					"Frizz+",
-					"Bang SP"
-				],
-				[
-					"Frizz+",
-					"Bang EX"
-				],
-				[
-					"Frizz SP",
-					"Bang+"
-				],
-				[
-					"Frizz SP",
-					"Bang EX"
-				],
-				[
-					"Frizz EX",
-					"Bang+"
-				],
-				[
-					"Frizz EX",
-					"Bang SP"
-				]
+				["Frizz+", "Bang+"],
+				["Frizz+", "Bang SP"],
+				["Frizz+", "Bang EX"],
+				["Frizz SP", "Bang+"],
+				["Frizz SP", "Bang EX"],
+				["Frizz EX", "Bang+"],
+				["Frizz EX", "Bang SP"]
 			]
 		},
 		"Frizz EX": {
@@ -2403,22 +2067,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Frizz+",
-					"Uber Attack Boost"
-				],
-				[
-					"Frizz+",
-					"剣豪"
-				],
-				[
-					"Frizz+",
-					"Champion"
-				],
-				[
-					"Frizz+",
-					"Assassin"
-				]
+				["Frizz+", "Uber Attack Boost"],
+				["Frizz+", "剣豪"],
+				["Frizz+", "Champion"],
+				["Frizz+", "Assassin"]
 			]
 		},
 		"Frizz SP": {
@@ -2477,22 +2129,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Frizz+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Frizz+",
-					"Druid"
-				],
-				[
-					"Frizz+",
-					"司祭"
-				],
-				[
-					"Frizz+",
-					"スーパースター"
-				]
+				["Frizz+", "Uber Wisdom Boost"],
+				["Frizz+", "Druid"],
+				["Frizz+", "司祭"],
+				["Frizz+", "スーパースター"]
 			]
 		},
 		"氷海の力SP": {
@@ -2540,30 +2180,12 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"氷海の力",
-					"Battle Master"
-				],
-				[
-					"氷海の力",
-					"Fighter+"
-				],
-				[
-					"氷海の力",
-					"Ranger"
-				],
-				[
-					"氷海の力",
-					"海賊"
-				],
-				[
-					"氷海の力",
-					"Shepherd"
-				],
-				[
-					"氷海の力",
-					"Champion"
-				]
+				["氷海の力", "Battle Master"],
+				["氷海の力", "Fighter+"],
+				["氷海の力", "Ranger"],
+				["氷海の力", "海賊"],
+				["氷海の力", "Shepherd"],
+				["氷海の力", "Champion"]
 			],
 			"unofficial": true
 		},
@@ -2623,22 +2245,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Crack+",
-					"Uber Attack Boost"
-				],
-				[
-					"Crack+",
-					"剣豪"
-				],
-				[
-					"Crack+",
-					"Champion"
-				],
-				[
-					"Crack+",
-					"Assassin"
-				]
+				["Crack+", "Uber Attack Boost"],
+				["Crack+", "剣豪"],
+				["Crack+", "Champion"],
+				["Crack+", "Assassin"]
 			]
 		},
 		"Crack SP": {
@@ -2697,22 +2307,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Crack+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Crack+",
-					"Druid"
-				],
-				[
-					"Crack+",
-					"司祭"
-				],
-				[
-					"Crack+",
-					"スーパースター"
-				]
+				["Crack+", "Uber Wisdom Boost"],
+				["Crack+", "Druid"],
+				["Crack+", "司祭"],
+				["Crack+", "スーパースター"]
 			]
 		},
 		"Fire & Ice Breath+": {
@@ -2756,24 +2354,12 @@
 			],
 			"unofficial": true,
 			"jp": "炎と氷の息吹＋",
-			"traits": [
-				"Attack +24",
-				"Wisdom +48"
-			],
+			"traits": ["Attack +24", "Wisdom +48"],
 			"category": "Combination",
 			"from": [
-				[
-					"炎の息吹＋",
-					"氷の息吹＋"
-				],
-				[
-					"炎の息吹＋",
-					"Icy Breather SP"
-				],
-				[
-					"Fire Breather SP",
-					"氷の息吹＋"
-				]
+				["炎の息吹＋", "氷の息吹＋"],
+				["炎の息吹＋", "Icy Breather SP"],
+				["Fire Breather SP", "氷の息吹＋"]
 			]
 		},
 		"Fire & Ice Breath SP": {
@@ -2821,21 +2407,11 @@
 			],
 			"unofficial": true,
 			"jp": "炎と氷の息吹SP",
-			"traits": [
-				"Attack +36",
-				"Wisdom +72"
-			],
+			"traits": ["Attack +36", "Wisdom +72"],
 			"category": "Combination",
 			"from": [
-				[
-					"Fire Breather SP",
-					"Icy Breather SP"
-				],
-				[
-					"Fire & Ice Breath+",
-					"よどんだ息吹SP",
-					"きらめく息吹SP"
-				]
+				["Fire Breather SP", "Icy Breather SP"],
+				["Fire & Ice Breath+", "よどんだ息吹SP", "きらめく息吹SP"]
 			]
 		},
 		"Fire Breather SP": {
@@ -2883,18 +2459,9 @@
 			],
 			"unofficial": true,
 			"jp": "炎の息吹SP",
-			"traits": [
-				"Attack +24",
-				"Attack +36",
-				"Frizz Ward+"
-			],
+			"traits": ["Attack +24", "Attack +36", "Frizz Ward+"],
 			"category": "Combination",
-			"from": [
-				[
-					"炎の息吹＋",
-					"よどんだ息吹SP"
-				]
-			]
+			"from": [["炎の息吹＋", "よどんだ息吹SP"]]
 		},
 		"Fizz & Crack SP": {
 			"moves": [
@@ -2941,34 +2508,14 @@
 			],
 			"unofficial": true,
 			"jp": "水と氷結の達人",
-			"traits": [
-				"Attack +12",
-				"Max. MP +40",
-				"Attack +24",
-				"Max. MP +60"
-			],
+			"traits": ["Attack +12", "Max. MP +40", "Attack +24", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Fizz EX",
-					"Crack EX"
-				],
-				[
-					"Fizz & Crack",
-					"Uber Attack Boost"
-				],
-				[
-					"Fizz & Crack",
-					"剣豪"
-				],
-				[
-					"Fizz & Crack",
-					"Champion"
-				],
-				[
-					"Fizz & Crack",
-					"Assassin"
-				]
+				["Fizz EX", "Crack EX"],
+				["Fizz & Crack", "Uber Attack Boost"],
+				["Fizz & Crack", "剣豪"],
+				["Fizz & Crack", "Champion"],
+				["Fizz & Crack", "Assassin"]
 			]
 		},
 		"Fizz & Crack+": {
@@ -3016,33 +2563,14 @@
 			],
 			"unofficial": true,
 			"jp": "水と氷結の探究者",
-			"traits": [
-				"Wisdom +24",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Wisdom +24", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Fizz SP",
-					"Crack SP"
-				],
-				[
-					"Fizz & Crack",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Fizz & Crack",
-					"Druid"
-				],
-				[
-					"Fizz & Crack",
-					"司祭"
-				],
-				[
-					"Fizz & Crack",
-					"スーパースター"
-				]
+				["Fizz SP", "Crack SP"],
+				["Fizz & Crack", "Uber Wisdom Boost"],
+				["Fizz & Crack", "Druid"],
+				["Fizz & Crack", "司祭"],
+				["Fizz & Crack", "スーパースター"]
 			]
 		},
 		"Fizz & Crack": {
@@ -3086,41 +2614,16 @@
 			],
 			"unofficial": true,
 			"jp": "水と氷結の名手",
-			"traits": [
-				"Attack +16",
-				"Wisdom +32",
-				"Max. MP +48"
-			],
+			"traits": ["Attack +16", "Wisdom +32", "Max. MP +48"],
 			"category": "Combination",
 			"from": [
-				[
-					"Fizz+",
-					"Crack+"
-				],
-				[
-					"Fizz+",
-					"Crack SP"
-				],
-				[
-					"Fizz+",
-					"Crack EX"
-				],
-				[
-					"Fizz SP",
-					"Crack+"
-				],
-				[
-					"Fizz SP",
-					"Crack EX"
-				],
-				[
-					"Fizz EX",
-					"Crack+"
-				],
-				[
-					"Fizz EX",
-					"Crack SP"
-				]
+				["Fizz+", "Crack+"],
+				["Fizz+", "Crack SP"],
+				["Fizz+", "Crack EX"],
+				["Fizz SP", "Crack+"],
+				["Fizz SP", "Crack EX"],
+				["Fizz EX", "Crack+"],
+				["Fizz EX", "Crack SP"]
 			]
 		},
 		"Fizz EX": {
@@ -3179,22 +2682,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Fizz+",
-					"Uber Attack Boost"
-				],
-				[
-					"Fizz+",
-					"剣豪"
-				],
-				[
-					"Fizz+",
-					"Champion"
-				],
-				[
-					"Fizz+",
-					"Assassin"
-				]
+				["Fizz+", "Uber Attack Boost"],
+				["Fizz+", "剣豪"],
+				["Fizz+", "Champion"],
+				["Fizz+", "Assassin"]
 			]
 		},
 		"Fizz SP": {
@@ -3253,22 +2744,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Fizz+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Fizz+",
-					"Druid"
-				],
-				[
-					"Fizz+",
-					"司祭"
-				],
-				[
-					"Fizz+",
-					"スーパースター"
-				]
+				["Fizz+", "Uber Wisdom Boost"],
+				["Fizz+", "Druid"],
+				["Fizz+", "司祭"],
+				["Fizz+", "スーパースター"]
 			]
 		},
 		"Zam EX": {
@@ -3327,26 +2806,11 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Zam+",
-					"Attack Boost 3"
-				],
-				[
-					"Zam+",
-					"Uber Attack Boost"
-				],
-				[
-					"Zam+",
-					"剣豪"
-				],
-				[
-					"Zam+",
-					"Champion"
-				],
-				[
-					"Zam+",
-					"Assassin"
-				]
+				["Zam+", "Attack Boost 3"],
+				["Zam+", "Uber Attack Boost"],
+				["Zam+", "剣豪"],
+				["Zam+", "Champion"],
+				["Zam+", "Assassin"]
 			]
 		},
 		"Zam SP": {
@@ -3405,22 +2869,10 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Zam+",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Zam+",
-					"Druid"
-				],
-				[
-					"Zam+",
-					"司祭"
-				],
-				[
-					"Zam+",
-					"スーパースター"
-				]
+				["Zam+", "Uber Wisdom Boost"],
+				["Zam+", "Druid"],
+				["Zam+", "司祭"],
+				["Zam+", "スーパースター"]
 			]
 		},
 		"Wake & Gravity SP": {
@@ -3468,34 +2920,14 @@
 			],
 			"unofficial": true,
 			"jp": "目覚めし重力の達人",
-			"traits": [
-				"Attack +12",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Attack +12", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Wake & Gravity",
-					"Uber Attack Boost"
-				],
-				[
-					"Wake & Gravity",
-					"剣豪"
-				],
-				[
-					"Wake & Gravity",
-					"Champion"
-				],
-				[
-					"Wake & Gravity",
-					"Assassin"
-				],
-				[
-					"Quake EX",
-					"Fizz EX",
-					"Gravity EX"
-				]
+				["Wake & Gravity", "Uber Attack Boost"],
+				["Wake & Gravity", "剣豪"],
+				["Wake & Gravity", "Champion"],
+				["Wake & Gravity", "Assassin"],
+				["Quake EX", "Fizz EX", "Gravity EX"]
 			]
 		},
 		"Wake & Gravity+": {
@@ -3543,34 +2975,14 @@
 			],
 			"unofficial": true,
 			"jp": "目覚めし重力の探究者",
-			"traits": [
-				"Wisdom +24",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Wisdom +24", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Wake & Gravity",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Wake & Gravity",
-					"Druid"
-				],
-				[
-					"Wake & Gravity",
-					"司祭"
-				],
-				[
-					"Wake & Gravity",
-					"スーパースター"
-				],
-				[
-					"Quake SP",
-					"Fizz SP",
-					"Gravity SP"
-				]
+				["Wake & Gravity", "Uber Wisdom Boost"],
+				["Wake & Gravity", "Druid"],
+				["Wake & Gravity", "司祭"],
+				["Wake & Gravity", "スーパースター"],
+				["Quake SP", "Fizz SP", "Gravity SP"]
 			]
 		},
 		"Wake & Gravity": {
@@ -3616,41 +3028,13 @@
 			"jp": "目覚めし重力の力",
 			"category": "Combination",
 			"from": [
-				[
-					"Quake",
-					"Fizz",
-					"Gravity"
-				],
-				[
-					"Quake",
-					"Fizz",
-					"Gravity+"
-				],
-				[
-					"Quake",
-					"Fizz+",
-					"Gravity"
-				],
-				[
-					"Quake",
-					"Fizz+",
-					"Gravity+"
-				],
-				[
-					"Quake+",
-					"Fizz",
-					"Gravity"
-				],
-				[
-					"Quake+",
-					"Fizz",
-					"Gravity+"
-				],
-				[
-					"Quake+",
-					"Fizz+",
-					"Gravity+"
-				]
+				["Quake", "Fizz", "Gravity"],
+				["Quake", "Fizz", "Gravity+"],
+				["Quake", "Fizz+", "Gravity"],
+				["Quake", "Fizz+", "Gravity+"],
+				["Quake+", "Fizz", "Gravity"],
+				["Quake+", "Fizz", "Gravity+"],
+				["Quake+", "Fizz+", "Gravity+"]
 			]
 		},
 		"Wake & Zap SP": {
@@ -3698,34 +3082,14 @@
 			],
 			"unofficial": true,
 			"jp": "目覚めし電撃の達人",
-			"traits": [
-				"Attack +12",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Attack +12", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Wake & Zap",
-					"Uber Attack Boost"
-				],
-				[
-					"Wake & Zap",
-					"剣豪"
-				],
-				[
-					"Wake & Zap",
-					"Champion"
-				],
-				[
-					"Wake & Zap",
-					"Assassin"
-				],
-				[
-					"Woosh EX",
-					"Frizz EX",
-					"Zap EX"
-				]
+				["Wake & Zap", "Uber Attack Boost"],
+				["Wake & Zap", "剣豪"],
+				["Wake & Zap", "Champion"],
+				["Wake & Zap", "Assassin"],
+				["Woosh EX", "Frizz EX", "Zap EX"]
 			]
 		},
 		"Wake & Zap+": {
@@ -3773,34 +3137,14 @@
 			],
 			"unofficial": true,
 			"jp": "目覚めし電撃の探究者",
-			"traits": [
-				"Wisdom +24",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Wisdom +24", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Wake & Zap",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Wake & Zap",
-					"Druid"
-				],
-				[
-					"Wake & Zap",
-					"司祭"
-				],
-				[
-					"Wake & Zap",
-					"スーパースター"
-				],
-				[
-					"Woosh SP",
-					"Frizz SP",
-					"Zap SP"
-				]
+				["Wake & Zap", "Uber Wisdom Boost"],
+				["Wake & Zap", "Druid"],
+				["Wake & Zap", "司祭"],
+				["Wake & Zap", "スーパースター"],
+				["Woosh SP", "Frizz SP", "Zap SP"]
 			]
 		},
 		"Wake & Zap": {
@@ -3846,41 +3190,13 @@
 			"jp": "目覚めし電撃の力",
 			"category": "Combination",
 			"from": [
-				[
-					"Woosh",
-					"Frizz",
-					"Zap"
-				],
-				[
-					"Woosh",
-					"Frizz",
-					"Zap+"
-				],
-				[
-					"Woosh",
-					"Frizz+",
-					"Zap"
-				],
-				[
-					"Woosh",
-					"Frizz+",
-					"Zap+"
-				],
-				[
-					"Woosh+",
-					"Frizz",
-					"Zap"
-				],
-				[
-					"Woosh+",
-					"Frizz",
-					"Zap+"
-				],
-				[
-					"Woosh+",
-					"Frizz+",
-					"Zap+"
-				]
+				["Woosh", "Frizz", "Zap"],
+				["Woosh", "Frizz", "Zap+"],
+				["Woosh", "Frizz+", "Zap"],
+				["Woosh", "Frizz+", "Zap+"],
+				["Woosh+", "Frizz", "Zap"],
+				["Woosh+", "Frizz", "Zap+"],
+				["Woosh+", "Frizz+", "Zap+"]
 			]
 		},
 		"Wake & Bang SP": {
@@ -3928,34 +3244,14 @@
 			],
 			"unofficial": true,
 			"jp": "目覚めし爆発の達人",
-			"traits": [
-				"Attack +12",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Attack +12", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Wake & Bang",
-					"Uber Attack Boost"
-				],
-				[
-					"Wake & Bang",
-					"剣豪"
-				],
-				[
-					"Wake & Bang",
-					"Champion"
-				],
-				[
-					"Wake & Bang",
-					"Assassin"
-				],
-				[
-					"Frizz EX",
-					"Quake EX",
-					"Bang EX"
-				]
+				["Wake & Bang", "Uber Attack Boost"],
+				["Wake & Bang", "剣豪"],
+				["Wake & Bang", "Champion"],
+				["Wake & Bang", "Assassin"],
+				["Frizz EX", "Quake EX", "Bang EX"]
 			]
 		},
 		"Wake & Bang+": {
@@ -4003,34 +3299,14 @@
 			],
 			"unofficial": true,
 			"jp": "目覚めし爆発の探究者",
-			"traits": [
-				"Wisdom +24",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Wisdom +24", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Wake & Bang",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Wake & Bang",
-					"Druid"
-				],
-				[
-					"Wake & Bang",
-					"司祭"
-				],
-				[
-					"Wake & Bang",
-					"スーパースター"
-				],
-				[
-					"Frizz SP",
-					"Quake SP",
-					"Bang SP"
-				]
+				["Wake & Bang", "Uber Wisdom Boost"],
+				["Wake & Bang", "Druid"],
+				["Wake & Bang", "司祭"],
+				["Wake & Bang", "スーパースター"],
+				["Frizz SP", "Quake SP", "Bang SP"]
 			]
 		},
 		"Wake & Bang": {
@@ -4076,41 +3352,13 @@
 			"jp": "目覚めし爆発の力",
 			"category": "Combination",
 			"from": [
-				[
-					"Frizz",
-					"Quake",
-					"Bang"
-				],
-				[
-					"Frizz",
-					"Quake",
-					"Bang+"
-				],
-				[
-					"Frizz",
-					"Quake+",
-					"Bang"
-				],
-				[
-					"Frizz",
-					"Quake+",
-					"Bang+"
-				],
-				[
-					"Frizz+",
-					"Quake",
-					"Bang"
-				],
-				[
-					"Frizz+",
-					"Quake",
-					"Bang+"
-				],
-				[
-					"Frizz+",
-					"Quake+",
-					"Bang+"
-				]
+				["Frizz", "Quake", "Bang"],
+				["Frizz", "Quake", "Bang+"],
+				["Frizz", "Quake+", "Bang"],
+				["Frizz", "Quake+", "Bang+"],
+				["Frizz+", "Quake", "Bang"],
+				["Frizz+", "Quake", "Bang+"],
+				["Frizz+", "Quake+", "Bang+"]
 			]
 		},
 		"Wake & Crack SP": {
@@ -4158,34 +3406,14 @@
 			],
 			"unofficial": true,
 			"jp": "目覚めし氷結の達人",
-			"traits": [
-				"Attack +12",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Attack +12", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Wake & Crack",
-					"Uber Attack Boost"
-				],
-				[
-					"Wake & Crack",
-					"剣豪"
-				],
-				[
-					"Wake & Crack",
-					"Champion"
-				],
-				[
-					"Wake & Crack",
-					"Assassin"
-				],
-				[
-					"Fizz EX",
-					"Woosh EX",
-					"Crack EX"
-				]
+				["Wake & Crack", "Uber Attack Boost"],
+				["Wake & Crack", "剣豪"],
+				["Wake & Crack", "Champion"],
+				["Wake & Crack", "Assassin"],
+				["Fizz EX", "Woosh EX", "Crack EX"]
 			]
 		},
 		"Wake & Crack+": {
@@ -4233,34 +3461,14 @@
 			],
 			"unofficial": true,
 			"jp": "目覚めし氷結の探究者",
-			"traits": [
-				"Wisdom +24",
-				"Max. MP +40",
-				"Max. MP +60"
-			],
+			"traits": ["Wisdom +24", "Max. MP +40", "Max. MP +60"],
 			"category": "Combination",
 			"from": [
-				[
-					"Wake & Crack",
-					"Uber Wisdom Boost"
-				],
-				[
-					"Wake & Crack",
-					"Druid"
-				],
-				[
-					"Wake & Crack",
-					"司祭"
-				],
-				[
-					"Wake & Crack",
-					"スーパースター"
-				],
-				[
-					"Fizz SP",
-					"Woosh SP",
-					"Crack SP"
-				]
+				["Wake & Crack", "Uber Wisdom Boost"],
+				["Wake & Crack", "Druid"],
+				["Wake & Crack", "司祭"],
+				["Wake & Crack", "スーパースター"],
+				["Fizz SP", "Woosh SP", "Crack SP"]
 			]
 		},
 		"Wake & Crack": {
@@ -4306,41 +3514,13 @@
 			"jp": "目覚めし氷結の力",
 			"category": "Combination",
 			"from": [
-				[
-					"Fizz",
-					"Woosh",
-					"Crack"
-				],
-				[
-					"Fizz",
-					"Woosh",
-					"Crack+"
-				],
-				[
-					"Fizz",
-					"Woosh+",
-					"Crack"
-				],
-				[
-					"Fizz",
-					"Woosh+",
-					"Crack+"
-				],
-				[
-					"Fizz+",
-					"Woosh",
-					"Crack"
-				],
-				[
-					"Fizz+",
-					"Woosh",
-					"Crack+"
-				],
-				[
-					"Fizz+",
-					"Woosh+",
-					"Crack+"
-				]
+				["Fizz", "Woosh", "Crack"],
+				["Fizz", "Woosh", "Crack+"],
+				["Fizz", "Woosh+", "Crack"],
+				["Fizz", "Woosh+", "Crack+"],
+				["Fizz+", "Woosh", "Crack"],
+				["Fizz+", "Woosh", "Crack+"],
+				["Fizz+", "Woosh+", "Crack+"]
 			]
 		},
 		"Assassin": {
@@ -4387,12 +3567,7 @@
 				}
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Thief",
-					"Thief"
-				]
-			]
+			"from": [["Thief", "Thief"]]
 		},
 		"Jester": {
 			"moves": [
@@ -4440,12 +3615,7 @@
 			"unofficial": true,
 			"jp": "遊び人",
 			"category": "Combination",
-			"from": [
-				[
-					"Thief",
-					"Barnstormer"
-				]
-			]
+			"from": [["Thief", "Barnstormer"]]
 		},
 		"占い師": {
 			"moves": [
@@ -4491,12 +3661,7 @@
 				}
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Mage",
-					"Barnstormer"
-				]
-			],
+			"from": [["Mage", "Barnstormer"]],
 			"unofficial": true
 		},
 		"Dancer": {
@@ -4545,12 +3710,7 @@
 			"unofficial": true,
 			"jp": "踊り子",
 			"category": "Combination",
-			"from": [
-				[
-					"Martial Artist",
-					"Barnstormer"
-				]
-			]
+			"from": [["Martial Artist", "Barnstormer"]]
 		},
 		"海賊": {
 			"moves": [
@@ -4596,12 +3756,7 @@
 				}
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Martial Artist",
-					"Thief"
-				]
-			],
+			"from": [["Martial Artist", "Thief"]],
 			"unofficial": true
 		},
 		"怪盗": {
@@ -4648,12 +3803,7 @@
 				}
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Mage",
-					"Thief"
-				]
-			]
+			"from": [["Mage", "Thief"]]
 		},
 		"Troubadour": {
 			"moves": [
@@ -4700,16 +3850,9 @@
 			],
 			"unofficial": true,
 			"jp": "吟遊詩人",
-			"traits": [
-				"Max. MP +72"
-			],
+			"traits": ["Max. MP +72"],
 			"category": "Combination",
-			"from": [
-				[
-					"Priest",
-					"Barnstormer"
-				]
-			]
+			"from": [["Priest", "Barnstormer"]]
 		},
 		"剣豪": {
 			"moves": [
@@ -4755,12 +3898,7 @@
 				}
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Warrior",
-					"Warrior"
-				]
-			],
+			"from": [["Warrior", "Warrior"]],
 			"unofficial": true
 		},
 		"Sage": {
@@ -4806,17 +3944,9 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Max. MP +72",
-				"Wisdom +72"
-			],
+			"traits": ["Max. MP +72", "Wisdom +72"],
 			"category": "Combination",
-			"from": [
-				[
-					"Mage",
-					"Priest"
-				]
-			]
+			"from": [["Mage", "Priest"]]
 		},
 		"司祭": {
 			"moves": [
@@ -4861,17 +3991,9 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Max. MP +72",
-				"MP Drain Ward+"
-			],
+			"traits": ["Max. MP +72", "MP Drain Ward+"],
 			"category": "Combination",
-			"from": [
-				[
-					"Priest",
-					"Priest"
-				]
-			],
+			"from": [["Priest", "Priest"]],
 			"unofficial": true
 		},
 		"商人": {
@@ -4918,12 +4040,7 @@
 				}
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Priest",
-					"Thief"
-				]
-			],
+			"from": [["Priest", "Thief"]],
 			"unofficial": true
 		},
 		"スーパースター": {
@@ -4969,16 +4086,9 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Essence Drain Ward+"
-			],
+			"traits": ["Essence Drain Ward+"],
 			"category": "Combination",
-			"from": [
-				[
-					"Barnstormer",
-					"Barnstormer"
-				]
-			],
+			"from": [["Barnstormer", "Barnstormer"]],
 			"unofficial": true
 		},
 		"Druid": {
@@ -5026,17 +4136,9 @@
 			],
 			"unofficial": true,
 			"jp": "大魔道士",
-			"traits": [
-				"Wisdom +72",
-				"Dumb Ward+"
-			],
+			"traits": ["Wisdom +72", "Dumb Ward+"],
 			"category": "Combination",
-			"from": [
-				[
-					"Mage",
-					"Mage"
-				]
-			]
+			"from": [["Mage", "Mage"]]
 		},
 		"Champion": {
 			"moves": [
@@ -5083,17 +4185,9 @@
 			],
 			"unofficial": true,
 			"jp": "チャンピオン",
-			"traits": [
-				"Attack +36",
-				"Auto-Restora"
-			],
+			"traits": ["Attack +36", "Auto-Restora"],
 			"category": "Combination",
-			"from": [
-				[
-					"Martial Artist",
-					"Martial Artist"
-				]
-			]
+			"from": [["Martial Artist", "Martial Artist"]]
 		},
 		"Battle Master": {
 			"moves": [
@@ -5140,18 +4234,9 @@
 			],
 			"unofficial": true,
 			"jp": "バトルマスター",
-			"traits": [
-				"Max. HP +36",
-				"Attack +36",
-				"Blunt Ward+"
-			],
+			"traits": ["Max. HP +36", "Attack +36", "Blunt Ward+"],
 			"category": "Combination",
-			"from": [
-				[
-					"Warrior",
-					"Martial Artist"
-				]
-			]
+			"from": [["Warrior", "Martial Artist"]]
 		},
 		"Paladin": {
 			"moves": [
@@ -5198,18 +4283,9 @@
 			],
 			"unofficial": true,
 			"jp": "パラディン",
-			"traits": [
-				"Max. HP +36",
-				"Defence +72",
-				"Sap Ward+"
-			],
+			"traits": ["Max. HP +36", "Defence +72", "Sap Ward+"],
 			"category": "Combination",
-			"from": [
-				[
-					"Warrior",
-					"Priest"
-				]
-			]
+			"from": [["Warrior", "Priest"]]
 		},
 		"Shepherd": {
 			"moves": [
@@ -5256,18 +4332,9 @@
 			],
 			"unofficial": true,
 			"jp": "羊飼い",
-			"traits": [
-				"Max. HP +36",
-				"Agility +72",
-				"Auto-Cadabra"
-			],
+			"traits": ["Max. HP +36", "Agility +72", "Auto-Cadabra"],
 			"category": "Combination",
-			"from": [
-				[
-					"Warrior",
-					"Barnstormer"
-				]
-			]
+			"from": [["Warrior", "Barnstormer"]]
 		},
 		"Fighter+": {
 			"moves": [
@@ -5314,18 +4381,9 @@
 			],
 			"unofficial": true,
 			"jp": "魔闘士",
-			"traits": [
-				"Max. MP +72",
-				"Attack +24",
-				"Auto-Cadabra"
-			],
+			"traits": ["Max. MP +72", "Attack +24", "Auto-Cadabra"],
 			"category": "Combination",
-			"from": [
-				[
-					"Mage",
-					"Martial Artist"
-				]
-			]
+			"from": [["Mage", "Martial Artist"]]
 		},
 		"Magic Warrior": {
 			"moves": [
@@ -5372,17 +4430,9 @@
 			],
 			"unofficial": true,
 			"jp": "魔法戦士",
-			"traits": [
-				"Attack +36",
-				"Wisdom +72"
-			],
+			"traits": ["Attack +36", "Wisdom +72"],
 			"category": "Combination",
-			"from": [
-				[
-					"Warrior",
-					"Mage"
-				]
-			]
+			"from": [["Warrior", "Mage"]]
 		},
 		"Monk+": {
 			"moves": [
@@ -5429,17 +4479,9 @@
 			],
 			"unofficial": true,
 			"jp": "モンク",
-			"traits": [
-				"Wisdom +72",
-				"Attack +36"
-			],
+			"traits": ["Wisdom +72", "Attack +36"],
 			"category": "Combination",
-			"from": [
-				[
-					"Priest",
-					"Martial Artist"
-				]
-			]
+			"from": [["Priest", "Martial Artist"]]
 		},
 		"Ranger": {
 			"moves": [
@@ -5486,17 +4528,9 @@
 			],
 			"unofficial": true,
 			"jp": "レンジャー",
-			"traits": [
-				"Agility +72",
-				"Slow Ward+"
-			],
+			"traits": ["Agility +72", "Slow Ward+"],
 			"category": "Combination",
-			"from": [
-				[
-					"Warrior",
-					"Thief"
-				]
-			]
+			"from": [["Warrior", "Thief"]]
 		},
 		"Red Mister SP": {
 			"moves": [
@@ -5545,30 +4579,12 @@
 			"jp": "赤い霧マスターSP",
 			"category": "Combination",
 			"from": [
-				[
-					"赤い霧マスター",
-					"Shepherd"
-				],
-				[
-					"赤い霧マスター",
-					"占い師"
-				],
-				[
-					"赤い霧マスター",
-					"Troubadour"
-				],
-				[
-					"赤い霧マスター",
-					"Dancer"
-				],
-				[
-					"赤い霧マスター",
-					"Jester"
-				],
-				[
-					"赤い霧マスター",
-					"スーパースター"
-				]
+				["赤い霧マスター", "Shepherd"],
+				["赤い霧マスター", "占い師"],
+				["赤い霧マスター", "Troubadour"],
+				["赤い霧マスター", "Dancer"],
+				["赤い霧マスター", "Jester"],
+				["赤い霧マスター", "スーパースター"]
 			]
 		},
 		"Purifier+": {
@@ -5618,26 +4634,11 @@
 			"jp": "異常回復SP",
 			"category": "Combination",
 			"from": [
-				[
-					"Paramedic",
-					"Paladin"
-				],
-				[
-					"Paramedic",
-					"Sage"
-				],
-				[
-					"Paramedic",
-					"Monk+"
-				],
-				[
-					"Paramedic",
-					"商人"
-				],
-				[
-					"Paramedic",
-					"Troubadour"
-				]
+				["Paramedic", "Paladin"],
+				["Paramedic", "Sage"],
+				["Paramedic", "Monk+"],
+				["Paramedic", "商人"],
+				["Paramedic", "Troubadour"]
 			]
 		},
 		"火山の力SP": {
@@ -5685,30 +4686,12 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"火山の力",
-					"Battle Master"
-				],
-				[
-					"火山の力",
-					"Fighter+"
-				],
-				[
-					"火山の力",
-					"Ranger"
-				],
-				[
-					"火山の力",
-					"海賊"
-				],
-				[
-					"火山の力",
-					"Shepherd"
-				],
-				[
-					"火山の力",
-					"Champion"
-				]
+				["火山の力", "Battle Master"],
+				["火山の力", "Fighter+"],
+				["火山の力", "Ranger"],
+				["火山の力", "海賊"],
+				["火山の力", "Shepherd"],
+				["火山の力", "Champion"]
 			],
 			"unofficial": true
 		},
@@ -5757,30 +4740,12 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"神々の力",
-					"Battle Master"
-				],
-				[
-					"神々の力",
-					"Fighter+"
-				],
-				[
-					"神々の力",
-					"Ranger"
-				],
-				[
-					"神々の力",
-					"海賊"
-				],
-				[
-					"神々の力",
-					"Shepherd"
-				],
-				[
-					"神々の力",
-					"Champion"
-				]
+				["神々の力", "Battle Master"],
+				["神々の力", "Fighter+"],
+				["神々の力", "Ranger"],
+				["神々の力", "海賊"],
+				["神々の力", "Shepherd"],
+				["神々の力", "Champion"]
 			],
 			"unofficial": true
 		},
@@ -5829,16 +4794,9 @@
 			],
 			"unofficial": true,
 			"jp": "ギガパワーSP",
-			"traits": [
-				"Auto-Restora"
-			],
+			"traits": ["Auto-Restora"],
 			"category": "Combination",
-			"from": [
-				[
-					"ギガパワー",
-					"Uber Defence Boost"
-				]
-			]
+			"from": [["ギガパワー", "Uber Defence Boost"]]
 		},
 		"Black Mister+": {
 			"moves": [
@@ -5887,30 +4845,12 @@
 			"jp": "黒い霧マスターSP",
 			"category": "Combination",
 			"from": [
-				[
-					"黒い霧マスター",
-					"Shepherd"
-				],
-				[
-					"黒い霧マスター",
-					"占い師"
-				],
-				[
-					"黒い霧マスター",
-					"Troubadour"
-				],
-				[
-					"黒い霧マスター",
-					"Dancer"
-				],
-				[
-					"黒い霧マスター",
-					"Jester"
-				],
-				[
-					"黒い霧マスター",
-					"スーパースター"
-				]
+				["黒い霧マスター", "Shepherd"],
+				["黒い霧マスター", "占い師"],
+				["黒い霧マスター", "Troubadour"],
+				["黒い霧マスター", "Dancer"],
+				["黒い霧マスター", "Jester"],
+				["黒い霧マスター", "スーパースター"]
 			]
 		},
 		"Icy Breather SP": {
@@ -5958,18 +4898,9 @@
 			],
 			"unofficial": true,
 			"jp": "氷の息吹SP",
-			"traits": [
-				"Wisdom +48",
-				"Wisdom +72",
-				"Crack Ward+"
-			],
+			"traits": ["Wisdom +48", "Wisdom +72", "Crack Ward+"],
 			"category": "Combination",
-			"from": [
-				[
-					"氷の息吹＋",
-					"きらめく息吹SP"
-				]
-			]
+			"from": [["氷の息吹＋", "きらめく息吹SP"]]
 		},
 		"Fuddle SP": {
 			"moves": [
@@ -6016,38 +4947,15 @@
 			],
 			"unofficial": true,
 			"jp": "こんらんの力SP",
-			"traits": [
-				"Fuddle Ward+",
-				"Attack +20",
-				"Attack +24",
-				"Max. MP +96"
-			],
+			"traits": ["Fuddle Ward+", "Attack +20", "Attack +24", "Max. MP +96"],
 			"category": "Combination",
 			"from": [
-				[
-					"こんらんの力＋",
-					"Shepherd"
-				],
-				[
-					"こんらんの力＋",
-					"占い師"
-				],
-				[
-					"こんらんの力＋",
-					"Troubadour"
-				],
-				[
-					"こんらんの力＋",
-					"Dancer"
-				],
-				[
-					"こんらんの力＋",
-					"Jester"
-				],
-				[
-					"こんらんの力＋",
-					"スーパースター"
-				]
+				["こんらんの力＋", "Shepherd"],
+				["こんらんの力＋", "占い師"],
+				["こんらんの力＋", "Troubadour"],
+				["こんらんの力＋", "Dancer"],
+				["こんらんの力＋", "Jester"],
+				["こんらんの力＋", "スーパースター"]
 			]
 		},
 		"死の力SP": {
@@ -6093,38 +5001,15 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Whack Ward+",
-				"Wisdom +40",
-				"Wisdom +48",
-				"Max. MP +96"
-			],
+			"traits": ["Whack Ward+", "Wisdom +40", "Wisdom +48", "Max. MP +96"],
 			"category": "Combination",
 			"from": [
-				[
-					"死の力＋",
-					"Shepherd"
-				],
-				[
-					"死の力＋",
-					"占い師"
-				],
-				[
-					"死の力＋",
-					"Troubadour"
-				],
-				[
-					"死の力＋",
-					"Dancer"
-				],
-				[
-					"死の力＋",
-					"Jester"
-				],
-				[
-					"死の力＋",
-					"スーパースター"
-				]
+				["死の力＋", "Shepherd"],
+				["死の力＋", "占い師"],
+				["死の力＋", "Troubadour"],
+				["死の力＋", "Dancer"],
+				["死の力＋", "Jester"],
+				["死の力＋", "スーパースター"]
 			],
 			"unofficial": true
 		},
@@ -6175,30 +5060,12 @@
 			"jp": "白い霧マスターSP",
 			"category": "Combination",
 			"from": [
-				[
-					"白い霧マスター",
-					"Shepherd"
-				],
-				[
-					"白い霧マスター",
-					"占い師"
-				],
-				[
-					"白い霧マスター",
-					"Troubadour"
-				],
-				[
-					"白い霧マスター",
-					"Dancer"
-				],
-				[
-					"白い霧マスター",
-					"Jester"
-				],
-				[
-					"白い霧マスター",
-					"スーパースター"
-				]
+				["白い霧マスター", "Shepherd"],
+				["白い霧マスター", "占い師"],
+				["白い霧マスター", "Troubadour"],
+				["白い霧マスター", "Dancer"],
+				["白い霧マスター", "Jester"],
+				["白い霧マスター", "スーパースター"]
 			]
 		},
 		"深淵の力SP": {
@@ -6246,30 +5113,12 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"深淵の力",
-					"Battle Master"
-				],
-				[
-					"深淵の力",
-					"Fighter+"
-				],
-				[
-					"深淵の力",
-					"Ranger"
-				],
-				[
-					"深淵の力",
-					"海賊"
-				],
-				[
-					"深淵の力",
-					"Shepherd"
-				],
-				[
-					"深淵の力",
-					"Champion"
-				]
+				["深淵の力", "Battle Master"],
+				["深淵の力", "Fighter+"],
+				["深淵の力", "Ranger"],
+				["深淵の力", "海賊"],
+				["深淵の力", "Shepherd"],
+				["深淵の力", "Champion"]
 			],
 			"unofficial": true
 		},
@@ -6319,12 +5168,7 @@
 			"unofficial": true,
 			"jp": "スモールパワーSP",
 			"category": "Combination",
-			"from": [
-				[
-					"スモールパワー",
-					"Uber Agility Boost"
-				]
-			]
+			"from": [["スモールパワー", "Uber Agility Boost"]]
 		},
 		"Slime SP": {
 			"moves": [
@@ -6373,14 +5217,8 @@
 			"jp": "スラフォースSP",
 			"category": "Combination",
 			"from": [
-				[
-					"スラフォース＋",
-					"Zap SP"
-				],
-				[
-					"スラフォース＋",
-					"Zap EX"
-				]
+				["スラフォース＋", "Zap SP"],
+				["スラフォース＋", "Zap EX"]
 			]
 		},
 		"Sublime Mister SP": {
@@ -6430,30 +5268,12 @@
 			"jp": "青天の霧マスターSP",
 			"category": "Combination",
 			"from": [
-				[
-					"青天の霧マスター",
-					"Shepherd"
-				],
-				[
-					"青天の霧マスター",
-					"占い師"
-				],
-				[
-					"青天の霧マスター",
-					"Troubadour"
-				],
-				[
-					"青天の霧マスター",
-					"Dancer"
-				],
-				[
-					"青天の霧マスター",
-					"Jester"
-				],
-				[
-					"青天の霧マスター",
-					"スーパースター"
-				]
+				["青天の霧マスター", "Shepherd"],
+				["青天の霧マスター", "占い師"],
+				["青天の霧マスター", "Troubadour"],
+				["青天の霧マスター", "Dancer"],
+				["青天の霧マスター", "Jester"],
+				["青天の霧マスター", "スーパースター"]
 			]
 		},
 		"Cure-All+": {
@@ -6503,26 +5323,11 @@
 			"jp": "全体回復SP",
 			"category": "Combination",
 			"from": [
-				[
-					"Cure-all",
-					"Paladin"
-				],
-				[
-					"Cure-all",
-					"Sage"
-				],
-				[
-					"Cure-all",
-					"Monk+"
-				],
-				[
-					"Cure-all",
-					"商人"
-				],
-				[
-					"Cure-all",
-					"Troubadour"
-				]
+				["Cure-all", "Paladin"],
+				["Cure-all", "Sage"],
+				["Cure-all", "Monk+"],
+				["Cure-all", "商人"],
+				["Cure-all", "Troubadour"]
 			]
 		},
 		"Zombie SP": {
@@ -6572,14 +5377,8 @@
 			"jp": "ゾンビフォースSP",
 			"category": "Combination",
 			"from": [
-				[
-					"ゾンビフォース",
-					"Quake SP"
-				],
-				[
-					"ゾンビフォース",
-					"Quake EX"
-				]
+				["ゾンビフォース", "Quake SP"],
+				["ゾンビフォース", "Quake EX"]
 			]
 		},
 		"Devil SP": {
@@ -6627,21 +5426,11 @@
 			],
 			"unofficial": true,
 			"jp": "デビルフォースSP",
-			"traits": [
-				"Max. MP +48",
-				"Wisdom +72",
-				"Max. MP +72"
-			],
+			"traits": ["Max. MP +48", "Wisdom +72", "Max. MP +72"],
 			"category": "Combination",
 			"from": [
-				[
-					"デビルフォース＋",
-					"Frizz SP"
-				],
-				[
-					"デビルフォース＋",
-					"Frizz EX"
-				]
+				["デビルフォース＋", "Frizz SP"],
+				["デビルフォース＋", "Frizz EX"]
 			]
 		},
 		"どくの力SP": {
@@ -6687,38 +5476,15 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Poison Ward+",
-				"Attack +20",
-				"Attack +24",
-				"Max. MP +96"
-			],
+			"traits": ["Poison Ward+", "Attack +20", "Attack +24", "Max. MP +96"],
 			"category": "Combination",
 			"from": [
-				[
-					"どくの力＋",
-					"Shepherd"
-				],
-				[
-					"どくの力＋",
-					"占い師"
-				],
-				[
-					"どくの力＋",
-					"Troubadour"
-				],
-				[
-					"どくの力＋",
-					"Dancer"
-				],
-				[
-					"どくの力＋",
-					"Jester"
-				],
-				[
-					"どくの力＋",
-					"スーパースター"
-				]
+				["どくの力＋", "Shepherd"],
+				["どくの力＋", "占い師"],
+				["どくの力＋", "Troubadour"],
+				["どくの力＋", "Dancer"],
+				["どくの力＋", "Jester"],
+				["どくの力＋", "スーパースター"]
 			],
 			"unofficial": true
 		},
@@ -6767,21 +5533,11 @@
 			],
 			"unofficial": true,
 			"jp": "ドラゴフォースSP",
-			"traits": [
-				"Attack +24",
-				"Max. HP +36",
-				"Attack +36"
-			],
+			"traits": ["Attack +24", "Max. HP +36", "Attack +36"],
 			"category": "Combination",
 			"from": [
-				[
-					"ドラゴフォース＋",
-					"Bang SP"
-				],
-				[
-					"ドラゴフォース＋",
-					"Bang EX"
-				]
+				["ドラゴフォース＋", "Bang SP"],
+				["ドラゴフォース＋", "Bang EX"]
 			]
 		},
 		"ねむりの力SP": {
@@ -6827,38 +5583,15 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Fuddle Ward+",
-				"Agility +40",
-				"Agility +48",
-				"Max. MP +96"
-			],
+			"traits": ["Fuddle Ward+", "Agility +40", "Agility +48", "Max. MP +96"],
 			"category": "Combination",
 			"from": [
-				[
-					"ねむりの力＋",
-					"Shepherd"
-				],
-				[
-					"ねむりの力＋",
-					"占い師"
-				],
-				[
-					"ねむりの力＋",
-					"Troubadour"
-				],
-				[
-					"ねむりの力＋",
-					"Dancer"
-				],
-				[
-					"ねむりの力＋",
-					"Jester"
-				],
-				[
-					"ねむりの力＋",
-					"スーパースター"
-				]
+				["ねむりの力＋", "Shepherd"],
+				["ねむりの力＋", "占い師"],
+				["ねむりの力＋", "Troubadour"],
+				["ねむりの力＋", "Dancer"],
+				["ねむりの力＋", "Jester"],
+				["ねむりの力＋", "スーパースター"]
 			],
 			"unofficial": true
 		},
@@ -6908,12 +5641,7 @@
 			"unofficial": true,
 			"jp": "ノーマルパワーSP",
 			"category": "Combination",
-			"from": [
-				[
-					"ノーマルパワー",
-					"Uber Wisdom Boost"
-				]
-			]
+			"from": [["ノーマルパワー", "Uber Wisdom Boost"]]
 		},
 		"呪いの力SP": {
 			"moves": [
@@ -6958,38 +5686,15 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Curse Ward+",
-				"Wisdom +40",
-				"Wisdom +48",
-				"Max. MP +96"
-			],
+			"traits": ["Curse Ward+", "Wisdom +40", "Wisdom +48", "Max. MP +96"],
 			"category": "Combination",
 			"from": [
-				[
-					"呪いの力＋",
-					"Shepherd"
-				],
-				[
-					"呪いの力＋",
-					"占い師"
-				],
-				[
-					"呪いの力＋",
-					"Troubadour"
-				],
-				[
-					"呪いの力＋",
-					"Dancer"
-				],
-				[
-					"呪いの力＋",
-					"Jester"
-				],
-				[
-					"呪いの力＋",
-					"スーパースター"
-				]
+				["呪いの力＋", "Shepherd"],
+				["呪いの力＋", "占い師"],
+				["呪いの力＋", "Troubadour"],
+				["呪いの力＋", "Dancer"],
+				["呪いの力＋", "Jester"],
+				["呪いの力＋", "スーパースター"]
 			],
 			"unofficial": true
 		},
@@ -7038,21 +5743,11 @@
 			],
 			"unofficial": true,
 			"jp": "ビーストフォースSP",
-			"traits": [
-				"Attack +24",
-				"Agility +72",
-				"Attack +36"
-			],
+			"traits": ["Attack +24", "Agility +72", "Attack +36"],
 			"category": "Combination",
 			"from": [
-				[
-					"ビーストフォース＋",
-					"Woosh SP"
-				],
-				[
-					"ビーストフォース＋",
-					"Woosh EX"
-				]
+				["ビーストフォース＋", "Woosh SP"],
+				["ビーストフォース＋", "Woosh EX"]
 			]
 		},
 		"Healer SP": {
@@ -7102,26 +5797,11 @@
 			"jp": "HP回復SP",
 			"category": "Combination",
 			"from": [
-				[
-					"Healer",
-					"Paladin"
-				],
-				[
-					"Healer",
-					"Sage"
-				],
-				[
-					"Healer",
-					"Monk+"
-				],
-				[
-					"Healer",
-					"商人"
-				],
-				[
-					"Healer",
-					"Troubadour"
-				]
+				["Healer", "Paladin"],
+				["Healer", "Sage"],
+				["Healer", "Monk+"],
+				["Healer", "商人"],
+				["Healer", "Troubadour"]
 			]
 		},
 		"Mage's Aid+": {
@@ -7169,31 +5849,14 @@
 			],
 			"unofficial": true,
 			"jp": "MP回復SP",
-			"traits": [
-				"MP Drain Ward+"
-			],
+			"traits": ["MP Drain Ward+"],
 			"category": "Combination",
 			"from": [
-				[
-					"Mage Aid",
-					"Paladin"
-				],
-				[
-					"Mage Aid",
-					"Sage"
-				],
-				[
-					"Mage Aid",
-					"Monk+"
-				],
-				[
-					"Mage Aid",
-					"商人"
-				],
-				[
-					"Mage Aid",
-					"Troubadour"
-				]
+				["Mage Aid", "Paladin"],
+				["Mage Aid", "Sage"],
+				["Mage Aid", "Monk+"],
+				["Mage Aid", "商人"],
+				["Mage Aid", "Troubadour"]
 			]
 		},
 		"Material SP": {
@@ -7241,21 +5904,11 @@
 			],
 			"unofficial": true,
 			"jp": "マテリアルフォースSP",
-			"traits": [
-				"Defence +48",
-				"Max. HP +36",
-				"Defence +72"
-			],
+			"traits": ["Defence +48", "Max. HP +36", "Defence +72"],
 			"category": "Combination",
 			"from": [
-				[
-					"マテリアルフォース＋",
-					"Crack SP"
-				],
-				[
-					"マテリアルフォース＋",
-					"Crack EX"
-				]
+				["マテリアルフォース＋", "Crack SP"],
+				["マテリアルフォース＋", "Crack EX"]
 			]
 		},
 		"Paralysis SP": {
@@ -7303,38 +5956,15 @@
 			],
 			"unofficial": true,
 			"jp": "マヒの力SP",
-			"traits": [
-				"Paralysis Ward+",
-				"Agility +40",
-				"Agility +48",
-				"Max. MP +96"
-			],
+			"traits": ["Paralysis Ward+", "Agility +40", "Agility +48", "Max. MP +96"],
 			"category": "Combination",
 			"from": [
-				[
-					"マヒの力＋",
-					"Shepherd"
-				],
-				[
-					"マヒの力＋",
-					"占い師"
-				],
-				[
-					"マヒの力＋",
-					"Troubadour"
-				],
-				[
-					"マヒの力＋",
-					"Dancer"
-				],
-				[
-					"マヒの力＋",
-					"Jester"
-				],
-				[
-					"マヒの力＋",
-					"スーパースター"
-				]
+				["マヒの力＋", "Shepherd"],
+				["マヒの力＋", "占い師"],
+				["マヒの力＋", "Troubadour"],
+				["マヒの力＋", "Dancer"],
+				["マヒの力＋", "Jester"],
+				["マヒの力＋", "スーパースター"]
 			]
 		},
 		"Welterweight SP": {
@@ -7383,12 +6013,7 @@
 			"unofficial": true,
 			"jp": "メガパワーSP",
 			"category": "Combination",
-			"from": [
-				[
-					"メガパワー",
-					"Uber Attack Boost"
-				]
-			]
+			"from": [["メガパワー", "Uber Attack Boost"]]
 		},
 		"休みの力SP": {
 			"moves": [
@@ -7433,38 +6058,15 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Stasis Ward+",
-				"Wisdom +40",
-				"Wisdom +48",
-				"Max. MP +96"
-			],
+			"traits": ["Stasis Ward+", "Wisdom +40", "Wisdom +48", "Max. MP +96"],
 			"category": "Combination",
 			"from": [
-				[
-					"休みの力＋",
-					"Shepherd"
-				],
-				[
-					"休みの力＋",
-					"占い師"
-				],
-				[
-					"休みの力＋",
-					"Troubadour"
-				],
-				[
-					"休みの力＋",
-					"Dancer"
-				],
-				[
-					"休みの力＋",
-					"Jester"
-				],
-				[
-					"休みの力＋",
-					"スーパースター"
-				]
+				["休みの力＋", "Shepherd"],
+				["休みの力＋", "占い師"],
+				["休みの力＋", "Troubadour"],
+				["休みの力＋", "Dancer"],
+				["休みの力＋", "Jester"],
+				["休みの力＋", "スーパースター"]
 			],
 			"unofficial": true
 		},
@@ -7515,30 +6117,12 @@
 			"jp": "雷雲の力SP",
 			"category": "Combination",
 			"from": [
-				[
-					"雷雲の力",
-					"Battle Master"
-				],
-				[
-					"雷雲の力",
-					"Fighter+"
-				],
-				[
-					"雷雲の力",
-					"Ranger"
-				],
-				[
-					"雷雲の力",
-					"海賊"
-				],
-				[
-					"雷雲の力",
-					"Shepherd"
-				],
-				[
-					"雷雲の力",
-					"Champion"
-				]
+				["雷雲の力", "Battle Master"],
+				["雷雲の力", "Fighter+"],
+				["雷雲の力", "Ranger"],
+				["雷雲の力", "海賊"],
+				["雷雲の力", "Shepherd"],
+				["雷雲の力", "Champion"]
 			]
 		},
 		"Feral SP": {
@@ -7586,20 +6170,11 @@
 			],
 			"unofficial": true,
 			"jp": "ワイルドフォースSP",
-			"traits": [
-				"Wisdom +48",
-				"Wisdom +72"
-			],
+			"traits": ["Wisdom +48", "Wisdom +72"],
 			"category": "Combination",
 			"from": [
-				[
-					"ワイルドフォース＋",
-					"Fizz SP"
-				],
-				[
-					"ワイルドフォース＋",
-					"Fizz EX"
-				]
+				["ワイルドフォース＋", "Fizz SP"],
+				["ワイルドフォース＋", "Fizz EX"]
 			]
 		},
 		"Uber Wisdom Boost": {
@@ -7658,12 +6233,7 @@
 				"Wisdom +96"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Druid",
-					"Wisdom Boost 3"
-				]
-			]
+			"from": [["Druid", "Wisdom Boost 3"]]
 		},
 		"Woosh & Zap Ward+": {
 			"moves": [
@@ -7718,12 +6288,7 @@
 				"Auto-Restora"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Woosh Ward+",
-					"Zap Ward+"
-				]
-			]
+			"from": [["Woosh Ward+", "Zap Ward+"]]
 		},
 		"Woosh & Zap Ward EX": {
 			"moves": [
@@ -7782,12 +6347,7 @@
 				"Zap Ward+"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Woosh Ward EX",
-					"Zap Ward EX"
-				]
-			]
+			"from": [["Woosh Ward EX", "Zap Ward EX"]]
 		},
 		"Woosh & Zap Ward SP": {
 			"moves": [
@@ -7848,18 +6408,9 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Woosh Ward SP",
-					"Zap Ward SP"
-				],
-				[
-					"Woosh & Zap Ward+",
-					"Uber Health Boost"
-				],
-				[
-					"Woosh & Zap Ward+",
-					"Uber Defence Boost"
-				]
+				["Woosh Ward SP", "Zap Ward SP"],
+				["Woosh & Zap Ward+", "Uber Health Boost"],
+				["Woosh & Zap Ward+", "Uber Defence Boost"]
 			]
 		},
 		"Uber Attack Boost": {
@@ -7918,12 +6469,7 @@
 				"Attack +48"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"剣豪",
-					"Attack Boost 3"
-				]
-			]
+			"from": [["剣豪", "Attack Boost 3"]]
 		},
 		"Uber Defence Boost": {
 			"moves": [
@@ -7981,12 +6527,7 @@
 				"Defence +96"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Champion",
-					"Defence Boost 3"
-				]
-			]
+			"from": [["Champion", "Defence Boost 3"]]
 		},
 		"Deep Sea Ward+": {
 			"moves": [
@@ -8045,13 +6586,7 @@
 				"Defence +24"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Quake Ward+",
-					"Fizz Ward+",
-					"Gravity Ward+"
-				]
-			]
+			"from": [["Quake Ward+", "Fizz Ward+", "Gravity Ward+"]]
 		},
 		"Deep Sea Ward EX": {
 			"moves": [
@@ -8110,13 +6645,7 @@
 				"Defence +24"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Quake Ward EX",
-					"Fizz Ward EX",
-					"Gravity Ward EX"
-				]
-			]
+			"from": [["Quake Ward EX", "Fizz Ward EX", "Gravity Ward EX"]]
 		},
 		"Deep Sea Ward SP": {
 			"moves": [
@@ -8176,19 +6705,9 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Quake Ward SP",
-					"Fizz Ward SP",
-					"Gravity Ward SP"
-				],
-				[
-					"Deep Sea Ward+",
-					"Uber Health Boost"
-				],
-				[
-					"Deep Sea Ward+",
-					"Uber Defence Boost"
-				]
+				["Quake Ward SP", "Fizz Ward SP", "Gravity Ward SP"],
+				["Deep Sea Ward+", "Uber Health Boost"],
+				["Deep Sea Ward+", "Uber Defence Boost"]
 			]
 		},
 		"Uber Agility Boost": {
@@ -8247,12 +6766,7 @@
 				"Agility +96"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Assassin",
-					"Agility Boost 3"
-				]
-			]
+			"from": [["Assassin", "Agility Boost 3"]]
 		},
 		"Quake & Gravity Ward+": {
 			"moves": [
@@ -8307,12 +6821,7 @@
 				"Auto-Restora"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Quake Ward+",
-					"Gravity Ward+"
-				]
-			]
+			"from": [["Quake Ward+", "Gravity Ward+"]]
 		},
 		"Quake & Gravity Ward EX": {
 			"moves": [
@@ -8371,12 +6880,7 @@
 				"Gravity Ward+"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Quake Ward EX",
-					"Gravity Ward EX"
-				]
-			]
+			"from": [["Quake Ward EX", "Gravity Ward EX"]]
 		},
 		"Quake & Gravity Ward SP": {
 			"moves": [
@@ -8437,18 +6941,9 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Quake Ward SP",
-					"Gravity Ward SP"
-				],
-				[
-					"Quake & Gravity Ward+",
-					"Uber Health Boost"
-				],
-				[
-					"Quake & Gravity Ward+",
-					"Uber Defence Boost"
-				]
+				["Quake Ward SP", "Gravity Ward SP"],
+				["Quake & Gravity Ward+", "Uber Health Boost"],
+				["Quake & Gravity Ward+", "Uber Defence Boost"]
 			]
 		},
 		"Frizz & Bang Ward+": {
@@ -8504,12 +6999,7 @@
 				"Auto-Restora"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Frizz Ward+",
-					"Bang Ward+"
-				]
-			]
+			"from": [["Frizz Ward+", "Bang Ward+"]]
 		},
 		"Frizz & Bang Ward EX": {
 			"moves": [
@@ -8568,12 +7058,7 @@
 				"Bang Ward+"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Frizz Ward EX",
-					"Bang Ward EX"
-				]
-			]
+			"from": [["Frizz Ward EX", "Bang Ward EX"]]
 		},
 		"Frizz & Bang Ward SP": {
 			"moves": [
@@ -8634,18 +7119,9 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Frizz Ward SP",
-					"Bang Ward SP"
-				],
-				[
-					"Frizz & Bang Ward+",
-					"Uber Health Boost"
-				],
-				[
-					"Frizz & Bang Ward+",
-					"Uber Defence Boost"
-				]
+				["Frizz Ward SP", "Bang Ward SP"],
+				["Frizz & Bang Ward+", "Uber Health Boost"],
+				["Frizz & Bang Ward+", "Uber Defence Boost"]
 			]
 		},
 		"Uber Health Boost": {
@@ -8704,12 +7180,7 @@
 				"Max. HP +48"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"スーパースター",
-					"HPアップ3"
-				]
-			]
+			"from": [["スーパースター", "HPアップ3"]]
 		},
 		"Blizzard Ward+": {
 			"moves": [
@@ -8768,13 +7239,7 @@
 				"Wisdom +24"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Fizz Ward+",
-					"Woosh Ward+",
-					"Crack Ward+"
-				]
-			]
+			"from": [["Fizz Ward+", "Woosh Ward+", "Crack Ward+"]]
 		},
 		"Blizzard Ward EX": {
 			"moves": [
@@ -8833,13 +7298,7 @@
 				"Wisdom +24"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Fizz Ward EX",
-					"Woosh Ward EX",
-					"Crack Ward EX"
-				]
-			]
+			"from": [["Fizz Ward EX", "Woosh Ward EX", "Crack Ward EX"]]
 		},
 		"Uber Cold Ward": {
 			"moves": [
@@ -8897,19 +7356,9 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Fizz Ward SP",
-					"Woosh Ward SP",
-					"Crack Ward SP"
-				],
-				[
-					"Blizzard Ward+",
-					"Uber Health Boost"
-				],
-				[
-					"Blizzard Ward+",
-					"Uber Defence Boost"
-				]
+				["Fizz Ward SP", "Woosh Ward SP", "Crack Ward SP"],
+				["Blizzard Ward+", "Uber Health Boost"],
+				["Blizzard Ward+", "Uber Defence Boost"]
 			]
 		},
 		"Uber Magic Boost": {
@@ -8968,12 +7417,7 @@
 				"Max. MP +96"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"司祭",
-					"MPアップ3"
-				]
-			]
+			"from": [["司祭", "MPアップ3"]]
 		},
 		"Fizz & Crack Ward+": {
 			"moves": [
@@ -9028,12 +7472,7 @@
 				"Auto-Restora"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Fizz Ward+",
-					"Crack Ward+"
-				]
-			]
+			"from": [["Fizz Ward+", "Crack Ward+"]]
 		},
 		"Fizz & Crack Ward EX": {
 			"moves": [
@@ -9092,12 +7531,7 @@
 				"Crack Ward+"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Fizz Ward EX",
-					"Crack Ward EX"
-				]
-			]
+			"from": [["Fizz Ward EX", "Crack Ward EX"]]
 		},
 		"Fizz & Crack Ward SP": {
 			"moves": [
@@ -9158,18 +7592,9 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Fizz Ward SP",
-					"Crack Ward SP"
-				],
-				[
-					"Fizz & Crack Ward+",
-					"Uber Health Boost"
-				],
-				[
-					"Fizz & Crack Ward+",
-					"Uber Defence Boost"
-				]
+				["Fizz Ward SP", "Crack Ward SP"],
+				["Fizz & Crack Ward+", "Uber Health Boost"],
+				["Fizz & Crack Ward+", "Uber Defence Boost"]
 			]
 		},
 		"Volcanic Ward+": {
@@ -9229,13 +7654,7 @@
 				"Attack +12"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Frizz Ward+",
-					"Quake Ward+",
-					"Bang Ward+"
-				]
-			]
+			"from": [["Frizz Ward+", "Quake Ward+", "Bang Ward+"]]
 		},
 		"Volcanic Ward EX": {
 			"moves": [
@@ -9294,13 +7713,7 @@
 				"Attack +12"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Frizz Ward EX",
-					"Quake Ward EX",
-					"Bang Ward EX"
-				]
-			]
+			"from": [["Frizz Ward EX", "Quake Ward EX", "Bang Ward EX"]]
 		},
 		"Magma Shield": {
 			"moves": [
@@ -9358,19 +7771,9 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Frizz Ward SP",
-					"Quake Ward SP",
-					"Bang Ward SP"
-				],
-				[
-					"Volcanic Ward+",
-					"Uber Health Boost"
-				],
-				[
-					"Volcanic Ward+",
-					"Uber Defence Boost"
-				]
+				["Frizz Ward SP", "Quake Ward SP", "Bang Ward SP"],
+				["Volcanic Ward+", "Uber Health Boost"],
+				["Volcanic Ward+", "Uber Defence Boost"]
 			]
 		},
 		"Frizz & Zap Ward+": {
@@ -9430,13 +7833,7 @@
 				"Agility +24"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Woosh Ward+",
-					"Frizz Ward+",
-					"Zap Ward+"
-				]
-			]
+			"from": [["Woosh Ward+", "Frizz Ward+", "Zap Ward+"]]
 		},
 		"Frizz & Zap Ward EX": {
 			"moves": [
@@ -9495,13 +7892,7 @@
 				"Agility +24"
 			],
 			"category": "Combination",
-			"from": [
-				[
-					"Woosh Ward EX",
-					"Frizz Ward EX",
-					"Zap Ward EX"
-				]
-			]
+			"from": [["Woosh Ward EX", "Frizz Ward EX", "Zap Ward EX"]]
 		},
 		"Frizz & Zap Ward SP": {
 			"moves": [
@@ -9561,19 +7952,9 @@
 			],
 			"category": "Combination",
 			"from": [
-				[
-					"Woosh Ward SP",
-					"Frizz Ward SP",
-					"Zap Ward SP"
-				],
-				[
-					"Frizz & Zap Ward+",
-					"Uber Health Boost"
-				],
-				[
-					"Frizz & Zap Ward+",
-					"Uber Defence Boost"
-				]
+				["Woosh Ward SP", "Frizz Ward SP", "Zap Ward SP"],
+				["Frizz & Zap Ward+", "Uber Health Boost"],
+				["Frizz & Zap Ward+", "Uber Defence Boost"]
 			]
 		},
 		"青飛竜": {
@@ -9619,9 +8000,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Wisdom +40"
-			],
+			"traits": ["Wisdom +40"],
 			"unofficial": true
 		},
 		"赤飛竜": {
@@ -9667,10 +8046,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Blunt Ward+",
-				"Attack +20"
-			],
+			"traits": ["Blunt Ward+", "Attack +20"],
 			"unofficial": true
 		},
 		"Blackmar": {
@@ -9838,11 +8214,7 @@
 					"sp": 100
 				}
 			],
-			"traits": [
-				"Attack +8",
-				"Defence +16",
-				"Max. HP +8"
-			]
+			"traits": ["Attack +8", "Defence +16", "Max. HP +8"]
 		},
 		"Guardian Of The Dark Tree": {
 			"moves": [
@@ -9889,10 +8261,7 @@
 			],
 			"unofficial": true,
 			"jp": "暗黒大樹の番人",
-			"traits": [
-				"Zam Ward+",
-				"Curse Ward+"
-			]
+			"traits": ["Zam Ward+", "Curse Ward+"]
 		},
 		"Ruin": {
 			"moves": [
@@ -9981,9 +8350,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Sap Ward+"
-			]
+			"traits": ["Sap Ward+"]
 		},
 		"Estark": {
 			"moves": [
@@ -10240,9 +8607,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Poison Ward+"
-			],
+			"traits": ["Poison Ward+"],
 			"unofficialFr": true
 		},
 		"Hammibal": {
@@ -10334,9 +8699,7 @@
 			],
 			"unofficial": true,
 			"jp": "覚醒プスゴン",
-			"traits": [
-				"Bang Ward+"
-			]
+			"traits": ["Bang Ward+"]
 		},
 		"ガルマザード": {
 			"moves": [
@@ -10426,11 +8789,9 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Whack Ward+"
-			]
+			"traits": ["Whack Ward+"]
 		},
-		"Robbin' Hood": {
+		"Robbin' 'Ood": {
 			"moves": [
 				{
 					"move": "Klepto Clobber",
@@ -10473,11 +8834,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Agility +16",
-				"Slow Ward+",
-				"Agility +24"
-			]
+			"traits": ["Agility +16", "Slow Ward+", "Agility +24"]
 		},
 		"Gigantes": {
 			"moves": [
@@ -10558,10 +8915,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Slow Ward+",
-				"Agility +40"
-			],
+			"traits": ["Slow Ward+", "Agility +40"],
 			"unofficial": true
 		},
 		"義帝ガオガイヤ": {
@@ -10652,11 +9006,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Bang Ward+",
-				"Resistance Ward+",
-				"Blunt Ward+"
-			]
+			"traits": ["Bang Ward+", "Resistance Ward+", "Blunt Ward+"]
 		},
 		"Δ Hraesvelgr": {
 			"moves": [
@@ -10703,10 +9053,7 @@
 			],
 			"unofficial": true,
 			"jp": "凶鳥フレス",
-			"traits": [
-				"Dumb Ward+",
-				"Wisdom +40"
-			]
+			"traits": ["Dumb Ward+", "Wisdom +40"]
 		},
 		"Killing Machine": {
 			"moves": [
@@ -10827,10 +9174,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Sizz Ward+",
-				"Fuddle Ward+"
-			]
+			"traits": ["Sizz Ward+", "Fuddle Ward+"]
 		},
 		"Marquis De Leon": {
 			"moves": [
@@ -10875,9 +9219,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Auto-Restora"
-			]
+			"traits": ["Auto-Restora"]
 		},
 		"Hawkhart Ace": {
 			"moves": [
@@ -11190,10 +9532,7 @@
 			],
 			"unofficial": true,
 			"jp": "けがれの渦",
-			"traits": [
-				"Whack Ward+",
-				"Curse Ward+"
-			]
+			"traits": ["Whack Ward+", "Curse Ward+"]
 		},
 		"Bishop Ladja": {
 			"moves": [
@@ -11238,9 +9577,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Sap Ward+"
-			]
+			"traits": ["Sap Ward+"]
 		},
 		"Phantom General Fuzzma": {
 			"moves": [
@@ -11287,9 +9624,7 @@
 			],
 			"unofficial": true,
 			"jp": "幻魔将ファズマ",
-			"traits": [
-				"Sleep Ward+"
-			]
+			"traits": ["Sleep Ward+"]
 		},
 		"Ghost": {
 			"moves": [
@@ -11418,10 +9753,7 @@
 			],
 			"unofficial": true,
 			"jp": "強奪王ブンドルド",
-			"traits": [
-				"Essence Drain Ward+",
-				"MP Drain Ward+"
-			]
+			"traits": ["Essence Drain Ward+", "MP Drain Ward+"]
 		},
 		"皇帝ウィンディオ": {
 			"moves": [
@@ -11513,9 +9845,7 @@
 			],
 			"unofficial": true,
 			"jp": "豪魔将ベリンダ",
-			"traits": [
-				"Blunt Ward+"
-			]
+			"traits": ["Blunt Ward+"]
 		},
 		"拷問王イッタブル": {
 			"moves": [
@@ -11560,10 +9890,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Auto-Restora",
-				"Auto-Cadabra"
-			],
+			"traits": ["Auto-Restora", "Auto-Cadabra"],
 			"unofficial": true
 		},
 		"PsychoPiz": {
@@ -11609,10 +9936,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Sap Ward+",
-				"Curse Ward+"
-			]
+			"traits": ["Sap Ward+", "Curse Ward+"]
 		},
 		"Restless Armour": {
 			"moves": [
@@ -11649,12 +9973,7 @@
 					"sp": 100
 				}
 			],
-			"traits": [
-				"Defence +8",
-				"Attack +4",
-				"Defence +16",
-				"Attack +8"
-			]
+			"traits": ["Defence +8", "Attack +4", "Defence +16", "Attack +8"]
 		},
 		"Geno Malroth": {
 			"moves": [
@@ -11699,10 +10018,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Dumb Ward+",
-				"MP Drain Ward+"
-			]
+			"traits": ["Dumb Ward+", "MP Drain Ward+"]
 		},
 		"Fowleye": {
 			"moves": [
@@ -11794,9 +10110,7 @@
 			],
 			"unofficial": true,
 			"jp": "ジャハガロス",
-			"traits": [
-				"Zap Ward+"
-			]
+			"traits": ["Zap Ward+"]
 		},
 		"Phantom Galray": {
 			"moves": [
@@ -11843,10 +10157,7 @@
 			],
 			"unofficial": true,
 			"jp": "獣魔将ガルレイ",
-			"traits": [
-				"Blunt Ward+",
-				"Sap Ward+"
-			]
+			"traits": ["Blunt Ward+", "Sap Ward+"]
 		},
 		"Guardian Lazuvann": {
 			"moves": [
@@ -11891,10 +10202,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Max. HP +20",
-				"Attack +20"
-			]
+			"traits": ["Max. HP +20", "Attack +20"]
 		},
 		"Shaman Marline": {
 			"moves": [
@@ -11939,9 +10247,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Curse Ward+"
-			]
+			"traits": ["Curse Ward+"]
 		},
 		"Wildcard": {
 			"moves": [
@@ -11986,9 +10292,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Paralysis Ward+"
-			]
+			"traits": ["Paralysis Ward+"]
 		},
 		"Queen Freshia": {
 			"moves": [
@@ -12211,9 +10515,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Fuddle Ward+"
-			],
+			"traits": ["Fuddle Ward+"],
 			"unofficial": true
 		},
 		"Xenlon": {
@@ -12303,10 +10605,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Blunt Ward+",
-				"Essence Drain Ward+"
-			]
+			"traits": ["Blunt Ward+", "Essence Drain Ward+"]
 		},
 		"Gillgush": {
 			"moves": [
@@ -12351,11 +10650,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Fizz Ward+",
-				"Dumb Ward+",
-				"MP Drain Ward+"
-			],
+			"traits": ["Fizz Ward+", "Dumb Ward+", "MP Drain Ward+"],
 			"unofficialFr": true
 		},
 		"Sliderk": {
@@ -12439,10 +10734,7 @@
 					"sp": 100
 				}
 			],
-			"traits": [
-				"Attack +12",
-				"Attack +16"
-			]
+			"traits": ["Attack +12", "Attack +16"]
 		},
 		"Slime Gang": {
 			"moves": [
@@ -12582,10 +10874,7 @@
 			],
 			"unofficial": true,
 			"jp": "青天竜バルケロス",
-			"traits": [
-				"Fizz Ward+",
-				"Crack Ward+"
-			]
+			"traits": ["Fizz Ward+", "Crack Ward+"]
 		},
 		"Holy Dragon Miraclea": {
 			"moves": [
@@ -12771,9 +11060,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Whack Ward+"
-			],
+			"traits": ["Whack Ward+"],
 			"unofficialFr": true
 		},
 		"Boshock": {
@@ -12821,9 +11108,7 @@
 			],
 			"unofficial": true,
 			"jp": "大食王ボーショック",
-			"traits": [
-				"Essence Drain Ward+"
-			]
+			"traits": ["Essence Drain Ward+"]
 		},
 		"Zoma": {
 			"moves": [
@@ -12999,9 +11284,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Blunt Ward+"
-			],
+			"traits": ["Blunt Ward+"],
 			"unofficial": true
 		},
 		"Diamagon Ace": {
@@ -13091,9 +11374,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Auto-Cadabra"
-			]
+			"traits": ["Auto-Cadabra"]
 		},
 		"Psaro": {
 			"moves": [
@@ -13182,10 +11463,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Zam Ward+",
-				"Curse Ward+"
-			]
+			"traits": ["Zam Ward+", "Curse Ward+"]
 		},
 		"Kabalna the Divine": {
 			"moves": [
@@ -13230,10 +11508,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Auto-Restora",
-				"Auto-Cadabra"
-			]
+			"traits": ["Auto-Restora", "Auto-Cadabra"]
 		},
 		"Darck": {
 			"moves": [
@@ -13366,9 +11641,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Auto-Cadabra"
-			]
+			"traits": ["Auto-Cadabra"]
 		},
 		"Scum Bubble": {
 			"moves": [
@@ -13415,9 +11688,7 @@
 			],
 			"unofficial": true,
 			"jp": "どくどくバルーン",
-			"traits": [
-				"Poison Ward+"
-			]
+			"traits": ["Poison Ward+"]
 		},
 		"Dhoulmagus": {
 			"moves": [
@@ -13551,9 +11822,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Fuddle Ward+"
-			]
+			"traits": ["Fuddle Ward+"]
 		},
 		"Nochora Engine": {
 			"moves": [
@@ -13600,10 +11869,7 @@
 			],
 			"unofficial": true,
 			"jp": "ノチョーラ機関",
-			"traits": [
-				"Agility +48",
-				"Agility +72"
-			]
+			"traits": ["Agility +48", "Agility +72"]
 		},
 		"Nochora Alloy": {
 			"moves": [
@@ -13650,10 +11916,7 @@
 			],
 			"unofficial": true,
 			"jp": "ノチョーラ合金",
-			"traits": [
-				"Defence +48",
-				"Defence +72"
-			]
+			"traits": ["Defence +48", "Defence +72"]
 		},
 		"Hargon": {
 			"moves": [
@@ -13698,11 +11961,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Whack Ward+",
-				"Resistance Ward+",
-				"Auto-Cadabra"
-			]
+			"traits": ["Whack Ward+", "Resistance Ward+", "Auto-Cadabra"]
 		},
 		"Belmud the Destroyer": {
 			"moves": [
@@ -13793,10 +12052,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Auto-Restora",
-				"Sap Ward+"
-			]
+			"traits": ["Auto-Restora", "Sap Ward+"]
 		},
 		"Hacksaurus": {
 			"moves": [
@@ -13833,10 +12089,7 @@
 					"sp": 100
 				}
 			],
-			"traits": [
-				"Attack +12",
-				"Defence +24"
-			]
+			"traits": ["Attack +12", "Defence +24"]
 		},
 		"Baramos": {
 			"moves": [
@@ -13881,12 +12134,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Sizz Ward+",
-				"Frizz Ward+",
-				"Bang Ward+",
-				"Auto-Restora"
-			]
+			"traits": ["Sizz Ward+", "Frizz Ward+", "Bang Ward+", "Auto-Restora"]
 		},
 		"Barbarus": {
 			"moves": [
@@ -13977,11 +12225,7 @@
 			],
 			"unofficial": true,
 			"jp": "ピピット",
-			"traits": [
-				"Woosh Ward+",
-				"Frizz Ward+",
-				"Crack Ward+"
-			]
+			"traits": ["Woosh Ward+", "Frizz Ward+", "Crack Ward+"]
 		},
 		"Evil Beast": {
 			"moves": [
@@ -14026,10 +12270,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"MP Drain Ward+",
-				"Fuddle Ward+"
-			]
+			"traits": ["MP Drain Ward+", "Fuddle Ward+"]
 		},
 		"Ultimate Weapon": {
 			"moves": [
@@ -14076,9 +12317,7 @@
 			],
 			"unofficial": true,
 			"jp": "ファイナルウェポン",
-			"traits": [
-				"Blunt Ward+"
-			]
+			"traits": ["Blunt Ward+"]
 		},
 		"Bjorn": {
 			"moves": [
@@ -14209,10 +12448,7 @@
 			],
 			"unofficial": true,
 			"jp": "プチットⅠ・Ⅱ",
-			"traits": [
-				"Frizz Ward+",
-				"Fuddle Ward+"
-			]
+			"traits": ["Frizz Ward+", "Fuddle Ward+"]
 		},
 		"Chibi Threes": {
 			"moves": [
@@ -14259,10 +12495,7 @@
 			],
 			"unofficial": true,
 			"jp": "プチットⅢ",
-			"traits": [
-				"Crack Ward+",
-				"Sleep Ward+"
-			]
+			"traits": ["Crack Ward+", "Sleep Ward+"]
 		},
 		"Chibi Eights": {
 			"moves": [
@@ -14309,10 +12542,7 @@
 			],
 			"unofficial": true,
 			"jp": "プチットⅧ",
-			"traits": [
-				"Zap Ward+",
-				"Stasis Ward+"
-			]
+			"traits": ["Zap Ward+", "Stasis Ward+"]
 		},
 		"Dancer Pleshauna": {
 			"moves": [
@@ -14403,9 +12633,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Paralysis Ward+"
-			]
+			"traits": ["Paralysis Ward+"]
 		},
 		"Tyrant Basagrande": {
 			"moves": [
@@ -14450,10 +12678,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Attack +20",
-				"Defence +40"
-			]
+			"traits": ["Attack +20", "Defence +40"]
 		},
 		"Boss Troll": {
 			"moves": [
@@ -14490,9 +12715,7 @@
 					"sp": 100
 				}
 			],
-			"traits": [
-				"Attack +12"
-			]
+			"traits": ["Attack +12"]
 		},
 		"Tactician Iddo": {
 			"moves": [
@@ -14537,9 +12760,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Stasis Ward+"
-			]
+			"traits": ["Stasis Ward+"]
 		},
 		"Excalipurr": {
 			"moves": [
@@ -14812,9 +13033,7 @@
 			],
 			"unofficial": true,
 			"jp": "密林の守人",
-			"traits": [
-				"Sap Ward+"
-			]
+			"traits": ["Sap Ward+"]
 		},
 		"Mimic": {
 			"moves": [
@@ -14859,10 +13078,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Whack Ward+",
-				"MP Drain Ward+"
-			]
+			"traits": ["Whack Ward+", "MP Drain Ward+"]
 		},
 		"Nimzo": {
 			"moves": [
@@ -14907,9 +13123,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Auto-Restora"
-			]
+			"traits": ["Auto-Restora"]
 		},
 		"Murdaw": {
 			"moves": [
@@ -15038,9 +13252,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Agility +32"
-			]
+			"traits": ["Agility +32"]
 		},
 		"Shadroth": {
 			"moves": [
@@ -15087,9 +13299,7 @@
 			],
 			"unofficial": true,
 			"jp": "闇竜シャムダ",
-			"traits": [
-				"Zam Ward+"
-			]
+			"traits": ["Zam Ward+"]
 		},
 		"闇の王ヴラート": {
 			"moves": [
@@ -15134,9 +13344,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Zam Ward+"
-			],
+			"traits": ["Zam Ward+"],
 			"unofficial": true
 		},
 		"Schleiman Tank": {
@@ -15184,10 +13392,7 @@
 			],
 			"unofficial": true,
 			"jp": "勇者スラリンガル",
-			"traits": [
-				"Blind Ward+",
-				"Stasis Ward+"
-			]
+			"traits": ["Blind Ward+", "Stasis Ward+"]
 		},
 		"Oren Wraithblade": {
 			"moves": [
@@ -15228,10 +13433,7 @@
 					"sp": 100
 				}
 			],
-			"traits": [
-				"Blunt Ward+",
-				"Sap Ward+"
-			]
+			"traits": ["Blunt Ward+", "Sap Ward+"]
 		},
 		"妖魔将ゲジュラ": {
 			"moves": [
@@ -15276,9 +13478,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Whack Ward+"
-			],
+			"traits": ["Whack Ward+"],
 			"unofficial": true
 		},
 		"Mystical Juliante": {
@@ -15541,10 +13741,7 @@
 					"sp": 250
 				}
 			],
-			"traits": [
-				"Fuddle Ward+",
-				"Agility +60"
-			]
+			"traits": ["Fuddle Ward+", "Agility +60"]
 		},
 		"Leaf Spirit": {
 			"moves": [
@@ -15589,10 +13786,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Woosh Ward+",
-				"Quake Ward+"
-			],
+			"traits": ["Woosh Ward+", "Quake Ward+"],
 			"unofficialFr": true
 		},
 		"Incarnus Trainee": {
@@ -15628,11 +13822,7 @@
 			],
 			"unofficial": true,
 			"jp": "見習い戦士",
-			"traits": [
-				"Max. HP +2",
-				"Attack +4",
-				"Defence +8"
-			]
+			"traits": ["Max. HP +2", "Attack +4", "Defence +8"]
 		},
 		"Warrior": {
 			"moves": [
@@ -15673,11 +13863,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Max. HP +4",
-				"Attack +12",
-				"Defence +24"
-			]
+			"traits": ["Max. HP +4", "Attack +12", "Defence +24"]
 		},
 		"戦士の知恵": {
 			"moves": [
@@ -15722,11 +13908,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Attack +8",
-				"Attack +20",
-				"Attack +24"
-			],
+			"traits": ["Attack +8", "Attack +20", "Attack +24"],
 			"unofficial": true
 		},
 		"Warrior EX": {
@@ -15808,11 +13990,7 @@
 			],
 			"unofficial": true,
 			"jp": "見習い魔法使い",
-			"traits": [
-				"Max. MP +4",
-				"Wisdom +8",
-				"Max. MP +8"
-			]
+			"traits": ["Max. MP +4", "Wisdom +8", "Max. MP +8"]
 		},
 		"Mage": {
 			"moves": [
@@ -15853,10 +14031,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Wisdom +24",
-				"Wisdom +32"
-			]
+			"traits": ["Wisdom +24", "Wisdom +32"]
 		},
 		"魔法使いの知恵": {
 			"moves": [
@@ -15901,10 +14076,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Curse Ward+",
-				"Whack Ward+"
-			],
+			"traits": ["Curse Ward+", "Whack Ward+"],
 			"unofficial": true
 		},
 		"Wizard EX": {
@@ -15952,10 +14124,7 @@
 			],
 			"unofficial": true,
 			"jp": "魔法使いの裏技",
-			"traits": [
-				"Zam Ward+",
-				"Whack Ward+"
-			]
+			"traits": ["Zam Ward+", "Whack Ward+"]
 		},
 		"Trainee Monk": {
 			"moves": [
@@ -16030,11 +14199,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Max. MP +24",
-				"Wisdom +32",
-				"Auto-Cadabra"
-			]
+			"traits": ["Max. MP +24", "Wisdom +32", "Auto-Cadabra"]
 		},
 		"Monk SP": {
 			"moves": [
@@ -16081,10 +14246,7 @@
 			],
 			"unofficial": true,
 			"jp": "僧侶の知恵",
-			"traits": [
-				"Wisdom +32",
-				"Max. MP +48"
-			]
+			"traits": ["Wisdom +32", "Max. MP +48"]
 		},
 		"Monk EX": {
 			"moves": [
@@ -16131,10 +14293,7 @@
 			],
 			"unofficial": true,
 			"jp": "僧侶の裏技",
-			"traits": [
-				"Essence Drain Ward+",
-				"Sizz Ward+"
-			]
+			"traits": ["Essence Drain Ward+", "Sizz Ward+"]
 		},
 		"Trainee Grapler": {
 			"moves": [
@@ -16169,11 +14328,7 @@
 			],
 			"unofficial": true,
 			"jp": "見習い武闘家",
-			"traits": [
-				"Attack +2",
-				"Agility +8",
-				"Attack +4"
-			]
+			"traits": ["Attack +2", "Agility +8", "Attack +4"]
 		},
 		"Martial Artist": {
 			"moves": [
@@ -16214,12 +14369,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Attack +4",
-				"Agility +24",
-				"Attack +12",
-				"Auto-Restora"
-			]
+			"traits": ["Attack +4", "Agility +24", "Attack +12", "Auto-Restora"]
 		},
 		"武闘家の知恵": {
 			"moves": [
@@ -16264,9 +14414,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Blunt Ward+"
-			],
+			"traits": ["Blunt Ward+"],
 			"unofficial": true
 		},
 		"武闘家の裏技": {
@@ -16312,10 +14460,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Attack +16",
-				"Max. HP +24"
-			],
+			"traits": ["Attack +16", "Max. HP +24"],
 			"unofficial": true
 		},
 		"Trainee Bandit": {
@@ -16351,10 +14496,7 @@
 			],
 			"unofficial": true,
 			"jp": "見習い盗賊",
-			"traits": [
-				"Agility +4",
-				"Agility +8"
-			]
+			"traits": ["Agility +4", "Agility +8"]
 		},
 		"Thief": {
 			"moves": [
@@ -16395,10 +14537,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Agility +24",
-				"Agility +32"
-			]
+			"traits": ["Agility +24", "Agility +32"]
 		},
 		"Bandit SP": {
 			"moves": [
@@ -16445,9 +14584,7 @@
 			],
 			"unofficial": true,
 			"jp": "盗賊の知恵",
-			"traits": [
-				"Slow Ward+"
-			]
+			"traits": ["Slow Ward+"]
 		},
 		"盗賊の裏技": {
 			"moves": [
@@ -16492,10 +14629,7 @@
 					"sp": 200
 				}
 			],
-			"traits": [
-				"Crack Ward+",
-				"Whack Ward+"
-			],
+			"traits": ["Crack Ward+", "Whack Ward+"],
 			"unofficial": true
 		},
 		"Trainee Entertainer": {
@@ -16669,14 +14803,8 @@
 			"moves": [],
 			"category": "Combination",
 			"from": [
-				[
-					"超ギガパワー",
-					"Uber Health Boost"
-				],
-				[
-					"超ギガパワー",
-					"Uber Magic Boost"
-				]
+				["超ギガパワー", "Uber Health Boost"],
+				["超ギガパワー", "Uber Magic Boost"]
 			],
 			"unofficial": true
 		},
@@ -16684,14 +14812,8 @@
 			"moves": [],
 			"category": "Combination",
 			"from": [
-				[
-					"ブレイクフォース＋",
-					"Gravity SP"
-				],
-				[
-					"ブレイクフォース＋",
-					"Gravity EX"
-				]
+				["ブレイクフォース＋", "Gravity SP"],
+				["ブレイクフォース＋", "Gravity EX"]
 			],
 			"unofficial": true
 		},
@@ -16699,22 +14821,10 @@
 			"moves": [],
 			"category": "Combination",
 			"from": [
-				[
-					"ワンダーフォース＋",
-					"Sizz SP"
-				],
-				[
-					"ワンダーフォース＋",
-					"Sizz EX"
-				],
-				[
-					"ワンダーフォース＋",
-					"Zam SP"
-				],
-				[
-					"ワンダーフォース＋",
-					"Zam EX"
-				]
+				["ワンダーフォース＋", "Sizz SP"],
+				["ワンダーフォース＋", "Sizz EX"],
+				["ワンダーフォース＋", "Zam SP"],
+				["ワンダーフォース＋", "Zam EX"]
 			],
 			"unofficial": true
 		},

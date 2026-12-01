@@ -34,7 +34,11 @@
 		},
 		{
 			"url": "https://github.com/Ich73/DQMT-FanTranslation",
-			"data": ["noms EN des talents (fan-trad)", "noms EN des traits (fan-trad)", "noms EN des portes (fan-trad)"],
+			"data": [
+				"noms EN des talents (fan-trad)",
+				"noms EN des traits (fan-trad)",
+				"noms EN des portes (fan-trad)"
+			],
 			"reliability": "low",
 			"notes": "PEU FIABLE : EN + DE seulement, pas de FR. msg_skillname.patJ, msg_tokusei.patJ et msg_field.patJ (même encodage que DQM2). Sert seulement à valider les noms anglais ; écrit « Whoosh » là où le projet utilise « Woosh ». Index des traits/talents identiques à ceux de DQM2 (Suddenly/Sudden, Craffy/Crafty…), d'où le FR repris de la fan-trad DQM2 au même index. Correspondance des portes JP↔EN apprise en croisant avec ignored/DQM1-monsters.html (まちびと = Longing, おもいで = Fondness) ; しれん, さそい, とこやみ absentes, nommées à la main."
 		}
@@ -128,7 +132,7 @@
 		{
 			"url": "https://rebjorn-wiki.com/dqmj/areas",
 			"data": ["lieux", "localisations"],
-			"notes": "Habitats lus sur chaque page monstre (/dqmj/monsters/<slug>, cartes Habitats : moment et météo) par scripts/scrapRebjornSpawns.js. Noms FR des lieux via ?lang=fr."
+			"notes": "Habitats lus sur chaque page monstre (/dqmj/monsters/<slug>, cartes Habitats : moment et météo) par scripts/scrapBaby BjornSpawns.js. Noms FR des lieux via ?lang=fr."
 		},
 		{
 			"url": "https://dqmj.fandom.com/wiki/%C3%9Cber_skillsets",
@@ -159,7 +163,7 @@
 		{
 			"url": "https://rebjorn-wiki.com/dqmj2/areas",
 			"data": ["lieux", "localisations"],
-			"notes": "Habitats lus sur chaque page monstre (/dqmj2/monsters/<slug>, cartes Habitats : moment et météo) par scripts/scrapRebjornSpawns.js. Noms FR des lieux via ?lang=fr."
+			"notes": "Habitats lus sur chaque page monstre (/dqmj2/monsters/<slug>, cartes Habitats : moment et météo) par scripts/scrapBaby BjornSpawns.js. Noms FR des lieux via ?lang=fr."
 		},
 		{
 			"url": "https://dq-gh.com/dqmj2/sp.html",
