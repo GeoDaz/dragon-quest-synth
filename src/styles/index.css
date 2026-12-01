@@ -4818,7 +4818,14 @@ a.talent-recipe-link:focus-visible {
 	position: absolute;
 	top: 0;
 	left: 0;
+	width: 0;
+	height: 0;
+	overflow: hidden;
 	flex-direction: row;
 	visibility: hidden;
 	pointer-events: none;
+}
+
+.navbar .licence-nav-measure > * {
+	flex-shrink: 0;
 }
