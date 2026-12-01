@@ -40,7 +40,7 @@ const supp = {
 	'Mortamor II': 'Mortamor Intermediate Forme',
 	'Nimzo II': 'Nimzo',
 	Maizar: 'Malzar',
-	Rottney: 'Scruffy',
+	Scruffy: 'Scruffy',
 	Cottney: 'Fluffy',
 	'Baboon Beast': 'Hihyurude',
 	'Evil Beast': 'Hihyudorado',
