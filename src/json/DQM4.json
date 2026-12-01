@@ -397,6 +397,15 @@
 				]
 			},
 			{
+				"name": "Diamond Slime",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [
+					["Metal King Slime", "Goodybag"],
+					["Metal King Slime", "Scallop Slime"]
+				]
+			},
+			{
 				"name": "Shogum",
 				"rank": "B",
 				"family": "Slime",
@@ -457,6 +466,14 @@
 				"rank": "A",
 				"family": "Slime",
 				"synthesis": [["Diamond Slime", "King Jester Slime"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Grandpa Slime",
+				"rank": "S",
+				"family": "Slime",
+				"synthesis": [["Gem Slime", "Emperor Slime"]]
 			}
 		]
 	},
@@ -1240,6 +1257,12 @@
 					["Beast Family", "Material Family", "Rank D"],
 					["Warhog", "Mandrake Major"]
 				]
+			},
+			{
+				"name": "Revaulting Horse",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [["Jumping Jackal", "Tortoceratops"]]
 			},
 			{
 				"name": "Snaily Tail",
@@ -2234,6 +2257,12 @@
 				"synthesis": [["Bag O' Tricks", "Mimic"]]
 			},
 			{
+				"name": "Frighturn",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [["Urnexpected", "Discombombulator"]]
+			},
+			{
 				"name": "Red Mist",
 				"rank": "C",
 				"family": "Material",
@@ -2375,6 +2404,12 @@
 					["Material Family", "Dragon Family", "Rank B"],
 					["Coralossus", "Blizzybody"]
 				]
+			},
+			{
+				"name": "Ne'er-Do-Well",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [["Well Wisher", "Frighturn"]]
 			}
 		],
 		"A": [
@@ -2432,6 +2467,12 @@
 				"rank": "S",
 				"family": "Material",
 				"synthesis": [["Overkilling Machine", "Hacksaurus"]]
+			},
+			{
+				"name": "DarkCrystal",
+				"rank": "S",
+				"family": "Material",
+				"synthesis": []
 			}
 		]
 	},
@@ -2760,6 +2801,12 @@
 				]
 			},
 			{
+				"name": "Sintaur",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Revaulting Horse", "Axesaurus"]]
+			},
+			{
 				"name": "The Time Being",
 				"rank": "C",
 				"family": "Demon",
@@ -2935,6 +2982,12 @@
 				"rank": "S",
 				"family": "Demon",
 				"synthesis": [["Baramos", "Wrecktor"]]
+			},
+			{
+				"name": "Darkling",
+				"rank": "S",
+				"family": "Demon",
+				"synthesis": [["Scruffy", "DarkCrystal"]]
 			}
 		]
 	},
@@ -3150,6 +3203,15 @@
 				]
 			},
 			{
+				"name": "Phantom Fencer",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Shadow", "Stabosaur"],
+					["Erazor Blade", "Undead Family"]
+				]
+			},
+			{
 				"name": "Morphean Mushroom",
 				"rank": "E",
 				"family": "Undead",
@@ -3182,6 +3244,15 @@
 				"synthesis": [
 					["Undead Family", "Demon Family", "Rank D"],
 					["Hex Hellmet", "Sky Fry"]
+				]
+			},
+			{
+				"name": "Skeleton Swordsman",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Skeleton Soldier", "Phantom Fencer"],
+					["Skeleton Soldier", "Demon Family"]
 				]
 			},
 			{
