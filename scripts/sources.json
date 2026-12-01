@@ -108,6 +108,11 @@
 			"url": "https://wikidragonquest.fr/Liste_des_talents_de_Dragon_Quest_Monsters_4",
 			"data": ["noms FR des talents"],
 			"notes": "Ébauche : dans l'ordre de l'export du jeu (DT_MonsterSkill), avec des entrées « À compléter ». Noms avec « SP »."
+		},
+		{
+			"url": "https://gamewith.jp/monsters4/563338",
+			"data": ["rangs", "familles", "synthèses", "scout", "stats", "résistances"],
+			"notes": "Données dans un script de la page (window.wmt.monsterDatas : n, r, fm, b[{l, t}], h/m/a/d/s/w, rs). l = 配合 (famille × famille, la famille du 1er parent est celle de l'enfant), 特殊, 4体, スカ, その他. Noms JP reliés par les stats aux monstres existants, sinon par le champ japanese du wiki Fandom. Une centaine de monstres sans rang ni famille au 01/12/2026."
 		}
 	],
 	"DQMJ1": [
