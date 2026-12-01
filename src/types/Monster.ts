@@ -8,6 +8,8 @@ export interface Monster {
 	egg?: string;
 	subfamily?: string[];
 	version?: string;
+	unofficial?: boolean;
+	jp?: string;
 	synthesis: string[][];
 	revSynthesis: string[];
 }
