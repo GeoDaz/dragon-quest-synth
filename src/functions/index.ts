@@ -108,8 +108,9 @@ export const monsterSlug = (name: string): string =>
 	name
 		.normalize('NFD')
 		.replace(/[\u0300-\u036f]/g, '')
+		.normalize('NFC')
 		.toLowerCase()
-		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/[^a-z0-9\u3040-\u30ff\u3400-\u9fff]+/g, '-')
 		.replace(/^-|-$/g, '');
 
 export const monsterPath = (game: string, name: string): string =>

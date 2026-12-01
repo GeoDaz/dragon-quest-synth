@@ -51,9 +51,10 @@ const hasTalentRecipes = game => {
 const monsterSlug = name =>
 	name
 		.normalize('NFD')
-		.replace(/\p{M}/gu, '')
+		.replace(/[̀-ͯ]/g, '')
+		.normalize('NFC')
 		.toLowerCase()
-		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/[^a-z0-9぀-ヿ㐀-鿿]+/g, '-')
 		.replace(/^-|-$/g, '');
 
 const monsterSlugs = game => {
@@ -89,7 +90,7 @@ const pages = [
 		.map(game => [`/game/${game.key}/talents`, 0.7, gameDate(game.key)]),
 	...games.flatMap(game =>
 		monsterSlugs(game.key).map(slug => [
-			`/game/${game.key}/monster/${slug}`,
+			`/game/${game.key}/monster/${encodeURIComponent(slug)}`,
 			0.6,
 			gameDate(game.key),
 		])
