@@ -4377,7 +4377,7 @@
 				"synthesis": [["Barbatos", "Pruslas", "Aamon", "Rashaverak"]]
 			},
 			{
-				"name": "Randolfo Final Forme",
+				"name": "Randolfo",
 				"rank": "S",
 				"family": "???",
 				"subfamily": ["Demon", "Character"],
@@ -4556,9 +4556,7 @@
 				"rank": "X",
 				"family": "???",
 				"subfamily": ["Character"],
-				"synthesis": [
-					["Zoma", "Razerburn", "Randolfo Final Forme", "Long John Silverbones"]
-				]
+				"synthesis": [["Zoma", "Razerburn", "Randolfo", "Long John Silverbones"]]
 			},
 			{
 				"name": "Rigor Mortex",
@@ -4607,7 +4605,7 @@
 				"name": "Gore PsychoPiz",
 				"rank": "Z",
 				"family": "???",
-				"synthesis": [["PsychoPiz", "Randolfo Final Forme"]]
+				"synthesis": [["PsychoPiz", "Randolfo"]]
 			},
 			{
 				"name": "Gore AsuraZoma",
