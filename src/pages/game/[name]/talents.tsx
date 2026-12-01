@@ -13,7 +13,7 @@ import { DetailsContext, emptyTalents, emptyTerms } from '@/context/details';
 import { FiltersContext } from '@/context/filter';
 import { GameTalent, GameTalents, GameTerms } from '@/types/MonsterDetails';
 import { Game } from '@/types/Game';
-import { games } from '@/functions/games';
+import { games, gameMetaImage } from '@/functions/games';
 import { makeClassName, stringToKey } from '@/functions';
 import useTranslate from '@/hooks/useTranslate';
 import useHash from '@/hooks/useHash';
@@ -223,6 +223,7 @@ const TalentsPage: React.FC<Props> = ({
 					? `${translateGame(game)} : tous les talents obtenus en faisant évoluer ou en combinant des talents maxés, avec les points nécessaires et les compétences et traits qu’ils débloquent.`
 					: `${game.title}: every skill set obtained by evolving or combining maxed skill sets, with the SP needed and the skills and traits they unlock.`
 			}
+			metaimg={gameMetaImage(game)}
 			breadcrumb={[
 				{ name: translateGame(game), path: `/game/${game.key}` },
 				{ name: translateUI('Skill sets'), path: `/game/${game.key}/talents` },
