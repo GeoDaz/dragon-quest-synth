@@ -117,6 +117,11 @@
 			"url": "https://gamewith.jp/monsters4/563338",
 			"data": ["rangs", "familles", "synthèses", "scout", "stats", "résistances"],
 			"notes": "Données dans un script de la page (window.wmt.monsterDatas : n, r, fm, b[{l, t}], h/m/a/d/s/w, rs). l = 配合 (famille × famille, la famille du 1er parent est celle de l'enfant), 特殊, 4体, スカ, その他. Noms JP reliés par les stats aux monstres existants, sinon par le champ japanese du wiki Fandom. Une centaine de monstres sans rang ni famille au 01/12/2026."
+		},
+		{
+			"url": "https://game8.co/games/Dragon-Quest-Monsters-The-Withered-World/archives/640523",
+			"data": ["noms EN officiels", "familles", "rangs", "stats", "scout"],
+			"notes": "Liste chargée par l'API https://game8.co/api/tool_structural_mappings/922.json (collectionArraySchema.collectionItems : name, sortNumber, family, rank, hp/mp/attack/defence/agility/wisdom, htg, scoutLocation). sortNumber = no de GameWith (stats identiques), ce qui relie les noms EN aux noms JP. Pas de recettes. Casse ramenée aux capitales de titre du projet."
 		}
 	],
 	"DQMJ1": [
