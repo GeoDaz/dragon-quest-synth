@@ -1117,7 +1117,19 @@
 				"name": "Lord Of The Dragovians",
 				"rank": "S",
 				"family": "Dragon",
-				"synthesis": []
+				"synthesis": [
+					["True Dragonlord", "Alabast Dragon", "Rhapthorne", "The Almighty"]
+				]
+			}
+		],
+		"X": [
+			{
+				"name": "Xenlon",
+				"rank": "X",
+				"family": "Dragon",
+				"synthesis": [
+					["Lord Of The Dragovians", "Greygnarl", "Phoenix", "Boreal Serpent"]
+				]
 			}
 		]
 	},
@@ -4345,12 +4357,6 @@
 				"rank": "S",
 				"family": "???",
 				"synthesis": [["Grandpa Slime", "Blamara"]]
-			},
-			{
-				"name": "Calasmos",
-				"rank": "S",
-				"family": "???",
-				"synthesis": []
 			}
 		],
 		"X": [
@@ -4372,25 +4378,47 @@
 				"name": "Nokturnus",
 				"rank": "X",
 				"family": "???",
-				"synthesis": []
+				"synthesis": [
+					[
+						"Mortamor",
+						"Lord Of The Dragovians",
+						"Indignus",
+						"Psaro The Manslayer"
+					]
+				]
 			},
 			{
 				"name": "Zoma",
 				"rank": "X",
 				"family": "???",
-				"synthesis": []
+				"synthesis": [["Calasmos", "Malroth", "King Hydra", "Bones Of Baramos"]]
 			},
 			{
 				"name": "Ramia",
 				"rank": "X",
 				"family": "???",
-				"synthesis": []
+				"synthesis": [["Xenlon", "The Archeagle Lucifus"]]
+			},
+			{
+				"name": "Calasmos",
+				"rank": "X",
+				"family": "???",
+				"synthesis": [
+					[
+						"Mordegon, Lord Of Shadows",
+						"Darkling",
+						"Nelgel The Netherfiend",
+						"Chiron"
+					]
+				]
 			},
 			{
 				"name": "Lucifus, Eagle Of Death",
 				"rank": "X",
 				"family": "???",
-				"synthesis": []
+				"synthesis": [
+					["Lucifus, The Fallen Eagle", "Zoma", "Estark", "Nokturnus"]
+				]
 			}
 		]
 	}
