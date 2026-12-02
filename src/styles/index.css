@@ -4430,10 +4430,8 @@ a.talent-recipe-link:focus-visible {
 	color: var(--dl-label);
 }
 
-.language-switch
-	.language-switch-item:active
-	.language-switch
-	.language-switch-item.active,
+.language-switch .language-switch-item:active,
+.language-switch .language-switch-item.active,
 .language-switch .language-switch-item.active:hover,
 .language-switch .language-switch-item.active:focus,
 .language-switch .language-switch-item.active:active {
