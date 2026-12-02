@@ -125,8 +125,8 @@
 		},
 		{
 			"url": "https://meowdb.com/db/dragon-quest-monsters-withered-world/monsters",
-			"data": ["noms EN officiels", "familles", "rangs", "taille", "stats", "synthèses"],
-			"notes": "Liste en tableau HTML (nom, No., famille, rang, taille, stats ; No. « Collab » pour les monstres collab). Recettes dans chaque fiche /monsters/<slug>, section « Make it » (li : a.bst-m = monstre, span.bst-any = « any [rank X] Famille », tag « Needs +N », « Family rule », « Four-monster »). Recoupe GameWith : toutes nos recettes y figurent ; ajoute celles des rangs S/X."
+			"data": ["noms EN officiels", "noms FR officiels", "familles", "rangs", "taille", "œuf", "stats", "résistances", "traits", "talents", "synthèses"],
+			"notes": "Liste en tableau HTML (nom, No., famille, rang, taille, stats ; No. « Collab » pour les monstres collab). Recettes dans chaque fiche /monsters/<slug>, section « Make it » (li : a.bst-m = monstre, span.bst-any = « any [rank X] Famille », tag « Needs +N », « Family rule », « Four-monster »). Recoupe GameWith : toutes nos recettes y figurent ; ajoute celles des rangs S/X. Détails des fiches (sections res-heading, stats-heading, traits-heading, talent-heading, other-names) identiques à DQM4Details.json pour 157 monstres sur 158 ; résistances de statut = valeur S. Pas de talents aléatoires ni de taux de butin."
 		}
 	],
 	"DQMJ1": [
