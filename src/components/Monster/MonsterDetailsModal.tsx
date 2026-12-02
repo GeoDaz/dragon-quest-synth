@@ -12,8 +12,9 @@ import {
 import { Monster as MonsterInterface } from '@/types/Monster';
 import useTranslate from '@/hooks/useTranslate';
 import { GameContext } from '@/context/game';
-import { makeClassName, withoutAlt } from '@/functions';
+import { makeClassName, monsterPath, withoutAlt } from '@/functions';
 import Described from '../Described';
+import Link from '../Link';
 import Family from './Family';
 import Rank from './Rank';
 import MonsterImg from './MonsterImg';
@@ -159,6 +160,7 @@ const MonsterDetailsModal: React.FC<Props> = ({
 	handleClose,
 }) => {
 	const { isFr } = useTranslate();
+	const game = useContext(GameContext);
 	const label = (isFr && monster.nom) || withoutAlt(monster.name);
 
 	return (
@@ -177,7 +179,13 @@ const MonsterDetailsModal: React.FC<Props> = ({
 					<div className="d-flex flex-column gap-2">
 						<div className="d-flex gap-2 align-items-center">
 							<Family name={monster.family} />
-							<div className="break-word">{label}</div>
+							<div className="break-word">
+								{game ? (
+									<Link href={monsterPath(game, monster.name)}>{label}</Link>
+								) : (
+									label
+								)}
+							</div>
 						</div>
 						<Rank name={monster.rank} />
 					</div>

@@ -109,12 +109,20 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 						<MonsterImg name={monster.name} title={displayName} />
 					</div>
 					<span className="monster-name">
-						{game ? (
-							<Link href={monsterPath(game, monster.name)}>
+						<span
+							className={makeClassName(addDefault && 'click')}
+							onClick={addDefault && (() => addDefault(monster.name))}
+							aria-hidden={!!game}
+						>
+							{displayName}
+						</span>
+						{!!game && (
+							<Link
+								href={monsterPath(game, monster.name)}
+								className="sr-only"
+							>
 								{displayName}
 							</Link>
-						) : (
-							displayName
 						)}
 						{monster.version && (
 							<span className="monster-version">({monster.version})</span>
@@ -213,6 +221,8 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 					) : (
 						<MonsterImgModal
 							name={monster.name}
+							title={displayName}
+							href={game ? monsterPath(game, monster.name) : undefined}
 							open
 							handleClose={() => setOpen(false)}
 						/>

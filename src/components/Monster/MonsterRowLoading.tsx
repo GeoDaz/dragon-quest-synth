@@ -40,12 +40,14 @@ const MonsterRowLoading = ({
 						</div>
 					</div>
 					<span className="monster-name">
-						{game ? (
-							<Link href={monsterPath(game, monster.name)}>
+						<span aria-hidden={!!game}>{displayName}</span>
+						{!!game && (
+							<Link
+								href={monsterPath(game, monster.name)}
+								className="sr-only"
+							>
 								{displayName}
 							</Link>
-						) : (
-							displayName
 						)}
 					</span>
 				</div>

@@ -280,11 +280,21 @@ const SynthesisTrail: React.FC<Props> = ({
 	if (!shown) return null;
 
 	const toggleTitle = translateUI(
-		open ? 'Collapse the synthesis' : 'Expand the synthesis'
+		open ? 'Collapse the tree' : 'Expand the tree'
 	);
 
 	return (
 		<aside ref={ref} className={makeClassName('synthesis-trail', open && 'open')}>
+			<button
+				type="button"
+				className="trail-expand"
+				onClick={() => setOpen(!open)}
+				aria-expanded={open}
+				title={toggleTitle}
+			>
+				<Icon name={open ? 'chevron-down' : 'chevron-up'} />
+				<span className="trail-expand-label">{toggleTitle}</span>
+			</button>
 			{open && (
 				<>
 					<div
@@ -311,15 +321,6 @@ const SynthesisTrail: React.FC<Props> = ({
 				</>
 			)}
 			<div className="trail-bar">
-				<button
-					type="button"
-					className="trail-toggle"
-					onClick={() => setOpen(!open)}
-					aria-expanded={open}
-					title={toggleTitle}
-				>
-					<Icon name={open ? 'chevron-down' : 'chevron-up'} />
-				</button>
 				<ol className="trail-steps">
 					{trees.map((tree, t) => (
 						<Fragment key={t}>

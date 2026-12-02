@@ -1,10 +1,12 @@
 import React from 'react';
 import { Modal } from 'react-bootstrap';
 import LineImage from '../Line/LineImage';
+import Link from '../Link';
 
 interface Props {
 	name: string;
 	title?: string;
+	href?: string;
 	mirror?: boolean;
 	open: boolean;
 	handleClose: () => void;
@@ -13,6 +15,7 @@ interface Props {
 const MonsterImgModal: React.FC<Props> = ({
 	name,
 	title,
+	href,
 	mirror,
 	open = false,
 	handleClose,
@@ -26,7 +29,9 @@ const MonsterImgModal: React.FC<Props> = ({
 			centered
 		>
 			<Modal.Header closeButton>
-				<Modal.Title className="break-word">{title || name}</Modal.Title>
+				<Modal.Title className="break-word">
+					{href ? <Link href={href}>{title || name}</Link> : title || name}
+				</Modal.Title>
 			</Modal.Header>
 			<Modal.Body className="text-center overflow-auto">
 				<div className="line-point m-auto">
