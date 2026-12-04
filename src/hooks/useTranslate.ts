@@ -6,7 +6,13 @@ import { Game } from '@/types/Game';
 import { withoutAlt } from '@/functions';
 import { gameTitle } from '@/functions/games';
 const translatedMonsters = require('../json/monsterTranslations.json');
+const gameTranslatedMonsters: { [game: string]: StringObject } = {
+	DQM4: require('../json/DQM4MonsterTranslations.json'),
+};
 const translatedMoves: StringObject = require('../json/movesTranslations.json');
+const gameTranslatedMoves: { [game: string]: StringObject } = {
+	DQM4: require('../json/DQM4MovesTranslations.json'),
+};
 const translatedSkills: StringObject = require('../json/skillsTranslations.json');
 const gameTranslatedSkills: { [game: string]: StringObject } = {
 	DQM1: require('../json/DQM1SkillsTranslations.json'),
@@ -17,6 +23,9 @@ const gameTranslatedSkills: { [game: string]: StringObject } = {
 	DQMJ3: require('../json/DQMJ3SkillsTranslations.json'),
 };
 const translatedTraits: StringObject = require('../json/traitsTranslations.json');
+const gameTranslatedTraits: { [game: string]: StringObject } = {
+	DQM4: require('../json/DQM4TraitsTranslations.json'),
+};
 const translatedAreas: StringObject = require('../json/areasTranslations.json');
 
 const translatedUI: StringObject = {
@@ -317,7 +326,12 @@ const useTranslate = () => {
 
 	const translateMonster = (name: string): string => {
 		const base = withoutAlt(name);
-		return (isFr && translatedMonsters[base]) || base;
+		return (
+			(isFr &&
+				((game && gameTranslatedMonsters[game]?.[base]) ||
+					translatedMonsters[base])) ||
+			base
+		);
 	};
 	const translateUI = (word: string) => {
 		if (isFr) return translatedUI[word] || word;
@@ -340,8 +354,11 @@ const useTranslate = () => {
 		return `${label} (${tags.join(', ')})`;
 	};
 	const translateMove = useCallback(
-		(name: string): string => (isFr && translatedMoves[name]) || name,
-		[isFr]
+		(name: string): string =>
+			(isFr &&
+				((game && gameTranslatedMoves[game]?.[name]) || translatedMoves[name])) ||
+			name,
+		[isFr, game]
 	);
 	const translateSkill = useCallback(
 		(name: string): string =>
@@ -352,8 +369,12 @@ const useTranslate = () => {
 		[isFr, game]
 	);
 	const translateTrait = useCallback(
-		(name: string): string => (isFr && translatedTraits[name]) || name,
-		[isFr]
+		(name: string): string =>
+			(isFr &&
+				((game && gameTranslatedTraits[game]?.[name]) ||
+					translatedTraits[name])) ||
+			name,
+		[isFr, game]
 	);
 	const translateGame = (game: Game): string => gameTitle(game, isFr);
 

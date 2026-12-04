@@ -137,6 +137,12 @@
 			"url": "https://meowdb.com/db/dragon-quest-monsters-withered-world/skills",
 			"data": ["compétences", "élément", "cible", "MP", "description EN"],
 			"notes": "Tableau HTML de 227 compétences. Éléments : Electricity → thunder, Ice → freeze, Explosions → explosion, Stun → rest, Bedazzlement → bedazzle, MP Absorption → drain_mp, Antimagic → seal, « A and B » → deux éléments. Pas de description FR. Fait foi sur la démo pour les PM, la cible et la description EN (ex. Gigagash 56 → 40 PM)."
+		},
+		{
+			"url": "src/json/ignored/DQM4_full/DataTable (datamining du jeu complet, DataTable.zip)",
+			"data": ["noms FR officiels des talents, compétences, traits, monstres, zones", "descriptions FR des compétences", "8 langues"],
+			"reliability": "high",
+			"notes": "Localization/PartOfSpeech/DT_*Name.json : lignes eng_sgl_list / fre_sgl_list (DT_MonsterSkillName = talents, DT_BattleActionName = compétences, DT_MonsterCharacteristicName = traits, DT_MonsterKindName = monstres, DT_UITextAreaName = zones). Descriptions : Localization/Battle/BattleAction/DT_UITextBattleActionDescription_<LANG>.json, jointure EN↔FR par le champ ID (nom JP), pas par l'index. Fait foi sur MeowDB pour les noms (Doomboog, pas Doomborg). Source ultime de vérité pour DQM4. Quand un nom est partagé avec un autre jeu et diffère, la version DQM4 va dans DQM4MonsterTranslations / DQM4MovesTranslations / DQM4TraitsTranslations / DQM4SkillsTranslations (surcharges par jeu) ; les fichiers communs ne sont que complétés."
 		}
 	],
 	"DQMJ1": [

@@ -13,8 +13,17 @@ export const indexMonsters = (families: Families): Monsters => {
 	return monsters;
 };
 
-export const reverseSynth = (families: Families): void => {
-	const translatedMonsters = require('../../json/monsterTranslations.json');
+const gameMonsterTranslations: { [game: string]: string } = {
+	DQM4: 'DQM4MonsterTranslations',
+};
+
+export const reverseSynth = (families: Families, game?: string): void => {
+	const translatedMonsters = {
+		...require('../../json/monsterTranslations.json'),
+		...(game && gameMonsterTranslations[game] ?
+			require(`../../json/${gameMonsterTranslations[game]}.json`)
+		:	{}),
+	};
 
 	const byName: { [key: string]: Monster[] } = {};
 	Object.values(families).forEach(ranks => {

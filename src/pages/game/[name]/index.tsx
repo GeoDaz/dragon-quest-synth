@@ -35,7 +35,7 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
 
 	try {
 		const families: Families = require(`../../../json/${gameName}.json`);
-		reverseSynth(families);
+		reverseSynth(families, gameName);
 
 		const images = pickImages(
 			require('../../../json/monstersImages.json'),

@@ -45,7 +45,7 @@ const loadGame = (game: string): GameData => {
 	const families: Families = JSON.parse(
 		JSON.stringify(require(`../json/${game}.json`))
 	);
-	reverseSynth(families);
+	reverseSynth(families, game);
 	const monsters = Object.entries(families).flatMap(([, ranks]) =>
 		Object.values(ranks).flat()
 	);

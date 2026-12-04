@@ -14,7 +14,7 @@
 			"en": "Frizzle",
 			"desc": {
 				"en": "Inflicts medium fire-elemental spell damage on a single enemy.",
-				"fr": "Inflige des dégâts de sort de feu à un ennemi."
+				"fr": "Inflige des dégâts moyens de sort de feu à un ennemi."
 			},
 			"mp": 5,
 			"target": "Single Enemy",
@@ -24,7 +24,7 @@
 			"en": "Kafrizz",
 			"desc": {
 				"en": "Inflicts major fire-elemental spell damage on a single enemy.",
-				"fr": "Inflige d'importants dégâts de sort de feu à un ennemi."
+				"fr": "Inflige de grands dégâts de sort de feu à un ennemi."
 			},
 			"mp": 12,
 			"target": "Single Enemy",
@@ -34,7 +34,7 @@
 			"en": "Kafrizzle",
 			"desc": {
 				"en": "Inflicts extreme fire-elemental spell damage on a single enemy.",
-				"fr": "Inflige d'impressionnants dégâts de sort de feu à un ennemi."
+				"fr": "Inflige de très grands dégâts de sort de feu à un ennemi."
 			},
 			"mp": 32,
 			"target": "Single Enemy",
@@ -54,7 +54,7 @@
 			"en": "Splash",
 			"desc": {
 				"en": "Inflicts medium water-elemental spell damage on a single enemy.",
-				"fr": "Inflige des dégâts de sort d'eau à un ennemi."
+				"fr": "Inflige des dégâts moyens de sort d'eau à un ennemi."
 			},
 			"mp": 5,
 			"target": "Single Enemy",
@@ -74,7 +74,7 @@
 			"en": "Swoosh",
 			"desc": {
 				"en": "Inflicts medium wind-elemental spell damage on all enemies.",
-				"fr": "Inflige des dégâts de sort de vent à tous les ennemis."
+				"fr": "Inflige des dégâts moyens de sort de vent à tous les ennemis."
 			},
 			"mp": 11,
 			"target": "All Enemies",
@@ -84,7 +84,7 @@
 			"en": "Kaswoosh",
 			"desc": {
 				"en": "Inflicts major wind-elemental spell damage on all enemies.",
-				"fr": "Inflige d'importants dégâts de sort de vent à tous les ennemis."
+				"fr": "Inflige de grands dégâts de sort de vent à tous les ennemis."
 			},
 			"mp": 22,
 			"target": "All Enemies",
@@ -94,7 +94,7 @@
 			"en": "Kaswooshle",
 			"desc": {
 				"en": "Inflicts extreme wind-elemental spell damage on all enemies.",
-				"fr": "Inflige d'impressionnants dégâts de sort de vent à tous les ennemis."
+				"fr": "Inflige de très grands dégâts de sort de vent à tous les ennemis."
 			},
 			"mp": 54,
 			"target": "All Enemies",
@@ -104,7 +104,7 @@
 			"en": "Crag",
 			"desc": {
 				"en": "Inflicts minor earth-elemental spell damage on all enemies, but not until the following round.",
-				"fr": "Inflige de légers dégâts de sort de terre à tous les ennemis, mais pas avant le round suivant."
+				"fr": "Inflige de légers dégâts de sort de terre à tous les ennemis.\nL'attaque se déclenche au round suivant."
 			},
 			"mp": 5,
 			"target": "All Enemies",
@@ -114,7 +114,7 @@
 			"en": "Craggle",
 			"desc": {
 				"en": "Inflicts medium earth-elemental spell damage on all enemies, but not until the following round.",
-				"fr": "Inflige des dégâts de sort de terre à tous les ennemis, mais pas avant le round suivant."
+				"fr": "Inflige des dégâts moyens de sort de terre à tous les ennemis.\nL'attaque se déclenche au round suivant."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -134,7 +134,7 @@
 			"en": "Boom",
 			"desc": {
 				"en": "Inflicts medium explosive spell damage on all enemies.",
-				"fr": "Inflige des dégâts de sort d'explosion à tous les ennemis."
+				"fr": "Inflige des dégâts moyens de sort d'explosion à tous les ennemis."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -154,7 +154,7 @@
 			"en": "Crackle",
 			"desc": {
 				"en": "Inflicts medium ice-elemental spell damage on all enemies.",
-				"fr": "Inflige des dégâts de sort de glace à tous les ennemis."
+				"fr": "Inflige des dégâts moyens de sort de glace à tous les ennemis."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -164,7 +164,7 @@
 			"en": "Kacrack",
 			"desc": {
 				"en": "Inflicts major ice-elemental spell damage on all enemies.",
-				"fr": "Inflige d'importants dégâts de sort de glace à tous les ennemis."
+				"fr": "Inflige de grands dégâts de sort de glace à tous les ennemis."
 			},
 			"mp": 22,
 			"target": "All Enemies",
@@ -174,7 +174,7 @@
 			"en": "Kacrackle",
 			"desc": {
 				"en": "Inflicts extreme ice-elemental spell damage on all enemies.",
-				"fr": "Inflige d'impressionnants dégâts de sort de glace à tous les ennemis."
+				"fr": "Inflige de très grands dégâts de sort de glace à tous les ennemis."
 			},
 			"mp": 58,
 			"target": "All Enemies",
@@ -194,7 +194,7 @@
 			"en": "Zapple",
 			"desc": {
 				"en": "Inflicts medium electrical spell damage on all enemies.",
-				"fr": "Inflige des dégâts de sort de foudre à tous les ennemis."
+				"fr": "Inflige des dégâts moyens de sort de foudre à tous les ennemis."
 			},
 			"mp": 13,
 			"target": "All Enemies",
@@ -214,7 +214,7 @@
 			"en": "Sizzle",
 			"desc": {
 				"en": "Inflicts medium light-elemental spell damage on all enemies.",
-				"fr": "Inflige des dégâts de sort de lumière à tous les ennemis."
+				"fr": "Inflige des dégâts moyens de sort de lumière à tous les ennemis."
 			},
 			"mp": 11,
 			"target": "All Enemies",
@@ -234,7 +234,7 @@
 			"en": "Zammle",
 			"desc": {
 				"en": "Inflicts medium dark-elemental spell damage on a single enemy.",
-				"fr": "Inflige des dégâts de sort de ténèbres à un ennemi."
+				"fr": "Inflige des dégâts moyens de sort de ténèbres à un ennemi."
 			},
 			"mp": 6,
 			"target": "Single Enemy",
@@ -244,7 +244,7 @@
 			"en": "Magic Pop",
 			"desc": {
 				"en": "Uses 1/4 of remaining MP to inflict light-elemental spell damage on a single enemy, for a weaker rendition of a more extreme spell. The more MP the monster has at the time of casting, the greater the damage will be.",
-				"fr": "Utilise un quart des PM restants pour infliger des dégâts de sort de lumière à un ennemi, dans une version plus faible d'un sort extrême. Plus le monstre dispose de PM au moment du lancer, plus les dégâts sont importants."
+				"fr": "Consomme un quart des PM restants pour infliger des dégâts de sort de lumière à un ennemi avec une version réduite d'un sort extrême.\nLes dégâts sont proportionnels aux PM restants du monstre incantateur."
 			},
 			"mp": 25,
 			"target": "Single Enemy",
@@ -255,7 +255,7 @@
 			"en": "Heal",
 			"desc": {
 				"en": "Restores 28 or more HP to a single ally.",
-				"fr": "Redonne au moins 28 PV à un allié."
+				"fr": "Restaure au moins 28 PV à un allié."
 			},
 			"mp": 3,
 			"target": "Single Ally"
@@ -264,7 +264,7 @@
 			"en": "Midheal",
 			"desc": {
 				"en": "Restores 76 or more HP to a single ally.",
-				"fr": "Redonne au moins 76 PV à un allié."
+				"fr": "Restaure au moins 76 PV à un allié."
 			},
 			"mp": 8,
 			"target": "Single Ally"
@@ -273,7 +273,7 @@
 			"en": "Zing",
 			"desc": {
 				"en": "Resurrects a fallen ally. Has a chance of failure.",
-				"fr": "Ressuscite un allié tombé au combat, sans garantie de réussite."
+				"fr": "Sort ressuscitant un allié tombé au combat. Peut échouer."
 			},
 			"mp": 8,
 			"target": "Single Ally"
@@ -282,7 +282,7 @@
 			"en": "Kazing",
 			"desc": {
 				"en": "Resurrects a fallen ally without fail.",
-				"fr": "Ressuscite à coup sûr un allié tombé au combat."
+				"fr": "Sort ressuscitant à coup sûr un allié tombé au combat."
 			},
 			"mp": 80,
 			"target": "Single Ally"
@@ -291,7 +291,7 @@
 			"en": "Squelch",
 			"desc": {
 				"en": "Cures all allies of poison or severe poison.",
-				"fr": "Soigne l'empoisonnement et l'empoisonnement sévère chez tous les alliés."
+				"fr": "Sort soignant tous les alliés de l'empoisonnement ou l'empoisonnement sévère."
 			},
 			"mp": 2,
 			"target": "All Allies",
@@ -301,7 +301,7 @@
 			"en": "Tingle",
 			"desc": {
 				"en": "Cures all allies of paralysis.",
-				"fr": "Soigne la paralysie chez tous les alliés."
+				"fr": "Sort soignant tous les alliés de la paralysie."
 			},
 			"mp": 2,
 			"target": "All Allies",
@@ -311,7 +311,7 @@
 			"en": "Defuddle",
 			"desc": {
 				"en": "Cures all allies of confusion.",
-				"fr": "Soigne la confusion chez tous les alliés."
+				"fr": "Sort soignant tous les alliés de la confusion."
 			},
 			"mp": 2,
 			"target": "All Allies",
@@ -321,7 +321,7 @@
 			"en": "Cock-a-Doodle-Doo",
 			"desc": {
 				"en": "Cures all allies of sleep.",
-				"fr": "Soigne le sommeil chez tous les alliés."
+				"fr": "Sort soignant tous les alliés du sommeil."
 			},
 			"mp": 2,
 			"target": "All Allies",
@@ -331,7 +331,7 @@
 			"en": "Oomph",
 			"desc": {
 				"en": "Greatly increases the attack of a single ally for 2 to 5 turns.",
-				"fr": "Augmente beaucoup l'attaque d'un allié pendant 2 à 5 tours."
+				"fr": "Sort augmentant grandement l'attaque d'un allié pendant 2 à 5 tours."
 			},
 			"mp": 6,
 			"target": "Single Ally",
@@ -341,7 +341,7 @@
 			"en": "Blightsplitter",
 			"desc": {
 				"en": "A slashing attack that inflicts medium dark-elemental damage on all enemies.",
-				"fr": "Inflige des dégâts cinglants de ténèbres à tous les ennemis."
+				"fr": "Attaque tranchante infligeant des dégâts moyens de ténèbres à tous les ennemis."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -351,7 +351,7 @@
 			"en": "Critical Meltdown",
 			"desc": {
 				"en": "Prevents a single enemy from inflicting critical hits for 4 to 7 turns.",
-				"fr": "Empêche un ennemi d'asséner des coups critiques pendant 4 à 7 tours."
+				"fr": "Empêche un ennemi de donner des coups critiques pendant 4 à 7 tours."
 			},
 			"mp": 6,
 			"target": "Single Enemy"
@@ -360,7 +360,7 @@
 			"en": "Oomphle",
 			"desc": {
 				"en": "Increases the attack of all allies for 2 to 5 turns.",
-				"fr": "Augmente l'attaque de tous les alliés pendant 2 à 5 tours."
+				"fr": "Sort augmentant l'attaque de tous les alliés pendant 2 à 5 tours."
 			},
 			"mp": 10,
 			"target": "All Allies",
@@ -370,7 +370,7 @@
 			"en": "Blunt",
 			"desc": {
 				"en": "Greatly decreases the attack of a single enemy for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Réduit beaucoup l'attaque d'un ennemi pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort réduisant grandement l'attaque d'un ennemi pendant 2 à 5 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 6,
 			"target": "Single Enemy",
@@ -380,7 +380,7 @@
 			"en": "Buff",
 			"desc": {
 				"en": "Greatly increases the defence of a single ally for 4 to 7 turns.",
-				"fr": "Augmente beaucoup la défense d'un allié pendant 4 à 7 tours."
+				"fr": "Sort augmentant grandement la défense d'un allié pendant 4 à 7 tours."
 			},
 			"mp": 3,
 			"target": "Single Ally",
@@ -390,7 +390,7 @@
 			"en": "Kabuff",
 			"desc": {
 				"en": "Increases the defence of all allies for 4 to 7 turns.",
-				"fr": "Augmente la défense de tous les alliés pendant 4 à 7 tours."
+				"fr": "Sort augmentant la défense de tous les alliés pendant 4 à 7 tours."
 			},
 			"mp": 4,
 			"target": "All Allies",
@@ -400,7 +400,7 @@
 			"en": "Sap",
 			"desc": {
 				"en": "Greatly decreases the defence of a single enemy for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Réduit beaucoup la défense d'un ennemi pendant 4 à 7 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort réduisant grandement la défense d'un ennemi pendant 4 à 7 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 3,
 			"target": "Single Enemy",
@@ -410,7 +410,7 @@
 			"en": "Kasap",
 			"desc": {
 				"en": "Decreases the defence of all enemies for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Réduit la défense de tous les ennemis pendant 4 à 7 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort réduisant grandement la défense de tous les ennemis pendant 4 à 7 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 4,
 			"target": "All Enemies",
@@ -420,7 +420,7 @@
 			"en": "Accelerate",
 			"desc": {
 				"en": "Greatly increases the agility of a single ally for 4 to 7 turns.",
-				"fr": "Augmente beaucoup l'agilité d'un allié pendant 4 à 7 tours."
+				"fr": "Sort augmentant grandement l'agilité d'un allié pendant 4 à 7 tours."
 			},
 			"mp": 3,
 			"target": "Single Ally",
@@ -430,7 +430,7 @@
 			"en": "Acceleratle",
 			"desc": {
 				"en": "Increases the agility of all allies for 4 to 7 turns.",
-				"fr": "Augmente l'agilité de tous les alliés pendant 4 à 7 tours."
+				"fr": "Sort augmentant l'agilité de tous les alliés pendant 4 à 7 tours."
 			},
 			"mp": 4,
 			"target": "All Allies",
@@ -440,7 +440,7 @@
 			"en": "Decelerate",
 			"desc": {
 				"en": "Greatly decreases the agility of a single enemy for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Réduit beaucoup l'agilité d'un ennemi pendant 4 à 7 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort réduisant grandement l'agilité d'un ennemi pendant 4 à 7 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 3,
 			"target": "Single Enemy",
@@ -450,7 +450,7 @@
 			"en": "Deceleratle",
 			"desc": {
 				"en": "Decreases the agility of all enemies for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Réduit l'agilité de tous les ennemis pendant 4 à 7 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort réduisant grandement l'agilité de tous les ennemis pendant 4 à 7 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 4,
 			"target": "All Enemies",
@@ -460,7 +460,7 @@
 			"en": "Ping",
 			"desc": {
 				"en": "Greatly increases the wisdom of a single ally for 4 to 7 turns.",
-				"fr": "Augmente beaucoup la sagesse d'un allié pendant 4 à 7 tours."
+				"fr": "Sort augmentant grandement la sagesse d'un allié pendant 4 à 7 tours."
 			},
 			"mp": 3,
 			"target": "Single Ally",
@@ -470,7 +470,7 @@
 			"en": "Dim",
 			"desc": {
 				"en": "Greatly decreases the wisdom of a single enemy for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Réduit beaucoup la sagesse d'un ennemi pendant 4 à 7 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort réduisant grandement la sagesse d'un ennemi pendant 4 à 7 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 3,
 			"target": "Single Enemy",
@@ -480,7 +480,7 @@
 			"en": "Kadim",
 			"desc": {
 				"en": "Decreases the wisdom of all enemies for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Réduit la sagesse de tous les ennemis pendant 4 à 7 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort réduisant grandement la sagesse de tous les ennemis pendant 4 à 7 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 4,
 			"target": "All Enemies",
@@ -490,7 +490,7 @@
 			"en": "Insulate",
 			"desc": {
 				"en": "Greatly reduces the damage received from breath attacks by a single ally for 4 to 7 turns.",
-				"fr": "Réduit beaucoup les dégâts découlant d'attaques de souffle qu'un allié peut subir pendant 4 à 7 tours."
+				"fr": "Sort réduisant grandement les dégâts infligés à un allié par les attaques de souffle pendant 4 à 7 tours."
 			},
 			"mp": 4,
 			"target": "Single Ally"
@@ -499,7 +499,7 @@
 			"en": "Insulatle",
 			"desc": {
 				"en": "Reduces the damage received from breath attacks by all allies for 4 to 7 turns.",
-				"fr": "Réduit les dégâts découlant d'attaques de souffle que tous les alliés peuvent subir pendant 4 à 7 tours."
+				"fr": "Sort réduisant les dégâts infligés à tous les alliés par les attaques de souffle pendant 4 à 7 tours."
 			},
 			"mp": 4,
 			"target": "All Allies"
@@ -508,7 +508,7 @@
 			"en": "Dazzle",
 			"desc": {
 				"en": "Bedazzles all enemies for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Éblouit tous les ennemis pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant l'éblouissement de tous les ennemis pendant 2 à 5 tours. Sa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 3,
 			"target": "All Enemies",
@@ -518,7 +518,7 @@
 			"en": "Fizzle",
 			"desc": {
 				"en": "Prevents all enemies from casting spells for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Empêche tous les ennemis de lancer des sorts pendant 4 à 7 tours. Plus la sagesse de celui qui lance le sort est élevé, plus ce sort a de chances de réussir."
+				"fr": "Sort empêchant tous les ennemis d'utiliser des sorts pendant 4 à 7 tours. Sa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 3,
 			"target": "All Enemies",
@@ -528,7 +528,7 @@
 			"en": "Drain Magic",
 			"desc": {
 				"en": "Absorbs some MP from a single enemy.",
-				"fr": "Absorbe des PM à un ennemi."
+				"fr": "Sort absorbant des PM à un ennemi."
 			},
 			"mp": 0,
 			"target": "Single Enemy"
@@ -537,7 +537,7 @@
 			"en": "Fuddle",
 			"desc": {
 				"en": "Confuses a single enemy for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Désoriente un ennemi pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant la confusion d'un ennemi pendant 2 à 5 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 5,
 			"target": "Single Enemy",
@@ -547,7 +547,7 @@
 			"en": "Snooze",
 			"desc": {
 				"en": "Puts a single enemy to sleep for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Endort un ennemi pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant le sommeil d'un ennemi pendant 2 à 5 tours.\nSa réussite  est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 3,
 			"target": "Single Enemy",
@@ -557,7 +557,7 @@
 			"en": "Kasnooze",
 			"desc": {
 				"en": "Puts all enemies to sleep for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Endort tous les ennemis pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant le sommeil de tous les ennemis pendant 2 à 5 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 8,
 			"target": "All Enemies",
@@ -567,7 +567,7 @@
 			"en": "Numb",
 			"desc": {
 				"en": "Paralyses a single enemy for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Paralyse un ennemi pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant la paralysie d'un ennemi pendant 2 à 5 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 8,
 			"target": "Single Enemy",
@@ -577,7 +577,7 @@
 			"en": "Tox",
 			"desc": {
 				"en": "Poisons a single enemy. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Empoisonne un ennemi. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant l'empoisonnement d'un ennemi.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 3,
 			"target": "Single Enemy",
@@ -587,7 +587,7 @@
 			"en": "Katox",
 			"desc": {
 				"en": "Poisons all enemies. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Empoisonne tous les ennemis. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant l'empoisonnement de tous les ennemis.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 8,
 			"target": "All Enemies",
@@ -597,7 +597,7 @@
 			"en": "Whack",
 			"desc": {
 				"en": "Kills a single enemy instantly. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Tue un ennemi sur le coup. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant la mort subite d'un ennemi.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 9,
 			"target": "Single Enemy",
@@ -607,7 +607,7 @@
 			"en": "Kamikazee",
 			"desc": {
 				"en": "Kills all enemies, but at the cost of the caster's life. If used, the caster cannot be resurrected in the same battle. Higher MP increases the likelihood of the spell succeeding.",
-				"fr": "Tue tous les ennemis, mais coûte la vie à son utilisateur. Ce dernier ne peut pas être ressuscité lors du combat. Plus les PM de celui qui lance le sort sont élevés, plus ce sort a de chances de réussir."
+				"fr": "Sort sacrifiant le monstre afin de tuer tous les ennemis. Sa réussite est proportionnelle aux PM restants du monstre incantateur.\nLe monstre incantateur ne peut pas être ressuscité pendant le reste du combat."
 			},
 			"mp": 100,
 			"target": "All Enemies",
@@ -617,7 +617,7 @@
 			"en": "Flame Slash",
 			"desc": {
 				"en": "A slashing attack that inflicts minor fire-elemental damage on a single enemy.",
-				"fr": "Inflige de légers dégâts cinglants de feu à un ennemi."
+				"fr": "Attaque tranchante infligeant de légers dégâts de feu à un ennemi."
 			},
 			"mp": 2,
 			"target": "Single Enemy",
@@ -627,7 +627,7 @@
 			"en": "Gust Slash",
 			"desc": {
 				"en": "A slashing attack that inflicts minor wind-elemental damage on a single enemy.",
-				"fr": "Inflige de légers dégâts cinglants de vent à un ennemi."
+				"fr": "Attaque tranchante infligeant de légers dégâts de vent à un ennemi."
 			},
 			"mp": 2,
 			"target": "Single Enemy",
@@ -637,7 +637,7 @@
 			"en": "Lightning Slash",
 			"desc": {
 				"en": "A slashing attack that inflicts minor electrical damage on a single enemy.",
-				"fr": "Inflige de légers dégâts cinglants de foudre à un ennemi."
+				"fr": "Attaque tranchante infligeant de légers dégâts de foudre à un ennemi."
 			},
 			"mp": 2,
 			"target": "Single Enemy",
@@ -647,7 +647,7 @@
 			"en": "Flamesplitter",
 			"desc": {
 				"en": "A slashing attack that inflicts medium fire-elemental damage on all enemies.",
-				"fr": "Inflige des dégâts cinglants de feu à tous les ennemis."
+				"fr": "Attaque tranchante infligeant des dégâts moyens de feu à tous les ennemis."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -657,7 +657,7 @@
 			"en": "Skysplitter",
 			"desc": {
 				"en": "A slashing attack that inflicts medium wind-elemental damage on all enemies.",
-				"fr": "Inflige des dégâts cinglants de vent à tous les ennemis."
+				"fr": "Attaque tranchante infligeant des dégâts moyens de vent à tous les ennemis."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -667,7 +667,7 @@
 			"en": "Brightsplitter",
 			"desc": {
 				"en": "A slashing attack that inflicts medium light-elemental damage on all enemies.",
-				"fr": "Inflige des dégâts cinglants de lumière à tous les ennemis."
+				"fr": "Attaque tranchante infligeant des dégâts moyens de lumière à tous les ennemis."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -677,7 +677,7 @@
 			"en": "Slime Squisher",
 			"desc": {
 				"en": "A smashing attack that inflicts sizeable damage on monsters in the slime family.",
-				"fr": "Inflige de gros dégâts d'impact aux monstres de la famille des gluants."
+				"fr": "Attaque contondante infligeant de grands dégâts aux monstres de la famille des gluants."
 			},
 			"mp": 4,
 			"target": "Single Enemy"
@@ -686,7 +686,7 @@
 			"en": "Dragon Slash",
 			"desc": {
 				"en": "A slashing attack that inflicts sizeable damage on monsters in the dragon family.",
-				"fr": "Inflige de gros dégâts cinglants aux monstres de la famille des dragons."
+				"fr": "Attaque tranchante infligeant de grands dégâts aux monstres de la famille des dragons."
 			},
 			"mp": 4,
 			"target": "Single Enemy"
@@ -695,7 +695,7 @@
 			"en": "Nature Nerfer",
 			"desc": {
 				"en": "A slashing attack that inflicts sizeable damage on monsters in the nature family.",
-				"fr": "Inflige de gros dégâts cinglants aux monstres de la famille des naturels."
+				"fr": "Attaque tranchante infligeant de grands dégâts aux monstres de la famille des naturels."
 			},
 			"mp": 4,
 			"target": "Single Enemy"
@@ -704,7 +704,7 @@
 			"en": "Beast Tamer",
 			"desc": {
 				"en": "A slashing attack that inflicts sizeable slashing damage on monsters in the beast family.",
-				"fr": "Inflige de gros dégâts cinglants aux monstres de la famille des bêtes."
+				"fr": "Attaque tranchante infligeant de grands dégâts aux monstres de la famille des bêtes."
 			},
 			"mp": 4,
 			"target": "Single Enemy"
@@ -713,7 +713,7 @@
 			"en": "Matter Scatterer",
 			"desc": {
 				"en": "A slashing attack that inflicts sizeable slashing damage on monsters in the material family.",
-				"fr": "Inflige de gros dégâts cinglants aux monstres de la famille des matières."
+				"fr": "Attaque tranchante infligeant de grands dégâts aux monstres de la famille des matières."
 			},
 			"mp": 4,
 			"target": "Single Enemy"
@@ -722,7 +722,7 @@
 			"en": "Demon Demeaner",
 			"desc": {
 				"en": "A slashing attack that inflicts sizeable damage on monsters in the demon family.",
-				"fr": "Inflige de gros dégâts cinglants aux monstres de la famille des démons."
+				"fr": "Attaque tranchante infligeant de grands dégâts aux monstres de la famille des démons."
 			},
 			"mp": 4,
 			"target": "Single Enemy"
@@ -731,7 +731,7 @@
 			"en": "Undead Undoer",
 			"desc": {
 				"en": "A slashing attack that inflicts sizeable damage on monsters in the undead family.",
-				"fr": "Inflige de gros dégâts cinglants aux monstres de la famille des morts-vivants."
+				"fr": "Attaque tranchante infligeant de grands dégâts aux monstres de la famille des morts-vivants."
 			},
 			"mp": 4,
 			"target": "Single Enemy"
@@ -740,7 +740,7 @@
 			"en": "Multislash",
 			"desc": {
 				"en": "A slashing attack that inflicts damage on all enemies. Enemies that are further to the right-hand side of the battlefield receive less damage.",
-				"fr": "Inflige des dégâts cinglants à tous les ennemis. Les ennemis à l'extrémité droite du champ de bataille subissent moins de dégâts."
+				"fr": "Attaque tranchante infligeant des dégâts à tous les ennemis.\nPlus les ennemis sont sur la droite, moins ils subissent de dégâts."
 			},
 			"mp": 5,
 			"target": "All Enemies"
@@ -749,7 +749,7 @@
 			"en": "Mercurial Thrust",
 			"desc": {
 				"en": "A punching technique that lets the user attack first each round, but reduces the damage they can inflict.",
-				"fr": "Coup de poing qui inflige très peu de dégâts, mais permet à l'utilisateur d'attaquer avant tout le monde."
+				"fr": "Technique de pugilat permettant d'attaquer au début du round.\nEn contrepartie, les dégâts sont réduits."
 			},
 			"mp": 2,
 			"target": "Single Enemy"
@@ -758,7 +758,7 @@
 			"en": "Anchorman",
 			"desc": {
 				"en": "A punching technique performed after everyone else that inflicts major damage on the enemy.",
-				"fr": "Coup de poing exécuté après tout le monde qui inflige d'importants dégâts à l'ennemi."
+				"fr": "Technique de pugilat infligeant de grands dégâts contondants à l'ennemi, en choisissant d'agir en dernier."
 			},
 			"mp": 15,
 			"target": "Single Enemy"
@@ -767,7 +767,7 @@
 			"en": "Knuckle Sandwich",
 			"desc": {
 				"en": "Focusses strength in order to inflict medium damage on a single enemy in the next action, ignoring their defence attribute.",
-				"fr": "Concentre toutes ses forces pour infliger des dégâts à un ennemi lors de l'action suivante, passant outre les caractéristiques de ce dernier en défense."
+				"fr": "Technique de pugilat concentrant les forces du monstre pour infliger des dégâts moyens à un ennemi au tour suivant.\nIgnore la défense de l'ennemi."
 			},
 			"mp": 20,
 			"target": "Single Enemy"
@@ -776,7 +776,7 @@
 			"en": "Roundhouse Kick",
 			"desc": {
 				"en": "A kicking technique that inflicts damage on all enemies, ignoring their defence. Enemies that are further to the right-hand side of the battlefield receive less damage.",
-				"fr": "Coup de pied qui inflige des dégâts à tous les ennemis, sans tenir compte de leur défense. Les ennemis à l'extrémité droite du champ de bataille subissent moins de dégâts."
+				"fr": "Technique de coup de pied infligeant des dégâts à tous les ennemis. Ignore la défense des ennemis.\nPlus les ennemis sont sur la droite, moins ils subissent de dégâts."
 			},
 			"mp": 8,
 			"target": "All Enemies"
@@ -785,7 +785,7 @@
 			"en": "Hatchet Man",
 			"desc": {
 				"en": "A slashing attack that targets a single enemy. The attack has a high likelihood of missing, but an increased chance of inflicting a critical hit when it succeeds.",
-				"fr": "Inflige des dégâts cinglants à un ennemi. L'attaque risque vraiment d'échouer, mais ses chances d'asséner un coup critique augmentent si elle porte."
+				"fr": "Attaque tranchante infligeant des dégâts à un ennemi. Les chances de coup critique sont augmentées, mais en contrepartie, le risque de rater est également accru."
 			},
 			"mp": 8,
 			"target": "Single Enemy"
@@ -794,7 +794,7 @@
 			"en": "Frenzy",
 			"desc": {
 				"en": "A risky technique that inflicts a critical hit on a single enemy or ally at random.",
-				"fr": "Technique risquée qui inflige un coup critique à un ennemi au hasard."
+				"fr": "Technique dangereuse infligeant un coup critique à un ennemi ou un allié au hasard."
 			},
 			"mp": 4,
 			"target": "Random Enemy or Ally"
@@ -803,7 +803,7 @@
 			"en": "Miracle Slash",
 			"desc": {
 				"en": "A slashing attack that inflicts damage on a single enemy. Approximately half the amount of damage inflicted is restored to the user as HP. Can heal up to a maximum of 200 HP per hit.",
-				"fr": "Inflige des dégâts cinglants à un ennemi. L'utilisateur récupère environ la moitié des dégâts infligés sous forme de PV. Peut rendre un maximum de 200 PV par coup."
+				"fr": "Attaque tranchante infligeant des dégâts à un ennemi, et restaurant les PV du monstre utilisateur à hauteur d'environ la moitié des dégâts infligés. Peut restaurer jusqu'à 200 PV par coup."
 			},
 			"mp": 10,
 			"target": "Single Enemy"
@@ -812,7 +812,7 @@
 			"en": "Attack Attacker",
 			"desc": {
 				"en": "Damages a single enemy and occasionally lowers its attack for 2 to 5 turns.",
-				"fr": "Inflige des dégâts à un ennemi et réduit parfois son attaque pendant 2 à 5 tours."
+				"fr": "Inflige des dégâts à un ennemi, et réduit parfois son attaque pendant 2 à 5 tours."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -822,7 +822,7 @@
 			"en": "Helm Splitter",
 			"desc": {
 				"en": "Damages a single enemy and occasionally lowers its defence for 4 to 7 turns.",
-				"fr": "Inflige des dégâts à un ennemi et réduit parfois sa défense pendant 4 à 7 tours."
+				"fr": "Inflige des dégâts à un ennemi, et réduit parfois sa défense pendant 4 à 7 tours."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -832,7 +832,7 @@
 			"en": "Confusion Attack",
 			"desc": {
 				"en": "Damages a single enemy and occasionally confuses it for 2 to 5 turns.",
-				"fr": "Inflige des dégâts à un ennemi et le désoriente parfois pendant 2 à 5 tours."
+				"fr": "Inflige des dégâts à un ennemi, et provoque parfois sa confusion pendant 2 à 5 tours."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -842,7 +842,7 @@
 			"en": "Sleep Attack",
 			"desc": {
 				"en": "Damages a single enemy and occasionally puts it to sleep for 2 to 5 turns.",
-				"fr": "Inflige des dégâts à un ennemi et l'endort parfois pendant 2 à 5 tours."
+				"fr": "Inflige des dégâts à un ennemi, et provoque parfois son sommeil pendant 2 à 5 tours."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -852,7 +852,7 @@
 			"en": "Paralysing Punch",
 			"desc": {
 				"en": "Damages a single enemy and occasionally paralyses it for 2 to 5 turns.",
-				"fr": "Inflige des dégâts à un ennemi et le paralyse parfois pendant 2 à 5 tours."
+				"fr": "Inflige des dégâts à un ennemi, et provoque parfois sa paralysie pendant 2 à 5 tours."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -862,7 +862,7 @@
 			"en": "Heart Breaker",
 			"desc": {
 				"en": "A slashing attack that inflicts damage on a single enemy and occasionally stuns it for 1 turn.",
-				"fr": "Inflige des dégâts cinglants à un ennemi et l'étourdit parfois pendant 1 tour."
+				"fr": "Attaque tranchante infligeant des dégâts à un ennemi, et l'empêchant parfois de bouger pendant 1 tour."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -872,7 +872,7 @@
 			"en": "Poison Attack",
 			"desc": {
 				"en": "Damages a single enemy and occasionally poisons it.",
-				"fr": "Inflige des dégâts à un ennemi et l'empoisonne parfois."
+				"fr": "Inflige des dégâts à un ennemi, et provoque parfois son empoisonnement."
 			},
 			"mp": 2,
 			"target": "Single Enemy",
@@ -882,7 +882,7 @@
 			"en": "Assassin's Stab",
 			"desc": {
 				"en": "Damages a single enemy and occasionally causes instant death.",
-				"fr": "Inflige des dégâts à un ennemi et provoque parfois sa mort instantanée."
+				"fr": "Inflige des dégâts à un ennemi, et provoque parfois sa mort subite."
 			},
 			"mp": 8,
 			"target": "Single Enemy",
@@ -892,7 +892,7 @@
 			"en": "Victimiser",
 			"desc": {
 				"en": "Damages a single enemy. Highly effective against enemies that are poisoned, severely poisoned or paralysed.",
-				"fr": "Inflige des dégâts à un ennemi. Particulièrement efficace contre les ennemis empoisonnés, sévèrement empoisonnés ou paralysés."
+				"fr": "Inflige des dégâts à un ennemi. Les dégâts sont augmentés si l'ennemi subit l'empoisonnement, l'empoisonnement sévère ou la paralysie."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -902,7 +902,7 @@
 			"en": "Persecutter",
 			"desc": {
 				"en": "Damages a single enemy. Highly effective against enemies that are asleep or confused.",
-				"fr": "Inflige des dégâts à un ennemi. Particulièrement efficace contre les ennemis endormis ou désorientés."
+				"fr": "Inflige des dégâts à un ennemi. Les dégâts sont augmentés si l'ennemi subit le sommeil ou la confusion."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -912,7 +912,7 @@
 			"en": "Thin Air",
 			"desc": {
 				"en": "Inflicts medium wind-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige des dégâts de vent à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Inflige des dégâts moyens de vent à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -932,7 +932,7 @@
 			"en": "Stomp",
 			"desc": {
 				"en": "Inflicts medium earth-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige des dégâts de terre à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Inflige des dégâts moyens de terre à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -942,7 +942,7 @@
 			"en": "Meditation",
 			"desc": {
 				"en": "Restores 300 or more HP to the user.",
-				"fr": "Redonne au moins 300 PV à l'utilisateur."
+				"fr": "Restaure au moins 300 PV au monstre."
 			},
 			"mp": 35,
 			"target": "Self"
@@ -951,7 +951,7 @@
 			"en": "Right as Rain",
 			"desc": {
 				"en": "Performs a rainmaking ritual that invokes a healing shower. Restores a random amount of HP to all allies in the next turn.",
-				"fr": "Accomplit un rituel de la pluie qui invoque une ondée curative au coup suivant. Redonne une quantité variable de PV à tous les alliés."
+				"fr": "Effectue un rituel de la pluie pour faire tomber au tour suivant une averse bienfaisante qui restaure une quantité aléatoire de PV à tous les alliés."
 			},
 			"mp": 40,
 			"target": "All Allies"
@@ -960,7 +960,7 @@
 			"en": "Wave of Relief",
 			"desc": {
 				"en": "Cures all allies of their status ailments.",
-				"fr": "Guérit tous les alliés des altérations d'état qui les frappent."
+				"fr": "Soigne tous les alliés de leurs altérations d'état."
 			},
 			"mp": 60,
 			"target": "All Allies"
@@ -969,7 +969,7 @@
 			"en": "Sandstorm",
 			"desc": {
 				"en": "Whips up a dense cloud of dust that lowers the accuracy of enemy attacks for 2 to 5 turns.",
-				"fr": "Soulève un épais nuage de poussière qui réduit la précision des attaques ennemies de 2 à 5 tours."
+				"fr": "Provoque un nuage de sable aveuglant qui réduit la précision des attaques ennemies pendant 2 à 5 tours."
 			},
 			"mp": 2,
 			"target": "All Enemies",
@@ -980,7 +980,7 @@
 			"en": "Dazzleflash",
 			"desc": {
 				"en": "Unleashes a blinding light that lowers the accuracy of enemy attacks for 2 to 5 turns.",
-				"fr": "Émet une lumière éblouissante qui réduit la précision des attaques ennemies de 2 à 5 tours."
+				"fr": "Émet une lumière aveuglante qui réduit la précision des attaques ennemies pendant 2 à 5 tours."
 			},
 			"mp": 2,
 			"target": "All Enemies",
@@ -991,7 +991,7 @@
 			"en": "Gobstopper",
 			"desc": {
 				"en": "Stops a single enemy from using its mouth, preventing the use of breath attacks for 4 to 7 turns.",
-				"fr": "Empêche un ennemi d'ouvrir la bouche et d'utiliser des attaques de souffle pendant 4 à 7 tours."
+				"fr": "Couvre la bouche d'un ennemi pour l'empêcher d'utiliser des attaques de souffle pendant 4 à 7 tours."
 			},
 			"mp": 6,
 			"target": "Single Enemy"
@@ -1000,7 +1000,7 @@
 			"en": "Brake Wind",
 			"desc": {
 				"en": "Reflects breath attacks back at the enemy. Protects all allies once only.",
-				"fr": "Renvoie les attaques de souffle à l'ennemi. Protège tous les alliés une seule fois."
+				"fr": "Permet à tous les alliés de renvoyer une attaque de souffle à l'ennemi une seule fois."
 			},
 			"mp": 10,
 			"target": "All Allies"
@@ -1009,7 +1009,7 @@
 			"en": "Mist Me",
 			"desc": {
 				"en": "Negates all damage 1 time only. Ineffective against certain attacks.",
-				"fr": "Annule tous les dégâts une fois seulement. Ne fonctionne pas sur certaines attaques."
+				"fr": "Annule les dégâts subis une seule fois. Sans effet sur certaines attaques."
 			},
 			"mp": 10,
 			"target": "Self"
@@ -1018,7 +1018,7 @@
 			"en": "War Cry",
 			"desc": {
 				"en": "An ear-popping shout that stuns all enemies for 1 turn.",
-				"fr": "Cri assourdissant qui étourdit tous les ennemis pendant 1 tour."
+				"fr": "Pousse un cri déchirant qui terrifie tous les ennemis et les empêche de bouger pendant 1 tour."
 			},
 			"mp": 3,
 			"target": "All Enemies",
@@ -1028,7 +1028,7 @@
 			"en": "Tongue Lashing",
 			"desc": {
 				"en": "Slathers a single enemy with slimy saliva, stunning it and lowering its defence.",
-				"fr": "Recouvre un ennemi d'une couche de salive gluante, l'étourdissant et réduisant sa défense."
+				"fr": "Enduit un ennemi d'une bave visqueuse, qui l'empêche de bouger et réduit sa défense."
 			},
 			"mp": 1,
 			"target": "Single Enemy",
@@ -1039,7 +1039,7 @@
 			"en": "Tongue Bashing",
 			"desc": {
 				"en": "Savagely slathers a single enemy with slimy saliva, stunning it and reducing its defence attribute to 1.",
-				"fr": "Recouvre sans pitié un ennemi d'une couche de salive gluante, l'étourdissant et réduisant sa défense à 1 point."
+				"fr": "Enduit violemment un ennemi d'une bave visqueuse, qui l'empêche de bouger et réduit sa défense à 1."
 			},
 			"mp": 8,
 			"target": "Single Enemy",
@@ -1050,7 +1050,7 @@
 			"en": "Seethe",
 			"desc": {
 				"en": "Internalises rage in order to raise the damage of the next attack. The user's attacks also become more difficult for the enemy to dodge.",
-				"fr": "Confine sa rage pour augmenter les dégâts infligés à l'attaque suivante. De plus, l'ennemi a plus de mal à esquiver les attaques de l'utilisateur."
+				"fr": "Intériorise sa colère pour augmenter les dégâts de la prochaine attaque et la rendre plus difficile à esquiver pour l'ennemi."
 			},
 			"mp": 10,
 			"target": "Self",
@@ -1060,7 +1060,7 @@
 			"en": "Dodgy Dance",
 			"desc": {
 				"en": "Raises the user's evasion for 4 to 7 turns.",
-				"fr": "Augmente l'esquive de l'utilisateur pendant 4 à 7 tours."
+				"fr": "Augmente l'esquive du monstre pendant 4 à 7 tours."
 			},
 			"mp": 1,
 			"target": "Self",
@@ -1070,7 +1070,7 @@
 			"en": "Selflessness",
 			"desc": {
 				"en": "Receives all incoming attacks in place of allies for 1 round, but suffers greater damage in doing so.",
-				"fr": "Encaisse toutes les attaques à la place des alliés pendant 1 round, mais subit des dégâts plus importants en conséquence."
+				"fr": "Encaisse toutes les attaques à la place des alliés pendant 1 round.\nLes dégâts subis sont augmentés."
 			},
 			"mp": 5,
 			"target": "Self"
@@ -1089,7 +1089,7 @@
 			"en": "Flame Breath",
 			"desc": {
 				"en": "Inflicts medium fire-elemental breath damage on all enemies.",
-				"fr": "Inflige des dégâts de souffle de feu à tous les ennemis."
+				"fr": "Inflige des dégâts moyens de souffle de feu à tous les ennemis."
 			},
 			"mp": 6,
 			"target": "All Enemies",
@@ -1099,7 +1099,7 @@
 			"en": "Inferno",
 			"desc": {
 				"en": "Inflicts major fire-elemental breath damage on all enemies.",
-				"fr": "Inflige d'importants dégâts de souffle de feu à tous les ennemis."
+				"fr": "Inflige de grands dégâts de souffle de feu à tous les ennemis."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -1109,7 +1109,7 @@
 			"en": "Scorch",
 			"desc": {
 				"en": "Inflicts extreme fire-elemental breath damage on all enemies.",
-				"fr": "Inflige d'impressionnants dégâts de souffle de feu à tous les ennemis."
+				"fr": "Inflige de très grands dégâts de souffle de feu à tous les ennemis."
 			},
 			"mp": 30,
 			"target": "All Enemies",
@@ -1129,7 +1129,7 @@
 			"en": "Chilly Breath",
 			"desc": {
 				"en": "Inflicts medium ice-elemental breath damage on all enemies.",
-				"fr": "Inflige des dégâts de souffle de glace à tous les ennemis."
+				"fr": "Inflige des dégâts moyens de souffle de glace à tous les ennemis."
 			},
 			"mp": 6,
 			"target": "All Enemies",
@@ -1139,7 +1139,7 @@
 			"en": "Freezing Blizzard",
 			"desc": {
 				"en": "Inflicts major ice-elemental breath damage on all enemies.",
-				"fr": "Inflige d'importants dégâts de souffle de glace à tous les ennemis."
+				"fr": "Inflige de grands dégâts de souffle de glace à tous les ennemis."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -1149,7 +1149,7 @@
 			"en": "C-C-Cold Breath",
 			"desc": {
 				"en": "Inflicts extreme ice-elemental breath damage on all enemies.",
-				"fr": "Inflige d'impressionnants dégâts de souffle de glace à tous les ennemis."
+				"fr": "Inflige de très grands dégâts de souffle de glace à tous les ennemis."
 			},
 			"mp": 30,
 			"target": "All Enemies",
@@ -1159,7 +1159,7 @@
 			"en": "Sandy Sigh",
 			"desc": {
 				"en": "Whips up a cloud of dust that inflicts major earth-elemental breath damage on all enemies and lowers their accuracy for 2 to 5 turns.",
-				"fr": "Soulève un nuage de poussière qui inflige d'importants dégâts de souffle de terre à tous les ennemis et réduit la précision de ceux-ci pendant 2 à 5 tours."
+				"fr": "Inflige de grands dégâts de souffle de terre à tous les ennemis, et provoque un nuage de sable qui réduit leur précision pendant 2 à 5 tours."
 			},
 			"mp": 22,
 			"target": "All Enemies",
@@ -1170,7 +1170,7 @@
 			"en": "Blessed Breath",
 			"desc": {
 				"en": "Inflicts major light-elemental breath damage on all enemies and occasionally confuses them for 2 to 5 turns.",
-				"fr": "Inflige d'importants dégâts de souffle de lumière à tous les ennemis et les désoriente parfois pendant 2 à 5 tours."
+				"fr": "Inflige de grands dégâts de souffle de lumière à tous les ennemis, et provoque parfois leur confusion pendant 2 à 5 tours."
 			},
 			"mp": 22,
 			"target": "All Enemies",
@@ -1180,7 +1180,7 @@
 			"en": "Black Breath",
 			"desc": {
 				"en": "Inflicts major dark-elemental breath damage on all enemies and occasionally prevents them from casting spells for 4 to 7 turns.",
-				"fr": "Inflige d'importants dégâts de souffle de ténèbres à tous les ennemis et les empêche parfois de lancer des sorts pendant 4 à 7 tours."
+				"fr": "Inflige de grands dégâts de souffle de ténèbres à tous les ennemis, et les empêche parfois d'utiliser des sorts pendant 4 à 7 tours."
 			},
 			"mp": 22,
 			"target": "All Enemies",
@@ -1190,7 +1190,7 @@
 			"en": "Deep Breath",
 			"desc": {
 				"en": "Inhales long and deep, raising the damage inflicted by the user's next breath attack.",
-				"fr": "Prend une très longue et très profonde inspiration qui augmente les dégâts infligés par l'attaque de souffle suivante de l'utilisateur."
+				"fr": "Fait une grande aspiration pour augmenter les dégâts de la prochaine attaque de souffle."
 			},
 			"mp": 0,
 			"target": "Self"
@@ -1199,7 +1199,7 @@
 			"en": "Sweet Breath",
 			"desc": {
 				"en": "Lets out an exhalation of relaxation that puts all enemies to sleep for 2 to 5 turns.",
-				"fr": "Laisse échapper un souffle apaisant qui endort tous les ennemis pendant 2 à 5 tours."
+				"fr": "Émet une haleine soporifique qui provoque le sommeil de tous les ennemis pendant 2 à 5 tours."
 			},
 			"mp": 3,
 			"target": "All Enemies",
@@ -1209,7 +1209,7 @@
 			"en": "Burning Breath",
 			"desc": {
 				"en": "Lets out an exhalation of immobilisation that paralyses all enemies for 2 to 5 turns.",
-				"fr": "Laisse échapper un souffle tétanisant qui paralyse tous les ennemis pendant 2 à 5 tours."
+				"fr": "Émet une haleine engourdissante qui provoque la paralysie de tous les ennemis pendant 2 à 5 tours."
 			},
 			"mp": 4,
 			"target": "All Enemies",
@@ -1219,7 +1219,7 @@
 			"en": "Poison Breath",
 			"desc": {
 				"en": "Exhales toxic fumes that poison all enemies.",
-				"fr": "Souffle des fumées toxiques qui empoisonnent tous les ennemis."
+				"fr": "Émet une haleine faite de vapeurs toxiques qui provoque l'empoisonnement de tous les ennemis."
 			},
 			"mp": 3,
 			"target": "All Enemies",
@@ -1229,7 +1229,7 @@
 			"en": "Sword Dance",
 			"desc": {
 				"en": "A dance that damages enemies at random, 3 to 7 times in total.",
-				"fr": "Danse qui inflige des dégâts à des ennemis au hasard, de 3 à 7 fois en tout."
+				"fr": "Danse infligeant 3 à 7 fois de suite des dégâts à un ennemi au hasard."
 			},
 			"mp": 15,
 			"target": "Random Enemies"
@@ -1238,7 +1238,7 @@
 			"en": "Weird Dance",
 			"desc": {
 				"en": "A dance that decreases the MP of a single enemy.",
-				"fr": "Danse qui réduit temporairement les PM d'un ennemi."
+				"fr": "Danse faisant perdre des PM à un ennemi."
 			},
 			"mp": 0,
 			"target": "Single Enemy"
@@ -1247,7 +1247,7 @@
 			"en": "Tap Dance",
 			"desc": {
 				"en": "A dance that absorbs some MP from a single enemy.",
-				"fr": "Danse qui absorbe des PM à un ennemi."
+				"fr": "Danse aspirant les PM d'un ennemi."
 			},
 			"mp": 0,
 			"target": "Single Enemy",
@@ -1257,7 +1257,7 @@
 			"en": "Fuddle Dance",
 			"desc": {
 				"en": "A dance that confuses all enemies for 2 to 5 turns.",
-				"fr": "Danse qui désoriente tous les ennemis pendant 2 à 5 tours."
+				"fr": "Danse provoquant la confusion de tous les ennemis pendant 2 à 5 tours."
 			},
 			"mp": 2,
 			"target": "All Enemies",
@@ -1267,7 +1267,7 @@
 			"en": "Sultry Dance",
 			"desc": {
 				"en": "A bewitching dance that stuns all enemies for 1 turn.",
-				"fr": "Danse ensorcelante qui étourdit tous les ennemis pendant 1 tour."
+				"fr": "Danse envoûtante qui empêche tous les ennemis de bouger pendant 1 tour."
 			},
 			"mp": 2,
 			"target": "All Enemies",
@@ -1277,7 +1277,7 @@
 			"en": "Intense Defence",
 			"desc": {
 				"en": "Tightens defences to the extreme, reducing most damage received by 9/10. Can only be used once per battle.",
-				"fr": "Prend une posture défensive impénétrable qui réduit la plupart des dégâts subis de 90 %. Utilisable uniquement une fois par combat."
+				"fr": "Adopte une posture défensive extrême afin de réduire la plupart des dégâts subis de 90%.\nUtilisable une seule fois par combat."
 			},
 			"mp": 3,
 			"target": "Self"
@@ -1286,7 +1286,7 @@
 			"en": "Kasplash",
 			"desc": {
 				"en": "Inflicts major water-elemental spell damage on a single enemy.",
-				"fr": "Inflige d'importants dégâts de sort d'eau à un ennemi."
+				"fr": "Inflige de grands dégâts de sort d'eau à un ennemi."
 			},
 			"mp": 11,
 			"target": "Single Enemy",
@@ -1296,7 +1296,7 @@
 			"en": "Kasplashle",
 			"desc": {
 				"en": "Inflicts extreme water-elemental spell damage on a single enemy.",
-				"fr": "Inflige d'impressionnants dégâts de sort d'eau à un ennemi."
+				"fr": "Inflige de très grands dégâts de sort d'eau à un ennemi."
 			},
 			"mp": 29,
 			"target": "Single Enemy",
@@ -1306,7 +1306,7 @@
 			"en": "Kablunt",
 			"desc": {
 				"en": "Decreases the attack of all enemies for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Réduit l'attaque de tous les ennemis pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort réduisant grandement l'attaque de tous les ennemis pendant 2 à 5 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 10,
 			"target": "All Enemies",
@@ -1316,7 +1316,7 @@
 			"en": "Kacrag",
 			"desc": {
 				"en": "Inflicts major earth-elemental spell damage on all enemies, but not until the following round.",
-				"fr": "Inflige d'importants dégâts de sort de terre à tous les ennemis, mais pas avant le round suivant."
+				"fr": "Inflige de grands dégâts de sort de terre à tous les ennemis.\nL'attaque se déclenche au round suivant."
 			},
 			"mp": 23,
 			"target": "All Enemies",
@@ -1326,7 +1326,7 @@
 			"en": "Kacraggle",
 			"desc": {
 				"en": "Inflicts extreme earth-elemental spell damage on all enemies, but not until the following round.",
-				"fr": "Inflige d'impressionnants dégâts de sort de terre à tous les ennemis, mais pas avant le round suivant."
+				"fr": "Inflige de très grands dégâts de sort de terre à tous les ennemis.\nL'attaque se déclenche au round suivant."
 			},
 			"mp": 58,
 			"target": "All Enemies",
@@ -1336,7 +1336,7 @@
 			"en": "Earthsplitter",
 			"desc": {
 				"en": "A slashing attack that inflicts medium earth-elemental damage on all enemies.",
-				"fr": "Inflige des dégâts cinglants de terre à tous les ennemis."
+				"fr": "Attaque tranchante infligeant des dégâts moyens de terre à tous les ennemis."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -1346,7 +1346,7 @@
 			"en": "Kaboom",
 			"desc": {
 				"en": "Inflicts major explosive spell damage on all enemies.",
-				"fr": "Inflige d'importants dégâts de sort d'explosion à tous les ennemis."
+				"fr": "Inflige de grands dégâts de sort d'explosion à tous les ennemis."
 			},
 			"mp": 24,
 			"target": "All Enemies",
@@ -1356,7 +1356,7 @@
 			"en": "Kaboomle",
 			"desc": {
 				"en": "Inflicts extreme explosive spell damage on all enemies.",
-				"fr": "Inflige d'impressionnants dégâts de sort d'explosion à tous les ennemis."
+				"fr": "Inflige de très grands dégâts de sort d'explosion à tous les ennemis."
 			},
 			"mp": 60,
 			"target": "All Enemies",
@@ -1366,7 +1366,7 @@
 			"en": "Lightning",
 			"desc": {
 				"en": "Inflicts medium electrical damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige des dégâts de foudre à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Inflige des dégâts moyens de foudre à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -1376,7 +1376,7 @@
 			"en": "Kazap",
 			"desc": {
 				"en": "Inflicts major electrical spell damage on all enemies.",
-				"fr": "Inflige d'importants dégâts de sort de foudre à tous les ennemis."
+				"fr": "Inflige de grands dégâts de sort de foudre à tous les ennemis."
 			},
 			"mp": 23,
 			"target": "All Enemies",
@@ -1386,7 +1386,7 @@
 			"en": "Kanumb",
 			"desc": {
 				"en": "Paralyses all enemies for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Paralyse tous les ennemis pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant la paralysie de tous les ennemis pendant 2 à 5 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -1396,7 +1396,7 @@
 			"en": "Kazapple",
 			"desc": {
 				"en": "Inflicts extreme electrical spell damage on all enemies.",
-				"fr": "Inflige d'impressionnants dégâts de sort de foudre à tous les ennemis."
+				"fr": "Inflige de très grands dégâts de sort de foudre à tous les ennemis."
 			},
 			"mp": 61,
 			"target": "All Enemies",
@@ -1406,7 +1406,7 @@
 			"en": "Kaping",
 			"desc": {
 				"en": "Increases the wisdom of all allies for 4 to 7 turns.",
-				"fr": "Augmente la sagesse de tous les alliés pendant 4 à 7 tours."
+				"fr": "Sort augmentant la sagesse de tous les alliés pendant 4 à 7 tours."
 			},
 			"mp": 4,
 			"target": "All Allies",
@@ -1416,7 +1416,7 @@
 			"en": "Kasizz",
 			"desc": {
 				"en": "Inflicts major light-elemental spell damage on all enemies.",
-				"fr": "Inflige d'importants dégâts de sort de lumière à tous les ennemis."
+				"fr": "Inflige de grands dégâts de sort de lumière à tous les ennemis."
 			},
 			"mp": 22,
 			"target": "All Enemies",
@@ -1426,7 +1426,7 @@
 			"en": "Kasizzle",
 			"desc": {
 				"en": "Inflicts extreme light-elemental spell damage on all enemies.",
-				"fr": "Inflige d'impressionnants dégâts de sort de lumière à tous les ennemis."
+				"fr": "Inflige de très grands dégâts de sort de lumière à tous les ennemis."
 			},
 			"mp": 54,
 			"target": "All Enemies",
@@ -1436,7 +1436,7 @@
 			"en": "Kazam",
 			"desc": {
 				"en": "Inflicts major dark-elemental spell damage on a single enemy.",
-				"fr": "Inflige d'importants dégâts de sort de ténèbres à un ennemi."
+				"fr": "Inflige de grands dégâts de sort de ténèbres à un ennemi."
 			},
 			"mp": 10,
 			"target": "Single Enemy",
@@ -1446,7 +1446,7 @@
 			"en": "Kazammle",
 			"desc": {
 				"en": "Inflicts extreme dark-elemental spell damage on a single enemy.",
-				"fr": "Inflige d'impressionnants dégâts de sort de ténèbres à un ennemi."
+				"fr": "Inflige de très grands dégâts de sort de ténèbres à un ennemi."
 			},
 			"mp": 30,
 			"target": "Single Enemy",
@@ -1456,7 +1456,7 @@
 			"en": "Shining Shot",
 			"desc": {
 				"en": "Inflicts light-elemental damage on enemies at random, 4 to 12 times in total.",
-				"fr": "Inflige des dégâts de lumière à des ennemis au hasard, pour un total de 4 à 12 fois."
+				"fr": "Inflige 4 à 12 fois de suite des dégâts de lumière à un ennemi au hasard."
 			},
 			"mp": 24,
 			"target": "Random Enemies",
@@ -1466,7 +1466,7 @@
 			"en": "Multifists",
 			"desc": {
 				"en": "A punching technique that damages enemies at random, 4 times in total.",
-				"fr": "Technique de frappe qui inflige des dégâts à des ennemis au hasard, pour un total de 4 fois."
+				"fr": "Technique de pugilat infligeant 4 fois de suite des dégâts à un ennemi au hasard."
 			},
 			"mp": 20,
 			"target": "Random Enemies"
@@ -1475,7 +1475,7 @@
 			"en": "Kerplunk",
 			"desc": {
 				"en": "Heals or resurrects all allies, including reserves, but at the cost of the caster's life. If used, the caster cannot be resurrected in the same battle.",
-				"fr": "Soigne ou ressuscite tous les alliés, y compris ceux en réserve, mais coûte la vie à son utilisateur. Ce dernier ne peut pas être ressuscité lors de ce combat."
+				"fr": "Sort sacrifiant le monstre afin de ressusciter et de restaurer les PV de tous les alliés, y compris ceux de l'équipe réserve.\nLe monstre incantateur ne peut pas être ressuscité pendant le reste du combat."
 			},
 			"mp": 100,
 			"target": "All Other Allies and Reserves",
@@ -1485,7 +1485,7 @@
 			"en": "Kafuddle",
 			"desc": {
 				"en": "Confuses all enemies for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Désoriente tous les ennemis pendant 2 à 5 tours. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant la confusion de tous les ennemis pendant 2 à 5 tours.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 10,
 			"target": "All Enemies",
@@ -1495,7 +1495,7 @@
 			"en": "Gigagash",
 			"desc": {
 				"en": "Inflicts outrageous electrical damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige de monstrueux dégâts de foudre à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts infligés seront importants."
+				"fr": "Inflige des dégâts extrêmes de foudre à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 40,
 			"target": "All Enemies",
@@ -1505,7 +1505,7 @@
 			"en": "Gigacross",
 			"desc": {
 				"en": "An audacious sword attack that inflicts extreme electrical damage 2 times in a row on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige d'impressionnants dégâts de foudre 2 fois de suite à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts infligés seront importants."
+				"fr": "Technique d'escrime infligeant 2 fois de suite de très grands dégâts de foudre à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 60,
 			"target": "All Enemies",
@@ -1515,7 +1515,7 @@
 			"en": "Shadow Blast",
 			"desc": {
 				"en": "Inflicts extreme dark-elemental damage 2 times in a row on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige d'impressionnants dégâts de ténèbres 2 fois de suite à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts infligés seront importants."
+				"fr": "Inflige 2 fois de suite de très grands dégâts de ténèbres à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 60,
 			"target": "All Enemies",
@@ -1525,7 +1525,7 @@
 			"en": "Hellitosis",
 			"desc": {
 				"en": "Inflicts outrageous fire-elemental breath damage on all enemies and occasionally stuns them for 1 turn.",
-				"fr": "Inflige de monstrueux dégâts de souffle de feu à tous les ennemis et les étourdit parfois pendant 1 tour."
+				"fr": "Inflige des dégâts extrêmes de souffle de feu à tous les ennemis, et les empêche parfois de bouger pendant 1 tour."
 			},
 			"mp": 64,
 			"target": "All Enemies",
@@ -1535,7 +1535,7 @@
 			"en": "Parallax",
 			"desc": {
 				"en": "A slashing attack that inflicts major damage on a single enemy and occasionally paralyses it for 2 to 5 turns.",
-				"fr": "Inflige d'importants dégâts cinglants à un ennemi et le paralyse parfois pendant 2 à 5 tours."
+				"fr": "Attaque tranchante infligeant de grands dégâts à un ennemi, et provoquant parfois sa paralysie pendant 2 à 5 tours."
 			},
 			"mp": 20,
 			"target": "Single Enemy",
@@ -1545,7 +1545,7 @@
 			"en": "Hustle Dance",
 			"desc": {
 				"en": "A dance that heals allies at random, 2 to 6 times in total. The higher the user's level, the greater the healing amount.",
-				"fr": "Danse qui soigne tous les alliés au hasard, de 2 à 6 fois en tous. Plus le niveau de l'utilisateur est élevé, plus les soins prodigués sont importants."
+				"fr": "Danse restaurant 2 à 6 fois des PV à un allié au hasard.\nLa quantité de PV restaurés est proportionnelle au niveau du monstre utilisateur."
 			},
 			"mp": 40,
 			"target": "Random Allies"
@@ -1554,7 +1554,7 @@
 			"en": "Kerplunk Dance",
 			"desc": {
 				"en": "A dance that heals or resurrects all allies, including reserves, but at the cost of the caster's life. If used, the caster cannot be resurrected in the same battle.",
-				"fr": "Danse qui soigne ou ressuscite tous les alliés, y compris les réservistes, mais coûte la vie à son utilisateur. Ce dernier ne peut pas être ressuscité lors du même combat."
+				"fr": "Danse sacrifiant le monstre afin de ressusciter et de restaurer les PV de tous les alliés, y compris ceux de l'équipe réserve.\nLe monstre utilisateur ne peut pas être ressuscité pendant le reste du combat."
 			},
 			"mp": 100,
 			"target": "All Other Allies and Reserves",
@@ -1564,7 +1564,7 @@
 			"en": "Fan Dango",
 			"desc": {
 				"en": "A dance that damages enemies at random, 3 or 4 times in total. The higher the user's agility, the greater the damage that will be inflicted.",
-				"fr": "Danse qui inflige des dégâts à une cible, puis à des ennemis au hasard, de 3 à 4 fois en tout. Plus l'agilité de l'utilisateur est élevée, plus les dégâts sont importants."
+				"fr": "Danse infligeant 3 à 4 fois de suite des dégâts à un ennemi au hasard.\nLes dégâts sont proportionnels à l'agilité du monstre utilisateur."
 			},
 			"mp": 8,
 			"target": "Random Enemies"
@@ -1573,7 +1573,7 @@
 			"en": "Giga Drain Magic",
 			"desc": {
 				"en": "Absorbs MP from enemies at random, 4 times in total.",
-				"fr": "Absorbe des PM à des ennemis au hasard, 4 fois en tout."
+				"fr": "Sort absorbant 4 fois des PM à un ennemi au hasard."
 			},
 			"mp": 50,
 			"target": "Random Enemies",
@@ -1584,7 +1584,7 @@
 			"en": "Bounce",
 			"desc": {
 				"en": "Reflects most spells back at the enemy for 4 to 7 turns.",
-				"fr": "Renvoie la plupart des sorts à leur lanceur pendant 4 à 7 tours."
+				"fr": "Sort renvoyant la plupart des sorts à l'ennemi pendant 4 à 7 tours."
 			},
 			"mp": 32,
 			"target": "Self"
@@ -1593,7 +1593,7 @@
 			"en": "Ice Age",
 			"desc": {
 				"en": "Inflicts outrageous ice-elemental breath damage on all enemies and occasionally stuns them for 1 turn.",
-				"fr": "Inflige de monstrueux dégâts de souffle de glace à tous les ennemis et les étourdit parfois pendant 1 tour."
+				"fr": "Inflige des dégâts extrêmes de souffle de glace à tous les ennemis, et les empêche parfois de bouger pendant 1 tour."
 			},
 			"mp": 64,
 			"target": "All Enemies",
@@ -1603,7 +1603,7 @@
 			"en": "Gigaslash",
 			"desc": {
 				"en": "Inflicts outrageous electrical damage on a single enemy. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige de monstrueux dégâts de foudre à un ennemi. Plus le niveau de l'utilisateur est élevé, plus les dégâts infligés seront importants."
+				"fr": "Inflige des dégâts extrêmes de foudre à un ennemi.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 20,
 			"target": "Single Enemy",
@@ -1613,7 +1613,7 @@
 			"en": "Lightning Storm",
 			"desc": {
 				"en": "Inflicts outrageous electrical damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige de monstrueux dégâts de foudre à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts infligés seront importants."
+				"fr": "Inflige des dégâts extrêmes de foudre à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 52,
 			"target": "All Enemies",
@@ -1623,7 +1623,7 @@
 			"en": "Multi-Persecutter",
 			"desc": {
 				"en": "Damages all enemies. Highly effective against enemies that are asleep or confused.",
-				"fr": "Inflige des dégâts à tous les ennemis. Particulièrement efficace contre les ennemis endormis ou désorientés."
+				"fr": "Inflige des dégâts à tous les ennemis. Les dégâts sont augmentés si les ennemis subissent le sommeil ou la confusion."
 			},
 			"mp": 26,
 			"target": "All Enemies",
@@ -1633,7 +1633,7 @@
 			"en": "Thwack",
 			"desc": {
 				"en": "Kills all enemies instantly. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Tue tous les ennemis sur le coup. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant la mort subite de tous les ennemis.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -1643,7 +1643,7 @@
 			"en": "Hellish Howl",
 			"desc": {
 				"en": "Lets out a bloodcurdling shout that inflicts medium damage on all enemies and occasionally stuns them for 1 turn.",
-				"fr": "Laisse s'échapper un cri à glacer le sang qui inflige des dégâts à tous les ennemis et les étourdit parfois pendant 1 tour."
+				"fr": "Pousse un cri terrifiant, infligeant des dégâts moyens à tous les ennemis, et les empêchant parfois de bouger pendant 1 tour."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -1653,7 +1653,7 @@
 			"en": "Multi-Victimiser",
 			"desc": {
 				"en": "Damages all enemies. Highly effective against enemies that are poisoned, severely poisoned or paralysed.",
-				"fr": "Inflige des dégâts à tous les ennemis. Particulièrement efficace contre les ennemis empoisonnés, sévèrement empoisonnés ou paralysés."
+				"fr": "Inflige des dégâts à tous les ennemis. Les dégâts sont augmentés si les ennemis subissent l'empoisonnement, l'empoisonnement sévère ou la paralysie."
 			},
 			"mp": 26,
 			"target": "All Enemies",
@@ -1663,7 +1663,7 @@
 			"en": "Grim Breath",
 			"desc": {
 				"en": "Inflicts outrageous dark-elemental breath damage on all enemies.",
-				"fr": "Inflige de monstrueux dégâts de souffle de ténèbres à tous les ennemis."
+				"fr": "Inflige de dégâts extrêmes de souffle de ténèbres à tous les ennemis."
 			},
 			"mp": 80,
 			"target": "All Enemies",
@@ -1673,7 +1673,7 @@
 			"en": "Electric Boogie",
 			"desc": {
 				"en": "A dance that inflicts extreme electrical damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Danse qui inflige d'impressionnants dégâts de foudre à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Danse infligeant de très grands dégâts de foudre à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 30,
 			"target": "All Enemies",
@@ -1683,7 +1683,7 @@
 			"en": "Hotstepper",
 			"desc": {
 				"en": "A dance that inflicts extreme fire-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Danse qui inflige d'impressionnants dégâts de feu à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Danse infligeant de très grands dégâts de feu à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 30,
 			"target": "All Enemies",
@@ -1693,7 +1693,7 @@
 			"en": "Mirror Moves",
 			"desc": {
 				"en": "A dance that reflects other dances back at the enemy. Protects all allies once only.",
-				"fr": "Technique secrète reproduisant fidèlement les pas de danse d'un ennemi, lui renvoyant sa danse. Protège tous les alliés uniquement une fois."
+				"fr": "Permet à tous les alliés de renvoyer une danse à l'ennemi une seule fois en l'imitant."
 			},
 			"mp": 32,
 			"target": "All Allies"
@@ -1702,7 +1702,7 @@
 			"en": "Death Dance",
 			"desc": {
 				"en": "A dance that kills all enemies instantly.",
-				"fr": "Danse qui tue tous les ennemis sur le coup."
+				"fr": "Danse provoquant la mort subite de tous les ennemis."
 			},
 			"mp": 6,
 			"target": "All Enemies",
@@ -1712,7 +1712,7 @@
 			"en": "Butterfly Bop",
 			"desc": {
 				"en": "A dance that damages all enemies with a flutter of exquisite phantom butterflies. Higher agility increases damage output.",
-				"fr": "Danse qui invoque du néant d'innombrables papillons pour attaquer tous les ennemis. Plus l'agilité de l'utilisateur est élevée, plus les dégâts sont importants."
+				"fr": "Danse attaquant tous les ennemis avec une myriade de jolis papillons illusoires.\nLes dégâts sont proportionnels à l'agilité du monstre utilisateur."
 			},
 			"mp": 15,
 			"target": "All Enemies"
@@ -1721,7 +1721,7 @@
 			"en": "Tidal Wave",
 			"desc": {
 				"en": "Inflicts outrageous water-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige de monstrueux dégâts d'eau à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Inflige des dégâts extrêmes d'eau à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 52,
 			"target": "All Enemies",
@@ -1731,7 +1731,7 @@
 			"en": "Multiheal",
 			"desc": {
 				"en": "Restores 76 or more HP to all allies.",
-				"fr": "Redonne au moins 76 PV à tous les alliés."
+				"fr": "Restaure au moins 76 PV à tous les alliés."
 			},
 			"mp": 26,
 			"target": "All Allies"
@@ -1740,7 +1740,7 @@
 			"en": "Withering Look",
 			"desc": {
 				"en": "Shoots a beam from the eyes that inflicts extreme damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige d'impressionnants dégâts à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Tire un rayon de lumière avec les yeux, infligeant de très grands dégâts à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 36,
 			"target": "All Enemies"
@@ -1749,7 +1749,7 @@
 			"en": "Big Banga",
 			"desc": {
 				"en": "Inflicts outrageous explosive damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige de monstrueux dégâts d'explosion à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Inflige des dégâts extrêmes d'explosion à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 52,
 			"target": "All Enemies",
@@ -1759,7 +1759,7 @@
 			"en": "Bad Hand",
 			"desc": {
 				"en": "Inflicts outrageous dark-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige de monstrueux dégâts de ténèbres à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Inflige des dégâts extrêmes de ténèbres à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 52,
 			"target": "All Enemies",
@@ -1769,7 +1769,7 @@
 			"en": "Omniheal",
 			"desc": {
 				"en": "Restores 237 or more HP to all allies.",
-				"fr": "Redonne au moins 237 PV à tous les alliés."
+				"fr": "Restaure au moins 237 PV à tous les alliés."
 			},
 			"mp": 80,
 			"target": "All Allies"
@@ -1778,7 +1778,7 @@
 			"en": "Moreheal",
 			"desc": {
 				"en": "Restores 285 or more HP to a single ally.",
-				"fr": "Redonne au moins 285 PV à un allié."
+				"fr": "Restaure au moins 285 PV à un allié."
 			},
 			"mp": 40,
 			"target": "Single Ally"
@@ -1787,7 +1787,7 @@
 			"en": "Magic Burst",
 			"desc": {
 				"en": "Uses all remaining MP to inflict massive light-elemental spell damage on all enemies. The more MP the monster has at the time of casting, the greater the damage will be.",
-				"fr": "Utilise tous les PM restants pour infliger des dégâts de lumière extrêmes à tous les ennemis. Plus le monstre dispose de PM au moment du lancer, plus les dégâts sont importants."
+				"fr": "Consomme tous les PM restants pour infliger des dégâts extrêmes de sort de lumière à tous les ennemis.\nLes dégâts sont proportionnels aux PM restants du monstre incantateur."
 			},
 			"mp": 100,
 			"target": "All Enemies",
@@ -1798,7 +1798,7 @@
 			"en": "Pearly Gates",
 			"desc": {
 				"en": "Inflicts extreme light-elemental spell damage on all enemies. Highly effective against monsters in the undead family.",
-				"fr": "Inflige d'impressionnants dégâts de lumière à tous les ennemis. Particulièrement efficace contre les monstres de la famille des morts-vivants."
+				"fr": "Inflige de très grands dégâts de sort de lumière à tous les ennemis.\nParticulièrement efficace contre les monstres de la famille des morts-vivants."
 			},
 			"mp": 60,
 			"target": "All Enemies",
@@ -1808,7 +1808,7 @@
 			"en": "Starfall",
 			"desc": {
 				"en": "Inflicts medium light-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
-				"fr": "Inflige des dégâts de lumière à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Inflige des dégâts moyens de lumière à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -1818,7 +1818,7 @@
 			"en": "Boulder Toss",
 			"desc": {
 				"en": "Inflicts extreme earth-elemental damage on all enemies. A higher level increases damage output.",
-				"fr": "Inflige d'impressionnants dégâts de terre à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
+				"fr": "Inflige de très grands dégâts de terre à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 36,
 			"target": "All Enemies",
@@ -1828,7 +1828,7 @@
 			"en": "Katoxle",
 			"desc": {
 				"en": "Severely poisons all enemies. The higher the caster's wisdom, the more likely the spell is to succeed.",
-				"fr": "Empoisonne gravement tous les ennemis. Plus la sagesse de celui qui lance le sort est élevée, plus ce sort a de chances de réussir."
+				"fr": "Sort provoquant l'empoisonnement sévère de tous les ennemis.\nSa réussite est proportionnelle à la sagesse du monstre incantateur."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -1838,7 +1838,7 @@
 			"en": "Wave of Panic",
 			"desc": {
 				"en": "Debilitates all enemies.",
-				"fr": "Affaiblit tous les ennemis."
+				"fr": "Provoque l'affaiblissement de tous les ennemis."
 			},
 			"mp": 60,
 			"target": "All Enemies"
@@ -1847,7 +1847,7 @@
 			"en": "Disruptive Wave",
 			"desc": {
 				"en": "Removes most beneficial effects from all enemies.",
-				"fr": "Supprime la plupart des effets bénéfiques à tous les ennemis."
+				"fr": "Dissipe la plupart des effets bénéfiques octroyés à tous les ennemis."
 			},
 			"mp": 60,
 			"target": "All Enemies"
@@ -1856,7 +1856,7 @@
 			"en": "Magma Blast",
 			"desc": {
 				"en": "Inflicts medium fire-elemental damage on all enemies.",
-				"fr": "Inflige des dégâts de feu à tous les ennemis."
+				"fr": "Inflige des dégâts moyens de feu à tous les ennemis."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -1866,7 +1866,7 @@
 			"en": "Power Surge",
 			"desc": {
 				"en": "Inflicts outrageous electrical damage on all enemies.",
-				"fr": "Inflige de monstrueux dégâts de foudre à tous les ennemis."
+				"fr": "Inflige des dégâts extrêmes de foudre à tous les ennemis."
 			},
 			"mp": 52,
 			"target": "All Enemies",
@@ -1876,7 +1876,7 @@
 			"en": "Hold Fire",
 			"desc": {
 				"en": "Focuses strength in order to inflict outrageous fire-elemental damage on all enemies in the next turn. Occasionally stuns them for 1 turn.",
-				"fr": "Concentre toute la puissance pour infliger de monstrueux dégâts de feu à tous les ennemis lors de l'action suivante. Les étourdit parfois pendant 1 tour."
+				"fr": "Concentre ses forces pour infliger des dégâts extrêmes de feu à tous les ennemis au tour suivant, et les empêcher parfois de bouger pendant 1 tour."
 			},
 			"mp": 52,
 			"target": "All Enemies",
@@ -1885,7 +1885,8 @@
 		"Snap, Crackle, Poof": {
 			"en": "Snap, Crackle, Poof",
 			"desc": {
-				"en": "Uses the power of a healthy glow to protect one ally from status ailments for 2 to 5 turns."
+				"en": "Uses the power of a healthy glow to protect one ally from status ailments for 2 to 5 turns.",
+				"fr": "Immunise un allié contre les altérations d'état pendant 2 à 5 tours grâce à un pouvoir étincelant."
 			},
 			"mp": 8,
 			"target": "Single Ally"
@@ -1893,7 +1894,8 @@
 		"Crushed Ice": {
 			"en": "Crushed Ice",
 			"desc": {
-				"en": "A punching technique that inflicts ice-elemental damage on enemies at random, 4 times in total."
+				"en": "A punching technique that inflicts ice-elemental damage on enemies at random, 4 times in total.",
+				"fr": "Technique de pugilat infligeant 4 fois de suite des dégâts de glace à un ennemi au hasard."
 			},
 			"mp": 20,
 			"target": "Random Enemies",
@@ -1902,7 +1904,8 @@
 		"Buffer Zone": {
 			"en": "Buffer Zone",
 			"desc": {
-				"en": "Raises the resistances of all allies for 2 to 5 turns."
+				"en": "Raises the resistances of all allies for 2 to 5 turns.",
+				"fr": "Sort augmentant les résistances de tous les alliés pendant 2 à 5 tours."
 			},
 			"mp": 12,
 			"target": "All Allies"
@@ -1910,7 +1913,8 @@
 		"Pyre o' Fire": {
 			"en": "Pyre o' Fire",
 			"desc": {
-				"en": "Inflicts minor fire-elemental damage on one enemy."
+				"en": "Inflicts minor fire-elemental damage on one enemy.",
+				"fr": "Inflige de légers dégâts de feu à un ennemi."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -1919,7 +1923,8 @@
 		"Metal Slash": {
 			"en": "Metal Slash",
 			"desc": {
-				"en": "A slashing attack with the same power as a normal attack but which always does at least 1 HP of damage to metal enemies."
+				"en": "A slashing attack with the same power as a normal attack but which always does at least 1 HP of damage to metal enemies.",
+				"fr": "Attaque tranchante de puissance normale, mais infligeant au moins 1 point de dégâts aux monstres métalliques."
 			},
 			"mp": 4,
 			"target": "Single Enemy"
@@ -1927,7 +1932,8 @@
 		"Falcon Slash": {
 			"en": "Falcon Slash",
 			"desc": {
-				"en": "A slashing attack that inflicts minor damage 2 times in a row on a single enemy."
+				"en": "A slashing attack that inflicts minor damage 2 times in a row on a single enemy.",
+				"fr": "Attaque tranchante infligeant 2 fois de suite de légers dégâts à un ennemi."
 			},
 			"mp": 20,
 			"target": "Single Enemy"
@@ -1935,7 +1941,8 @@
 		"Waterspout": {
 			"en": "Waterspout",
 			"desc": {
-				"en": "Inflicts minor water-elemental damage on one enemy."
+				"en": "Inflicts minor water-elemental damage on one enemy.",
+				"fr": "Inflige de légers dégâts d'eau à un ennemi."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -1944,7 +1951,8 @@
 		"Splash Damage": {
 			"en": "Splash Damage",
 			"desc": {
-				"en": "Inflicts medium water-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+				"en": "Inflicts medium water-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
+				"fr": "Inflige des dégâts moyens d'eau à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 12,
 			"target": "All Enemies",
@@ -1953,7 +1961,8 @@
 		"Propeller Blade": {
 			"en": "Propeller Blade",
 			"desc": {
-				"en": "A punching technique that inflicts minor wind-elemental damage 2 times in a row on a single enemy."
+				"en": "A punching technique that inflicts minor wind-elemental damage 2 times in a row on a single enemy.",
+				"fr": "Technique de pugilat infligeant 2 fois de suite de légers dégâts de vent à un ennemi."
 			},
 			"mp": 20,
 			"target": "Single Enemy",
@@ -1962,7 +1971,8 @@
 		"Seasplitter": {
 			"en": "Seasplitter",
 			"desc": {
-				"en": "A slashing attack that inflicts medium water-elemental damage on all enemies."
+				"en": "A slashing attack that inflicts medium water-elemental damage on all enemies.",
+				"fr": "Attaque tranchante infligeant des dégâts moyens d'eau à tous les ennemis."
 			},
 			"mp": 15,
 			"target": "All Enemies",
@@ -1971,7 +1981,8 @@
 		"Snow Globe": {
 			"en": "Snow Globe",
 			"desc": {
-				"en": "Inflicts minor ice-elemental damage on one enemy."
+				"en": "Inflicts minor ice-elemental damage on one enemy.",
+				"fr": "Inflige de légers dégâts de glace à un ennemi."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
@@ -1980,7 +1991,8 @@
 		"Armour Harmer": {
 			"en": "Armour Harmer",
 			"desc": {
-				"en": "A slashing attack that inflicts medium damage on all enemies and occasionally lowers their defence for 4 to 7 turns."
+				"en": "A slashing attack that inflicts medium damage on all enemies and occasionally lowers their defence for 4 to 7 turns.",
+				"fr": "Attaque tranchante infligeant des dégâts moyens à tous les ennemis, et réduisant parfois leur défense pendant 4 à 7 tours."
 			},
 			"mp": 20,
 			"target": "All Enemies"
@@ -1988,7 +2000,8 @@
 		"Frost Fangs": {
 			"en": "Frost Fangs",
 			"desc": {
-				"en": "A slashing attack that inflicts medium ice-elemental damage on all enemies and occasionally stuns them for 1 turn."
+				"en": "A slashing attack that inflicts medium ice-elemental damage on all enemies and occasionally stuns them for 1 turn.",
+				"fr": "Attaque tranchante infligeant des dégâts moyens de glace à tous les ennemis, et les empêchant parfois de bouger pendant 1 tour."
 			},
 			"mp": 27,
 			"target": "All Enemies",
@@ -1997,7 +2010,8 @@
 		"Black Light": {
 			"en": "Black Light",
 			"desc": {
-				"en": "Bathes all enemies in a baleful light, lowering their resistances for 2 to 5 turns."
+				"en": "Bathes all enemies in a baleful light, lowering their resistances for 2 to 5 turns.",
+				"fr": "Émet une lumière maléfique, réduisant les résistances de tous les ennemis pendant 2 à 5 tours."
 			},
 			"mp": 10,
 			"target": "All Enemies"
@@ -2005,7 +2019,8 @@
 		"Blossom Blitz": {
 			"en": "Blossom Blitz",
 			"desc": {
-				"en": "A dance that inflicts medium damage on all enemies and occasionally lowers their resistances and accuracy."
+				"en": "A dance that inflicts medium damage on all enemies and occasionally lowers their resistances and accuracy.",
+				"fr": "Danse infligeant des dégâts moyens à tous les ennemis, et réduisant parfois la précision de leurs attaques et leurs résistances."
 			},
 			"mp": 20,
 			"target": "All Enemies"
@@ -2013,7 +2028,8 @@
 		"Confusing Twist": {
 			"en": "Confusing Twist",
 			"desc": {
-				"en": "Inflicts damage on all enemies and occasionally confuses them for 2 to 5 turns."
+				"en": "Inflicts damage on all enemies and occasionally confuses them for 2 to 5 turns.",
+				"fr": "Inflige des dégâts à tous les ennemis, et provoque parfois leur confusion pendant 2 à 5 tours."
 			},
 			"mp": 46,
 			"target": "All Enemies"
@@ -2021,7 +2037,8 @@
 		"Cosmic Breathing": {
 			"en": "Cosmic Breathing",
 			"desc": {
-				"en": "Inflicts outrageous breath damage on all enemies, regardless of whether an enemy is defending, protecting allies, or avoiding attacks, and occasionally reduces their resistances for 2 to 5 turns."
+				"en": "Inflicts outrageous breath damage on all enemies, regardless of whether an enemy is defending, protecting allies, or avoiding attacks, and occasionally reduces their resistances for 2 to 5 turns.",
+				"fr": "Inflige des dégâts extrêmes de souffle à tous les ennemis. Réduit parfois leurs résistances pendant 2 à 5 tours.\nIgnore leur défense, Altruisme et leur esquive."
 			},
 			"mp": 80,
 			"target": "All Enemies"
@@ -2029,7 +2046,8 @@
 		"Cremate": {
 			"en": "Cremate",
 			"desc": {
-				"en": "Inflicts outrageous fire-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+				"en": "Inflicts outrageous fire-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
+				"fr": "Inflige des dégâts extrêmes de feu à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 36,
 			"target": "All Enemies",
@@ -2038,7 +2056,8 @@
 		"Critical Gambit": {
 			"en": "Critical Gambit",
 			"desc": {
-				"en": "A smashing attack that targets enemies at random, 4 times in total. Each strike has a high likelihood of missing, but an increased chance of inflicting a critical hit when it succeeds."
+				"en": "A smashing attack that targets enemies at random, 4 times in total. Each strike has a high likelihood of missing, but an increased chance of inflicting a critical hit when it succeeds.",
+				"fr": "Attaque contondante infligeant 4 fois de suite des dégâts à un ennemi au hasard. Les chances de coup critique sont augmentées, mais en contrepartie, le risque de rater est également accru."
 			},
 			"mp": 24,
 			"target": "Random Enemies"
@@ -2046,7 +2065,8 @@
 		"Doomstare": {
 			"en": "Doomstare",
 			"desc": {
-				"en": "Inflicts outrageous dark-elemental damage on all enemies and occasionally renders them incapable of being revived for 2-5 turns."
+				"en": "Inflicts outrageous dark-elemental damage on all enemies and occasionally renders them incapable of being revived for 2-5 turns.",
+				"fr": "Inflige des dégâts extrêmes de ténèbres à tous les ennemis, et provoque parfois un malus rendant leur résurrection impossible s'ils meurent pendant un intervalle de 2 à 5 tours."
 			},
 			"mp": 64,
 			"target": "All Enemies",
@@ -2055,7 +2075,8 @@
 		"Frizz Cracker": {
 			"en": "Frizz Cracker",
 			"desc": {
-				"en": "Inflicts extreme fire- or ice-elemental spell damage on one enemy. The attack assumes whichever elemental type the target is least resistant to."
+				"en": "Inflicts extreme fire- or ice-elemental spell damage on one enemy. The attack assumes whichever elemental type the target is least resistant to.",
+				"fr": "Inflige à un ennemi des dégâts extrêmes de l'élément auquel il est le moins résistant entre le feu et la glace."
 			},
 			"mp": 80,
 			"target": "Single Enemy",
@@ -2064,7 +2085,8 @@
 		"Frost Slash": {
 			"en": "Frost Slash",
 			"desc": {
-				"en": "A slashing attack that inflicts minor ice-elemental damage on a single enemy."
+				"en": "A slashing attack that inflicts minor ice-elemental damage on a single enemy.",
+				"fr": "Attaque tranchante infligeant de légers dégâts de glace à un ennemi."
 			},
 			"mp": 2,
 			"target": "Single Enemy",
@@ -2073,7 +2095,8 @@
 		"Hand of God": {
 			"en": "Hand of God",
 			"desc": {
-				"en": "A punching technique that inflicts major light-elemental damage on a single enemy."
+				"en": "A punching technique that inflicts major light-elemental damage on a single enemy.",
+				"fr": "Technique de pugilat infligeant de grands dégâts de lumière à un ennemi."
 			},
 			"mp": 15,
 			"target": "Single Enemy",
@@ -2082,7 +2105,8 @@
 		"Hawkeye Claw": {
 			"en": "Hawkeye Claw",
 			"desc": {
-				"en": "A punching technique that inflicts damage on a single enemy, regardless of whether the enemy is defending, protecting allies, or avoiding attacks."
+				"en": "A punching technique that inflicts damage on a single enemy, regardless of whether the enemy is defending, protecting allies, or avoiding attacks.",
+				"fr": "Technique de pugilat infligeant des dégâts à un ennemi.\nIgnore sa défense, Altruisme et son esquive."
 			},
 			"mp": 8,
 			"target": "Single Enemy"
@@ -2090,7 +2114,8 @@
 		"Maelstrom": {
 			"en": "Maelstrom",
 			"desc": {
-				"en": "Inflicts major water-elemental spell damage on all enemies and occasionally stuns them for 1 turn."
+				"en": "Inflicts major water-elemental spell damage on all enemies and occasionally stuns them for 1 turn.",
+				"fr": "Inflige de grands dégâts de sort d'eau à tous les ennemis, et les empêche parfois de bouger pendant 1 tour."
 			},
 			"mp": 25,
 			"target": "All Enemies",
@@ -2099,7 +2124,8 @@
 		"Pinpoint Punch": {
 			"en": "Pinpoint Punch",
 			"desc": {
-				"en": "A slashing attack that inflicts medium damage on all enemies and bypasses the effects of their traits."
+				"en": "A slashing attack that inflicts medium damage on all enemies and bypasses the effects of their traits.",
+				"fr": "Attaque tranchante infligeant des dégâts moyens à tous les ennemis, et ignorant les effets de leurs attributs."
 			},
 			"mp": 12,
 			"target": "All Enemies"
@@ -2107,7 +2133,8 @@
 		"Prezing": {
 			"en": "Prezing",
 			"desc": {
-				"en": "Allows a single ally to return to life one time should they later die in battle."
+				"en": "Allows a single ally to return to life one time should they later die in battle.",
+				"fr": "Sort conférant à un allié un effet qui le ressuscitera s'il tombe au combat."
 			},
 			"mp": 60,
 			"target": "Single Ally"
@@ -2115,7 +2142,8 @@
 		"Rake 'n' Break": {
 			"en": "Rake 'n' Break",
 			"desc": {
-				"en": "A punching technique that inflicts damage on a single enemy and removes most beneficial effects it may be enjoying."
+				"en": "A punching technique that inflicts damage on a single enemy and removes most beneficial effects it may be enjoying.",
+				"fr": "Technique de pugilat infligeant des dégâts à un ennemi.\nDissipe quasiment tous les effets bénéfiques qui lui sont octroyés."
 			},
 			"mp": 15,
 			"target": "Single Enemy"
@@ -2123,7 +2151,8 @@
 		"Scathing Comet": {
 			"en": "Scathing Comet",
 			"desc": {
-				"en": "Inflicts outrageous earth-elemental or explosive breath damage on all enemies. The attack assumes whichever elemental type each target is least resistant to."
+				"en": "Inflicts outrageous earth-elemental or explosive breath damage on all enemies. The attack assumes whichever elemental type each target is least resistant to.",
+				"fr": "Inflige à tous les ennemis des dégâts extrêmes de souffle de l'élément auquel ils sont le moins résistants entre la terre et l'explosion."
 			},
 			"mp": 80,
 			"target": "All Enemies",
@@ -2132,7 +2161,8 @@
 		"Slowstorm": {
 			"en": "Slowstorm",
 			"desc": {
-				"en": "Inflicts outrageous ice-elemental damage on all enemies and occasionally lowers their agility for 4 to 7 turns."
+				"en": "Inflicts outrageous ice-elemental damage on all enemies and occasionally lowers their agility for 4 to 7 turns.",
+				"fr": "Inflige de très grands dégâts de glace à tous les ennemis, et réduit parfois leur agilité pendant 4 à 7 tours."
 			},
 			"mp": 55,
 			"target": "All Enemies",
@@ -2141,7 +2171,8 @@
 		"Solar Flair": {
 			"en": "Solar Flair",
 			"desc": {
-				"en": "A slashing attack that inflicts either medium light- or dark-elemental damage on all enemies. The attack assumes whichever elemental type each target is least resistant to."
+				"en": "A slashing attack that inflicts either medium light- or dark-elemental damage on all enemies. The attack assumes whichever elemental type each target is least resistant to.",
+				"fr": "Attaque tranchante infligeant à tous les ennemis des dégâts moyens de l'élément auquel ils sont le moins résistants entre la lumière et les ténèbres."
 			},
 			"mp": 40,
 			"target": "All Enemies",
@@ -2150,7 +2181,8 @@
 		"Storm Dance": {
 			"en": "Storm Dance",
 			"desc": {
-				"en": "Inflicts outrageous wind-elemental or electrical damage on all enemies. The attack assumes whichever elemental type each target is least resistant to. The higher the user's level, the greater the damage that will be inflicted."
+				"en": "Inflicts outrageous wind-elemental or electrical damage on all enemies. The attack assumes whichever elemental type each target is least resistant to. The higher the user's level, the greater the damage that will be inflicted.",
+				"fr": "Inflige à tous les ennemis des dégâts extrêmes de l'élément auquel ils sont le moins résistants entre le vent et la foudre.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 50,
 			"target": "All Enemies",
@@ -2159,7 +2191,8 @@
 		"Uncharity Ball": {
 			"en": "Uncharity Ball",
 			"desc": {
-				"en": "Inflicts extreme damage on enemies at random, 4 times in total, and occasionally status ailments as well."
+				"en": "Inflicts extreme damage on enemies at random, 4 times in total, and occasionally status ailments as well.",
+				"fr": "Inflige 4 fois de suite des dégâts extrêmes à un ennemi au hasard, et lui fait parfois subir une altération d'état."
 			},
 			"mp": 42,
 			"target": "Random Enemies"
@@ -2167,7 +2200,8 @@
 		"Wind Shear": {
 			"en": "Wind Shear",
 			"desc": {
-				"en": "Inflicts outrageous wind-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+				"en": "Inflicts outrageous wind-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
+				"fr": "Inflige des dégâts extrêmes de vent à tous les ennemis.\nLes dégâts sont proportionnels au niveau du monstre utilisateur."
 			},
 			"mp": 36,
 			"target": "All Enemies",
@@ -2176,7 +2210,8 @@
 		"Wind Sickles": {
 			"en": "Wind Sickles",
 			"desc": {
-				"en": "Inflicts minor wind-elemental damage on a single enemy."
+				"en": "Inflicts minor wind-elemental damage on a single enemy.",
+				"fr": "Inflige de légers dégâts de vent à un ennemi."
 			},
 			"mp": 4,
 			"target": "Single Enemy",
