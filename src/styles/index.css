@@ -49,6 +49,7 @@
 
 	/* the header is sticky (~67px with its border): anchors clear it plus room */
 	--dl-anchor-offset: 68px;
+	--dl-family-title-height: 58px;
 
 	--dl-img-size: 10rem;
 	--dl-skin-img-size: 3rem;
@@ -1481,8 +1482,11 @@ h3,
 	margin: 0;
 	padding: 0;
 	border-radius: 12px;
+	background-color: var(--bs-dark);
 	color: var(--dl-family-bottom, var(--dl-family-color));
-	transition: all 0.3s;
+	transition:
+		all 0.3s,
+		border-radius 0s;
 }
 
 .family-title::before {
@@ -1506,7 +1510,23 @@ h3,
 }
 
 .family-section.open .family-title {
+	position: sticky;
+	top: calc(var(--dl-header-height, 67px) + var(--dl-filters-height, 0px) - 1px);
+	z-index: 980;
 	border-radius: 12px 12px 0 0;
+	box-shadow: 0 6px 12px -8px rgba(0, 0, 0, 0.6);
+}
+
+.family-section.open .family-title.stuck {
+	border-radius: 0;
+}
+
+.family-section.open .synthesis-table tr.monster,
+.family-section.open .synthesis-table .rank-heading {
+	scroll-margin-top: calc(
+		var(--dl-header-height, var(--dl-anchor-offset)) +
+			var(--dl-filters-height, 0px) + var(--dl-family-title-height)
+	);
 }
 
 .family-toggle {

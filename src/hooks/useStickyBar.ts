@@ -10,8 +10,9 @@ const useStickyBar = (barRef: React.RefObject<HTMLElement | null>) => {
 		const root = document.documentElement.style;
 		const header = document.querySelector<HTMLElement>('header.sticky-top');
 		const measure = () => {
-			if (header) root.setProperty(HEADER_VAR, `${header.offsetHeight}px`);
-			root.setProperty(BAR_VAR, `${bar.offsetHeight}px`);
+			if (header)
+				root.setProperty(HEADER_VAR, `${header.getBoundingClientRect().height}px`);
+			root.setProperty(BAR_VAR, `${bar.getBoundingClientRect().height}px`);
 		};
 		measure();
 		const observer = new ResizeObserver(measure);

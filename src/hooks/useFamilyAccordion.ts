@@ -68,9 +68,42 @@ const useFamilyAccordion = (families: string[]) => {
 		if (Math.abs(delta) > 1) window.scrollBy(0, delta);
 	}, [open]);
 
+	const [stuck, setStuck] = useState<string | null>(null);
+
+	useEffect(() => {
+		let frame = 0;
+		const update = () => {
+			frame = 0;
+			let found: string | null = null;
+			headersRef.current.forEach((el, family) => {
+				const section = el.parentElement;
+				if (
+					!found &&
+					section &&
+					el.getBoundingClientRect().top - section.getBoundingClientRect().top >
+						0.5
+				) {
+					found = family;
+				}
+			});
+			setStuck(found);
+		};
+		const schedule = () => {
+			if (!frame) frame = requestAnimationFrame(update);
+		};
+		update();
+		window.addEventListener('scroll', schedule, { passive: true });
+		window.addEventListener('resize', schedule);
+		return () => {
+			cancelAnimationFrame(frame);
+			window.removeEventListener('scroll', schedule);
+			window.removeEventListener('resize', schedule);
+		};
+	}, [open, signature]);
+
 	return useMemo(
-		() => ({ open, toggle, openFamily, registerHeader }),
-		[open, registerHeader]
+		() => ({ open, stuck, toggle, openFamily, registerHeader }),
+		[open, stuck, registerHeader]
 	);
 };
 

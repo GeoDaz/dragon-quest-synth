@@ -587,6 +587,7 @@ const PageLines: React.FC<Props> = props => {
 														}
 														hash={hash}
 														open={isFamilyOpen(family)}
+														stuck={accordion.stuck === family}
 														collapsible={
 															accordionKeys.length > 1 &&
 															!isSmallFamily(family)
@@ -643,6 +644,7 @@ const FamilySection = ({
 	ranks,
 	count,
 	open,
+	stuck,
 	collapsible,
 	onToggle,
 	onHeader,
@@ -652,6 +654,7 @@ const FamilySection = ({
 	ranks: { [key: string]: MonsterInterface[] };
 	count: number;
 	open: boolean;
+	stuck: boolean;
 	collapsible: boolean;
 	onToggle: (family: string) => void;
 	onHeader: (family: string, el: HTMLElement | null) => void;
@@ -672,6 +675,7 @@ const FamilySection = ({
 				ref={headerRef}
 				className={makeClassName(
 					'family-title',
+					stuck && 'stuck',
 					hash == family && 'active-outline'
 				)}
 				style={
