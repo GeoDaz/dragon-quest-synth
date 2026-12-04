@@ -1,251 +1,1959 @@
 {
-	"Bantamweight": [
-		{
-			"area": "KarekiPlain",
-			"time": "always"
-		}
-	],
-	"Bludgerigar": [
-		{
-			"area": "KarekiPlain",
-			"time": "always"
-		},
-		{
-			"area": "KarekiWetland",
-			"time": "always"
-		}
-	],
-	"Bubble Slime": [
-		{
-			"area": "KarekiShrineB1F",
-			"time": "always"
-		}
-	],
-	"Bunicorn": [
-		{
-			"area": "KarekiPlain",
-			"time": "always"
-		}
-	],
-	"Burr Baby": [
-		{
-			"area": "KarekiWasteland",
-			"time": "always"
-		}
-	],
-	"Candy Cat": [
-		{
-			"area": "KarekiCave",
-			"time": "always"
-		}
-	],
-	"Cumaulus": [
-		{
-			"area": "KarekiWetland",
-			"time": "always"
-		}
-	],
-	"Damselfly": [
-		{
-			"area": "KarekiWetland",
-			"time": "always"
-		}
-	],
-	"Dracky": [
-		{
-			"area": "KarekiWasteland",
-			"time": "night"
-		},
-		{
-			"area": "KarekiWetland",
-			"time": "night"
-		}
-	],
-	"Fat Rat": [
-		{
-			"area": "KarekiCave",
-			"time": "always"
-		}
-	],
-	"Fright Bulb": [
-		{
-			"area": "KarekiPlain",
-			"time": "always"
-		}
-	],
-	"Funky Ferret": [
-		{
-			"area": "KarekiWasteland",
-			"time": "day"
-		},
-		{
-			"area": "KarekiWetland",
-			"time": "day"
-		}
-	],
-	"Ghost": [
-		{
-			"area": "KarekiWasteland",
-			"time": "night"
-		}
-	],
-	"Gloomy Grublin": [
-		{
-			"area": "KarekiPlain",
-			"time": "always"
-		},
-		{
-			"area": "KarekiWetland",
-			"time": "always"
-		}
-	],
-	"Hammerhood": [
-		{
-			"area": "KarekiPlain",
-			"time": "day"
-		}
-	],
-	"Komodo": [
-		{
-			"area": "KarekiPlain",
-			"time": "always"
-		}
-	],
-	"Lampling": [
-		{
-			"area": "KarekiShrineB1F",
-			"time": "always"
-		}
-	],
-	"Lips": [
-		{
-			"area": "KarekiShrineB1F",
-			"time": "always"
-		}
-	],
-	"Little Devil": [
-		{
-			"area": "KarekiShrineB1F",
-			"time": "always"
-		},
-		{
-			"area": "KarekiWetland",
-			"time": "always"
-		}
-	],
-	"Lunatick": [
-		{
-			"area": "KarekiCave",
-			"time": "always"
-		}
-	],
-	"Mud Mannequin": [
-		{
-			"area": "KarekiWetland",
-			"time": "day"
-		}
-	],
-	"Muddy Hand": [
-		{
-			"area": "KarekiShrineB1F",
-			"time": "always"
-		}
-	],
-	"Platypunk": [
-		{
-			"area": "KarekiWasteland",
-			"time": "always"
-		}
-	],
-	"Platypup": [
-		{
-			"area": "KarekiPlain",
-			"time": "always"
-		}
-	],
-	"Pteranodon": [
-		{
-			"area": "KarekiWasteland",
-			"time": "day"
-		}
-	],
-	"Sacksquatch": [
-		{
-			"area": "KarekiWasteland",
-			"time": "always"
-		}
-	],
-	"Shell Slime": [
-		{
-			"area": "KarekiWetland",
-			"time": "always"
-		}
-	],
-	"Skeleton": [
-		{
-			"area": "KarekiCave",
-			"time": "always"
-		}
-	],
-	"Skipper": [
-		{
-			"area": "KarekiWasteland",
-			"time": "always"
-		}
-	],
 	"Slime": [
 		{
-			"area": "KarekiPlain",
+			"area": "The Parchland",
 			"time": "always"
 		},
 		{
-			"area": "KarekiWasteland",
+			"area": "Witherwood Plains",
 			"time": "always"
 		},
 		{
-			"area": "KarekiWetland",
+			"area": "The Sogswamp",
 			"time": "always"
 		}
 	],
 	"Slime Stack": [
 		{
-			"area": "KarekiPlain",
+			"area": "Witherwood Plains",
 			"time": "always"
 		},
 		{
-			"area": "KarekiWetland",
+			"area": "The Sogswamp",
+			"time": "always"
+		}
+	],
+	"Shell Slime": [
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		}
+	],
+	"Buddy Slime": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		}
+	],
+	"Scallop Slime": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		}
+	],
+	"Bubble Slime": [
+		{
+			"area": "Shrine of Serenity, Interior",
+			"time": "always"
+		}
+	],
+	"Healslime": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Fright Bulb": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Marislime": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Snail Slime": [
+		{
+			"area": "The Sunken Ship, Lower Deck",
+			"time": "always"
+		},
+		{
+			"area": "The Sunken Ship, Upper Deck",
+			"time": "always"
+		}
+	],
+	"Onion Slime": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		}
+	],
+	"Coconut Slime": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		}
+	],
+	"Mottle Slime": [
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Slime Balls": [
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Man O' War": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		}
+	],
+	"Rubble Slime": [
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		}
+	],
+	"Spiny Slime": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "always"
+		},
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Dark Slime": [
+		{
+			"area": "Lament's Roost, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 3",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 5",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 6",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 8",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		}
+	],
+	"Bite Bulb": [
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Metal Slime": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		},
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		},
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		},
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		},
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		},
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "always"
+		},
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		}
+	],
+	"Wild Slime": [
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		}
+	],
+	"Dragon Slime": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "night"
+		}
+	],
+	"Cyber Slime": [
+		{
+			"area": "Lament's Roost, Level 10",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 14",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 15",
+			"time": "always"
+		}
+	],
+	"Bunny Slime": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		},
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Slimecicle": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		}
+	],
+	"Jolly Slime": [
+		{
+			"area": "Doomborg, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 3",
+			"time": "always"
+		}
+	],
+	"Flutter Slime": [
+		{
+			"area": "Pineapple Palace, Lower Ring",
+			"time": "always"
+		},
+		{
+			"area": "Pineapple Palace, Upper Ring",
+			"time": "always"
+		}
+	],
+	"Liquid Metal Slime": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "always"
+		},
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Mottle King Slime": [
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Shogum": [
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Metal King Slime": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Komodo": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Crested Viper": [
+		{
+			"area": "The Growing Plains",
+			"time": "day"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "day"
+		},
+		{
+			"area": "Lake Nectarine",
+			"time": "day"
+		}
+	],
+	"Vegandragora": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		}
+	],
+	"Damselfly": [
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		}
+	],
+	"Pteranodon": [
+		{
+			"area": "The Parchland",
+			"time": "day"
+		}
+	],
+	"Armoured Wartoise": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "day"
+		}
+	],
+	"Flython": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		}
+	],
+	"Seasaur": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Croc-A-Bugle-Doo": [
+		{
+			"area": "Soleil Sands",
+			"time": "day"
+		}
+	],
+	"Raptile": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		},
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Drakularge": [
+		{
+			"area": "The Parchland",
+			"time": "always"
+		}
+	],
+	"Green Dragon": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		}
+	],
+	"Sizzard": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Mandrake Major": [
+		{
+			"area": "Memory Hall Gardens",
+			"time": "day"
+		}
+	],
+	"Axesaurus": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		}
+	],
+	"Thaumatosaurus": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Boreal Serpent": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Tundragster": [
+		{
+			"area": "Jokull Glacier",
+			"time": "day"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "day"
+		}
+	],
+	"Noble Gasbagon": [
+		{
+			"area": "Pineapple Palace, Upper Ring",
+			"time": "always"
+		}
+	],
+	"Spitzfire": [
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		}
+	],
+	"Liege Lizard": [
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 14",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 15",
+			"time": "always"
+		}
+	],
+	"Crowgre": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		}
+	],
+	"Drag-goon": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Bobonga": [
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		}
+	],
+	"Dread Dragooner": [
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 14",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 15",
+			"time": "always"
+		}
+	],
+	"Mischievous Mole": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "always"
+		}
+	],
+	"Bunicorn": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Hammerhood": [
+		{
+			"area": "Witherwood Plains",
+			"time": "day"
+		}
+	],
+	"Fat Rat": [
+		{
+			"area": "The Spelunk",
+			"time": "always"
+		}
+	],
+	"Funky Ferret": [
+		{
+			"area": "The Parchland",
+			"time": "always"
+		},
+		{
+			"area": "The Sogswamp",
+			"time": "day"
+		}
+	],
+	"Candy Cat": [
+		{
+			"area": "The Spelunk",
+			"time": "always"
+		}
+	],
+	"Feralball": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		}
+	],
+	"Gloomy Grublin": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		},
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		}
+	],
+	"Platypunk": [
+		{
+			"area": "The Parchland",
+			"time": "always"
+		},
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Platypup": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Powie Yowie": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "always"
+		}
+	],
+	"Warhog": [
+		{
+			"area": "Doomborg, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 3",
+			"time": "always"
+		}
+	],
+	"Tongue Fu Fighter": [
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Pineapple Palace, Lower Ring",
+			"time": "always"
+		},
+		{
+			"area": "Pineapple Palace, Upper Ring",
+			"time": "always"
+		}
+	],
+	"Weartiger": [
+		{
+			"area": "Grave Grove",
+			"time": "day"
+		}
+	],
+	"Boppin' Badger": [
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		}
+	],
+	"Napir": [
+		{
+			"area": "Memory Hall, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall, Basement",
+			"time": "always"
+		}
+	],
+	"Jumping Jackal": [
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Ursa Major": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Ham Shamwitch": [
+		{
+			"area": "The Growing Plains",
+			"time": "day"
+		}
+	],
+	"Meowgician": [
+		{
+			"area": "The Cornucopion, Basement",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Brownie": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "day"
+		}
+	],
+	"Ripped Rabbit": [
+		{
+			"area": "Doomborg, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 3",
+			"time": "always"
+		}
+	],
+	"Gargoyle": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "always"
+		}
+	],
+	"Revaulting Horse": [
+		{
+			"area": "Lament's Roost, Level 3",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 5",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 6",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 8",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 10",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		}
+	],
+	"Ewwnicorn": [
+		{
+			"area": "Fruit Platteau",
+			"time": "night"
+		}
+	],
+	"Night Emperor": [
+		{
+			"area": "The Growing Plains",
+			"time": "night"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "night"
+		},
+		{
+			"area": "Lake Nectarine",
+			"time": "night"
+		}
+	],
+	"Hellion": [
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		}
+	],
+	"Hammerhood Honcho": [
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Exterminape": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Greater Platypunk": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Dark Sabrecat": [
+		{
+			"area": "Lake Nectarine",
+			"time": "night"
+		}
+	],
+	"Eyevory Tusk-Tusk": [
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		}
+	],
+	"Mohawker": [
+		{
+			"area": "The Cornucopion, Basement",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Tantamount": [
+		{
+			"area": "Lament's Roost, Level 14",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 15",
 			"time": "always"
 		}
 	],
 	"Stark Raven": [
 		{
-			"area": "KarekiPlain",
+			"area": "The Parchland",
 			"time": "always"
 		},
 		{
-			"area": "KarekiWasteland",
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Bantamweight": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Swarmtroop": [
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		}
+	],
+	"Mad Mollusk": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "day"
+		}
+	],
+	"Kingfuschia": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		}
+	],
+	"Bludgerigar": [
+		{
+			"area": "Witherwood Plains",
+			"time": "always"
+		},
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		}
+	],
+	"Khalamari Kid": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		}
+	],
+	"Toady": [
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		},
+		{
+			"area": "Shrine of Serenity, Interior",
+			"time": "always"
+		}
+	],
+	"Bullfinch": [
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		}
+	],
+	"Suckling Ocker": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Cyclown": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		}
+	],
+	"Odd Cob": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		}
+	],
+	"Crabid": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Smashin' Crab": [
+		{
+			"area": "The Sunken Ship, Lower Deck",
+			"time": "always"
+		},
+		{
+			"area": "The Sunken Ship, Upper Deck",
+			"time": "always"
+		}
+	],
+	"Garuda": [
+		{
+			"area": "Shiden's Terraces",
+			"time": "day"
+		}
+	],
+	"Bamboo Badboy": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		}
+	],
+	"Octopot": [
+		{
+			"area": "The Sunken Ship, Upper Deck",
+			"time": "always"
+		}
+	],
+	"Barracuda": [
+		{
+			"area": "The Sunken Ship, Upper Deck",
+			"time": "always"
+		}
+	],
+	"Rotten Apple": [
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Pineapple Palace, Lower Ring",
+			"time": "always"
+		}
+	],
+	"Mangleclaw": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "day"
+		}
+	],
+	"Horknight": [
+		{
+			"area": "The Cornucopion, Basement",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Brimstone Bulb": [
+		{
+			"area": "Lake Nectarine",
+			"time": "day"
+		}
+	],
+	"Scourgette": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		}
+	],
+	"Foebergine": [
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Snowbird": [
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 14",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 15",
+			"time": "always"
+		}
+	],
+	"Dame Cob": [
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Chewlip": [
+		{
+			"area": "Lament's Roost, Level 8",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 10",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		}
+	],
+	"Eggsoskeleton": [
+		{
+			"area": "Memory Hall, Basement",
+			"time": "always"
+		}
+	],
+	"Cumaulus": [
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		}
+	],
+	"Bambooligan": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		},
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Burr Baby": [
+		{
+			"area": "The Parchland",
+			"time": "always"
+		}
+	],
+	"Sacksquatch": [
+		{
+			"area": "The Parchland",
+			"time": "always"
+		}
+	],
+	"Mud Mannequin": [
+		{
+			"area": "The Sogswamp",
+			"time": "day"
+		}
+	],
+	"Lampling": [
+		{
+			"area": "Shrine of Serenity, Interior",
+			"time": "always"
+		}
+	],
+	"Urnexpected": [
+		{
+			"area": "Memory Hall, Basement",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Basement",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Foo Dog": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		}
+	],
+	"Bongo Drongo": [
+		{
+			"area": "Memory Hall, Basement",
+			"time": "always"
+		}
+	],
+	"Avian Android": [
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Mudraker": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "night"
+		}
+	],
+	"Erazor Blade": [
+		{
+			"area": "The Sunken Ship, Lower Deck",
+			"time": "always"
+		},
+		{
+			"area": "The Sunken Ship, Upper Deck",
+			"time": "always"
+		}
+	],
+	"Cannibox": [
+		{
+			"area": "The Sunken Ship, Lower Deck",
+			"time": "always"
+		},
+		{
+			"area": "The Sunken Ship, Upper Deck",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall, Basement",
+			"time": "always"
+		},
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Pineapple Palace, Lower Ring",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Basement",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 3",
+			"time": "always"
+		}
+	],
+	"Pocus Poppet": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		},
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Hunter Mech": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Fromage Fey": [
+		{
+			"area": "Pineapple Palace, Lower Ring",
+			"time": "always"
+		},
+		{
+			"area": "Pineapple Palace, Upper Ring",
+			"time": "always"
+		}
+	],
+	"Escudogre": [
+		{
+			"area": "Lament's Roost, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 3",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 5",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 6",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		}
+	],
+	"Lantenant": [
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Rockbomb": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Freezing Fog": [
+		{
+			"area": "Jokull Glacier",
+			"time": "day"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "day"
+		}
+	],
+	"Living Statue": [
+		{
+			"area": "The Cornucopion, Basement",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Coralossus": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Shivery Shrubbery": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "always"
+		},
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Firn Fiend": [
+		{
+			"area": "Jokull Glacier",
+			"time": "night"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "night"
+		}
+	],
+	"Bag O' Tricks": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		}
+	],
+	"Frostburn": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Metal Heavy": [
+		{
+			"area": "Lament's Roost, Level 6",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 8",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 10",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		}
+	],
+	"Frighturn": [
+		{
+			"area": "Doomborg, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "The Cornucopion, Level 2",
+			"time": "always"
+		}
+	],
+	"Blizzybody": [
+		{
+			"area": "Doomborg, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 3",
+			"time": "always"
+		}
+	],
+	"Mimic": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 3",
+			"time": "always"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Pineapple Palace, Upper Ring",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 8",
+			"time": "always"
+		}
+	],
+	"Winky": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		}
+	],
+	"Gremlin": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		}
+	],
+	"Piña Marauder": [
+		{
+			"area": "Pineapple Palace, Lower Ring",
+			"time": "always"
+		},
+		{
+			"area": "Pineapple Palace, Upper Ring",
+			"time": "always"
+		}
+	],
+	"Dracky": [
+		{
+			"area": "The Parchland",
+			"time": "night"
+		},
+		{
+			"area": "The Sogswamp",
+			"time": "night"
+		}
+	],
+	"Lunatick": [
+		{
+			"area": "The Spelunk",
+			"time": "always"
+		}
+	],
+	"Teeny Sanguini": [
+		{
+			"area": "Witherwood Plains",
+			"time": "night"
+		}
+	],
+	"Lips": [
+		{
+			"area": "Shrine of Serenity, Interior",
+			"time": "always"
+		}
+	],
+	"Bodkin Archer": [
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		}
+	],
+	"Little Devil": [
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		},
+		{
+			"area": "Shrine of Serenity, Interior",
+			"time": "always"
+		}
+	],
+	"Succubat": [
+		{
+			"area": "The Cornucopion, Basement",
+			"time": "always"
+		}
+	],
+	"See Urchin": [
+		{
+			"area": "The Sunken Ship, Lower Deck",
+			"time": "always"
+		},
+		{
+			"area": "The Sunken Ship, Upper Deck",
+			"time": "always"
+		}
+	],
+	"Dessert Demon": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Merman": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Prestidigitator (Alt)": [
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall, Level 1",
+			"time": "always"
+		}
+	],
+	"Cannonbrawler": [
+		{
+			"area": "Soleil Sands",
+			"time": "night"
+		}
+	],
+	"Bamboo Bopper": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		},
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Ogre": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Lump Shaman": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		},
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Juggular": [
+		{
+			"area": "Pineapple Palace, Upper Ring",
+			"time": "always"
+		}
+	],
+	"Gryphon": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Silvapithecus": [
+		{
+			"area": "Lament's Roost, Level 5",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 6",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 8",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 10",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 15",
+			"time": "always"
+		}
+	],
+	"Kisser": [
+		{
+			"area": "Fruit Platteau",
+			"time": "day"
+		}
+	],
+	"Boss Troll": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		}
+	],
+	"Samigina": [
+		{
+			"area": "Lament's Roost, Level 10",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		}
+	],
+	"Knight Errant": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Moosifer": [
+		{
+			"area": "Doomborg, Level 3",
+			"time": "always"
+		}
+	],
+	"Bilhaw": [
+		{
+			"area": "Lament's Roost, Level 15",
+			"time": "always"
+		}
+	],
+	"Jerkules": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		}
+	],
+	"Putrefido": [
+		{
+			"area": "Shiden's Terraces",
+			"time": "night"
+		}
+	],
+	"Skeleton": [
+		{
+			"area": "The Spelunk",
 			"time": "always"
 		}
 	],
 	"Stump Chump": [
 		{
-			"area": "KarekiWetland",
+			"area": "The Sogswamp",
 			"time": "night"
 		}
 	],
-	"Teeny Sanguini": [
+	"Ghost": [
 		{
-			"area": "KarekiPlain",
+			"area": "The Parchland",
 			"time": "night"
 		}
 	],
-	"Toady": [
+	"Skipper": [
 		{
-			"area": "KarekiShrineB1F",
+			"area": "The Parchland",
 			"time": "always"
 		},
 		{
-			"area": "KarekiWetland",
+			"area": "Witherwood Plains",
+			"time": "always"
+		}
+	],
+	"Firespirit": [
+		{
+			"area": "Grave Grove",
+			"time": "always"
+		},
+		{
+			"area": "Shiden's Terraces",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		}
+	],
+	"Scarfish": [
+		{
+			"area": "Soleil Sands",
+			"time": "night"
+		}
+	],
+	"Walking Corpse": [
+		{
+			"area": "The Cornucopion, Basement",
+			"time": "always"
+		}
+	],
+	"Shadow": [
+		{
+			"area": "Soleil Sands",
+			"time": "always"
+		},
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"Skullrider": [
+		{
+			"area": "Memory Hall Gardens",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall, Basement",
+			"time": "always"
+		}
+	],
+	"Monolog": [
+		{
+			"area": "The Growing Plains",
+			"time": "night"
+		}
+	],
+	"Muddy Hand": [
+		{
+			"area": "Shrine of Serenity, Interior",
+			"time": "always"
+		}
+	],
+	"Mouldfish": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "always"
+		}
+	],
+	"King Kelp": [
+		{
+			"area": "Tourbillon Seabed",
+			"time": "night"
+		}
+	],
+	"Grinferno": [
+		{
+			"area": "Grave Grove",
+			"time": "night"
+		}
+	],
+	"Skeleton Soldier": [
+		{
+			"area": "Doomborg, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Doomborg, Level 3",
+			"time": "always"
+		}
+	],
+	"Treeface": [
+		{
+			"area": "The Sogswamp",
+			"time": "always"
+		}
+	],
+	"Bona Constrictor": [
+		{
+			"area": "Memory Hall, Basement",
+			"time": "always"
+		}
+	],
+	"Wisp-O'-Smoke": [
+		{
+			"area": "Mount Snorfjall",
+			"time": "night"
+		}
+	],
+	"Phantom Fencer": [
+		{
+			"area": "Lament's Roost, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 3",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 5",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 6",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		}
+	],
+	"Soulspawn": [
+		{
+			"area": "Memory Hall Gardens",
+			"time": "night"
+		}
+	],
+	"Wight Watchman": [
+		{
+			"area": "Memory Hall, Level 1",
+			"time": "always"
+		},
+		{
+			"area": "Memory Hall, Basement",
+			"time": "always"
+		}
+	],
+	"Night Sneaker": [
+		{
+			"area": "Jokull Glacier",
+			"time": "night"
+		},
+		{
+			"area": "Klakatorf Icefield",
+			"time": "night"
+		}
+	],
+	"Bone Idol": [
+		{
+			"area": "Lament's Roost, Level 2",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 3",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 5",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 6",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 8",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 10",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		}
+	],
+	"Discombombulator": [
+		{
+			"area": "Jokull Glacier",
+			"time": "always"
+		},
+		{
+			"area": "Mount Snorfjall",
+			"time": "always"
+		}
+	],
+	"Hades Helm": [
+		{
+			"area": "The Growing Plains",
+			"time": "always"
+		},
+		{
+			"area": "Fruit Platteau",
+			"time": "always"
+		},
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Soy Soldier": [
+		{
+			"area": "Lake Nectarine",
+			"time": "always"
+		}
+	],
+	"Skellyfish": [
+		{
+			"area": "Lament's Roost, Level 6",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 8",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 10",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 12",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 14",
+			"time": "always"
+		}
+	],
+	"Bone Baron": [
+		{
+			"area": "Lament's Roost, Level 11",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 14",
+			"time": "always"
+		},
+		{
+			"area": "Lament's Roost, Level 15",
 			"time": "always"
 		}
 	]

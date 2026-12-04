@@ -247,9 +247,9 @@
 				"fr": "Utilise un quart des PM restants pour infliger des dégâts de sort de lumière à un ennemi, dans une version plus faible d'un sort extrême. Plus le monstre dispose de PM au moment du lancer, plus les dégâts sont importants."
 			},
 			"mp": 25,
-			"mpType": "percentage",
 			"target": "Single Enemy",
-			"elements": ["light"]
+			"elements": ["light"],
+			"mpType": "percentage"
 		},
 		"Heal": {
 			"en": "Heal",
@@ -610,8 +610,8 @@
 				"fr": "Tue tous les ennemis, mais coûte la vie à son utilisateur. Ce dernier ne peut pas être ressuscité lors du combat. Plus les PM de celui qui lance le sort sont élevés, plus ce sort a de chances de réussir."
 			},
 			"mp": 100,
-			"mpType": "percentage",
-			"target": "All Enemies"
+			"target": "All Enemies",
+			"mpType": "percentage"
 		},
 		"Flame Slash": {
 			"en": "Flame Slash",
@@ -632,16 +632,6 @@
 			"mp": 2,
 			"target": "Single Enemy",
 			"elements": ["wind"]
-		},
-		"Kacrackle Slash": {
-			"en": "Kacrackle Slash",
-			"desc": {
-				"en": "Inflicts minor ice-elemental slashing damage on a single enemy.",
-				"fr": "Inflige de légers dégâts cinglants de glace à un ennemi."
-			},
-			"mp": 2,
-			"target": "Single Enemy",
-			"elements": ["freeze"]
 		},
 		"Lightning Slash": {
 			"en": "Lightning Slash",
@@ -918,16 +908,6 @@
 			"target": "Single Enemy",
 			"elements": ["confusion", "sleep"]
 		},
-		"Cyclown": {
-			"en": "Cyclown",
-			"desc": {
-				"en": "Inflicts minor wind-elemental damage on a single enemy.",
-				"fr": "Inflige de légers dégâts de vent à un ennemi."
-			},
-			"mp": 4,
-			"target": "Single Enemy",
-			"elements": ["wind"]
-		},
 		"Thin Air": {
 			"en": "Thin Air",
 			"desc": {
@@ -993,6 +973,7 @@
 			},
 			"mp": 2,
 			"target": "All Enemies",
+			"elements": ["bedazzle"],
 			"effect": "Accuracy Down"
 		},
 		"Dazzleflash": {
@@ -1251,7 +1232,7 @@
 				"fr": "Danse qui inflige des dégâts à des ennemis au hasard, de 3 à 7 fois en tout."
 			},
 			"mp": 15,
-			"target": "All Enemies"
+			"target": "Random Enemies"
 		},
 		"Weird Dance": {
 			"en": "Weird Dance",
@@ -1477,14 +1458,14 @@
 				"en": "Inflicts light-elemental damage on enemies at random, 4 to 12 times in total.",
 				"fr": "Inflige des dégâts de lumière à des ennemis au hasard, pour un total de 4 à 12 fois."
 			},
-			"mp": 100,
+			"mp": 24,
 			"target": "Random Enemies",
 			"elements": ["light"]
 		},
 		"Multifists": {
 			"en": "Multifists",
 			"desc": {
-				"en": "A punching technique that damages enemies at random, 4 times in total",
+				"en": "A punching technique that damages enemies at random, 4 times in total.",
 				"fr": "Technique de frappe qui inflige des dégâts à des ennemis au hasard, pour un total de 4 fois."
 			},
 			"mp": 20,
@@ -1497,8 +1478,8 @@
 				"fr": "Soigne ou ressuscite tous les alliés, y compris ceux en réserve, mais coûte la vie à son utilisateur. Ce dernier ne peut pas être ressuscité lors de ce combat."
 			},
 			"mp": 100,
-			"mpType": "all-with-min",
-			"target": "All Allies"
+			"target": "All Other Allies and Reserves",
+			"mpType": "all-with-min"
 		},
 		"Kafuddle": {
 			"en": "Kafuddle",
@@ -1516,17 +1497,17 @@
 				"en": "Inflicts outrageous electrical damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
 				"fr": "Inflige de monstrueux dégâts de foudre à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts infligés seront importants."
 			},
-			"mp": 56,
+			"mp": 40,
 			"target": "All Enemies",
 			"elements": ["thunder"]
 		},
 		"Gigacross": {
 			"en": "Gigacross",
 			"desc": {
-				"en": "An extreme sword attack that inflicts extreme electrical damage 2 times in a row on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
+				"en": "An audacious sword attack that inflicts extreme electrical damage 2 times in a row on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
 				"fr": "Inflige d'impressionnants dégâts de foudre 2 fois de suite à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts infligés seront importants."
 			},
-			"mp": 80,
+			"mp": 60,
 			"target": "All Enemies",
 			"elements": ["thunder"]
 		},
@@ -1536,7 +1517,7 @@
 				"en": "Inflicts extreme dark-elemental damage 2 times in a row on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
 				"fr": "Inflige d'impressionnants dégâts de ténèbres 2 fois de suite à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts infligés seront importants."
 			},
-			"mp": 80,
+			"mp": 60,
 			"target": "All Enemies",
 			"elements": ["darkness"]
 		},
@@ -1572,12 +1553,12 @@
 		"Kerplunk Dance": {
 			"en": "Kerplunk Dance",
 			"desc": {
-				"en": "A dance that heals or resurrects all allies, including reserves, but at the cost of the user's life. The user cannot be resurrected in the same battle.",
+				"en": "A dance that heals or resurrects all allies, including reserves, but at the cost of the caster's life. If used, the caster cannot be resurrected in the same battle.",
 				"fr": "Danse qui soigne ou ressuscite tous les alliés, y compris les réservistes, mais coûte la vie à son utilisateur. Ce dernier ne peut pas être ressuscité lors du même combat."
 			},
 			"mp": 100,
-			"mpType": "all-with-min",
-			"target": "All Allies"
+			"target": "All Other Allies and Reserves",
+			"mpType": "all-with-min"
 		},
 		"Fan Dango": {
 			"en": "Fan Dango",
@@ -1595,9 +1576,9 @@
 				"fr": "Absorbe des PM à des ennemis au hasard, 4 fois en tout."
 			},
 			"mp": 50,
-			"mpType": "percentage",
 			"target": "Random Enemies",
-			"elements": ["drain_mp"]
+			"elements": ["drain_mp"],
+			"mpType": "percentage"
 		},
 		"Bounce": {
 			"en": "Bounce",
@@ -1644,8 +1625,7 @@
 				"en": "Damages all enemies. Highly effective against enemies that are asleep or confused.",
 				"fr": "Inflige des dégâts à tous les ennemis. Particulièrement efficace contre les ennemis endormis ou désorientés."
 			},
-			"mp": 0,
-			"mpType": "all-with-min",
+			"mp": 26,
 			"target": "All Enemies",
 			"elements": ["sleep", "confusion"]
 		},
@@ -1665,8 +1645,7 @@
 				"en": "Lets out a bloodcurdling shout that inflicts medium damage on all enemies and occasionally stuns them for 1 turn.",
 				"fr": "Laisse s'échapper un cri à glacer le sang qui inflige des dégâts à tous les ennemis et les étourdit parfois pendant 1 tour."
 			},
-			"mp": 0,
-			"mpType": "all-with-min",
+			"mp": 12,
 			"target": "All Enemies",
 			"elements": ["rest"]
 		},
@@ -1683,7 +1662,7 @@
 		"Grim Breath": {
 			"en": "Grim Breath",
 			"desc": {
-				"en": "Inflicts outrageous dark-elemental breath damage on all enemies",
+				"en": "Inflicts outrageous dark-elemental breath damage on all enemies.",
 				"fr": "Inflige de monstrueux dégâts de souffle de ténèbres à tous les ennemis."
 			},
 			"mp": 80,
@@ -1703,7 +1682,7 @@
 		"Hotstepper": {
 			"en": "Hotstepper",
 			"desc": {
-				"en": "A dance that inflicts extreme fire-elemental damage on all enemies. The higher ther user's level, the greater the damage that will be inflicted.",
+				"en": "A dance that inflicts extreme fire-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
 				"fr": "Danse qui inflige d'impressionnants dégâts de feu à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
 			},
 			"mp": 30,
@@ -1713,7 +1692,7 @@
 		"Mirror Moves": {
 			"en": "Mirror Moves",
 			"desc": {
-				"en": "A secret technique that copies an enemy's dance moves step-for-step, effectively reflecting their dance back at them. Protects all allies once only.",
+				"en": "A dance that reflects other dances back at the enemy. Protects all allies once only.",
 				"fr": "Technique secrète reproduisant fidèlement les pas de danse d'un ennemi, lui renvoyant sa danse. Protège tous les alliés uniquement une fois."
 			},
 			"mp": 32,
@@ -1732,7 +1711,7 @@
 		"Butterfly Bop": {
 			"en": "Butterfly Bop",
 			"desc": {
-				"en": "A dance that summons countless butterflies from the aether to attack all enemies. The higher the user's agility, the greter the damage that will be inflicted.",
+				"en": "A dance that damages all enemies with a flutter of exquisite phantom butterflies. Higher agility increases damage output.",
 				"fr": "Danse qui invoque du néant d'innombrables papillons pour attaquer tous les ennemis. Plus l'agilité de l'utilisateur est élevée, plus les dégâts sont importants."
 			},
 			"mp": 15,
@@ -1769,10 +1748,10 @@
 		"Big Banga": {
 			"en": "Big Banga",
 			"desc": {
-				"en": "Inflicts outrageous explosive damange on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
+				"en": "Inflicts outrageous explosive damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
 				"fr": "Inflige de monstrueux dégâts d'explosion à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
 			},
-			"mp": 36,
+			"mp": 52,
 			"target": "All Enemies",
 			"elements": ["explosion"]
 		},
@@ -1807,18 +1786,18 @@
 		"Magic Burst": {
 			"en": "Magic Burst",
 			"desc": {
-				"en": "Uses all remaining MP to inflict extreme light-elemental damage on all enemies. The more MP the monster has at the time of casting, the greater the damage will be.",
+				"en": "Uses all remaining MP to inflict massive light-elemental spell damage on all enemies. The more MP the monster has at the time of casting, the greater the damage will be.",
 				"fr": "Utilise tous les PM restants pour infliger des dégâts de lumière extrêmes à tous les ennemis. Plus le monstre dispose de PM au moment du lancer, plus les dégâts sont importants."
 			},
 			"mp": 100,
-			"mpType": "percentage",
 			"target": "All Enemies",
-			"elements": ["light"]
+			"elements": ["light"],
+			"mpType": "percentage"
 		},
 		"Pearly Gates": {
 			"en": "Pearly Gates",
 			"desc": {
-				"en": "Inflicts extreme light-elemental spell damage on all enemies. Highly effecetive against monsters in the undead family.",
+				"en": "Inflicts extreme light-elemental spell damage on all enemies. Highly effective against monsters in the undead family.",
 				"fr": "Inflige d'impressionnants dégâts de lumière à tous les ennemis. Particulièrement efficace contre les monstres de la famille des morts-vivants."
 			},
 			"mp": 60,
@@ -1838,7 +1817,7 @@
 		"Boulder Toss": {
 			"en": "Boulder Toss",
 			"desc": {
-				"en": "Inflicts extreme earth-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted.",
+				"en": "Inflicts extreme earth-elemental damage on all enemies. A higher level increases damage output.",
 				"fr": "Inflige d'impressionnants dégâts de terre à tous les ennemis. Plus le niveau de l'utilisateur est élevé, plus les dégâts sont importants."
 			},
 			"mp": 36,
@@ -1879,7 +1858,7 @@
 				"en": "Inflicts medium fire-elemental damage on all enemies.",
 				"fr": "Inflige des dégâts de feu à tous les ennemis."
 			},
-			"mp": 4,
+			"mp": 12,
 			"target": "All Enemies",
 			"elements": ["fire"]
 		},
@@ -1917,7 +1896,8 @@
 				"en": "A punching technique that inflicts ice-elemental damage on enemies at random, 4 times in total."
 			},
 			"mp": 20,
-			"target": "Random Enemies"
+			"target": "Random Enemies",
+			"elements": ["freeze"]
 		},
 		"Buffer Zone": {
 			"en": "Buffer Zone",
@@ -1933,7 +1913,8 @@
 				"en": "Inflicts minor fire-elemental damage on one enemy."
 			},
 			"mp": 4,
-			"target": "Single Enemy"
+			"target": "Single Enemy",
+			"elements": ["fire"]
 		},
 		"Metal Slash": {
 			"en": "Metal Slash",
@@ -1957,7 +1938,8 @@
 				"en": "Inflicts minor water-elemental damage on one enemy."
 			},
 			"mp": 4,
-			"target": "Single Enemy"
+			"target": "Single Enemy",
+			"elements": ["water"]
 		},
 		"Splash Damage": {
 			"en": "Splash Damage",
@@ -1965,7 +1947,8 @@
 				"en": "Inflicts medium water-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
 			},
 			"mp": 12,
-			"target": "All Enemies"
+			"target": "All Enemies",
+			"elements": ["water"]
 		},
 		"Propeller Blade": {
 			"en": "Propeller Blade",
@@ -1973,7 +1956,8 @@
 				"en": "A punching technique that inflicts minor wind-elemental damage 2 times in a row on a single enemy."
 			},
 			"mp": 20,
-			"target": "Single Enemy"
+			"target": "Single Enemy",
+			"elements": ["wind"]
 		},
 		"Seasplitter": {
 			"en": "Seasplitter",
@@ -1981,7 +1965,8 @@
 				"en": "A slashing attack that inflicts medium water-elemental damage on all enemies."
 			},
 			"mp": 15,
-			"target": "All Enemies"
+			"target": "All Enemies",
+			"elements": ["water"]
 		},
 		"Snow Globe": {
 			"en": "Snow Globe",
@@ -1989,7 +1974,8 @@
 				"en": "Inflicts minor ice-elemental damage on one enemy."
 			},
 			"mp": 4,
-			"target": "Single Enemy"
+			"target": "Single Enemy",
+			"elements": ["freeze"]
 		},
 		"Armour Harmer": {
 			"en": "Armour Harmer",
@@ -2005,7 +1991,196 @@
 				"en": "A slashing attack that inflicts medium ice-elemental damage on all enemies and occasionally stuns them for 1 turn."
 			},
 			"mp": 27,
+			"target": "All Enemies",
+			"elements": ["freeze"]
+		},
+		"Black Light": {
+			"en": "Black Light",
+			"desc": {
+				"en": "Bathes all enemies in a baleful light, lowering their resistances for 2 to 5 turns."
+			},
+			"mp": 10,
 			"target": "All Enemies"
+		},
+		"Blossom Blitz": {
+			"en": "Blossom Blitz",
+			"desc": {
+				"en": "A dance that inflicts medium damage on all enemies and occasionally lowers their resistances and accuracy."
+			},
+			"mp": 20,
+			"target": "All Enemies"
+		},
+		"Confusing Twist": {
+			"en": "Confusing Twist",
+			"desc": {
+				"en": "Inflicts damage on all enemies and occasionally confuses them for 2 to 5 turns."
+			},
+			"mp": 46,
+			"target": "All Enemies"
+		},
+		"Cosmic Breathing": {
+			"en": "Cosmic Breathing",
+			"desc": {
+				"en": "Inflicts outrageous breath damage on all enemies, regardless of whether an enemy is defending, protecting allies, or avoiding attacks, and occasionally reduces their resistances for 2 to 5 turns."
+			},
+			"mp": 80,
+			"target": "All Enemies"
+		},
+		"Cremate": {
+			"en": "Cremate",
+			"desc": {
+				"en": "Inflicts outrageous fire-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+			},
+			"mp": 36,
+			"target": "All Enemies",
+			"elements": ["fire"]
+		},
+		"Critical Gambit": {
+			"en": "Critical Gambit",
+			"desc": {
+				"en": "A smashing attack that targets enemies at random, 4 times in total. Each strike has a high likelihood of missing, but an increased chance of inflicting a critical hit when it succeeds."
+			},
+			"mp": 24,
+			"target": "Random Enemies"
+		},
+		"Doomstare": {
+			"en": "Doomstare",
+			"desc": {
+				"en": "Inflicts outrageous dark-elemental damage on all enemies and occasionally renders them incapable of being revived for 2-5 turns."
+			},
+			"mp": 64,
+			"target": "All Enemies",
+			"elements": ["darkness"]
+		},
+		"Frizz Cracker": {
+			"en": "Frizz Cracker",
+			"desc": {
+				"en": "Inflicts extreme fire- or ice-elemental spell damage on one enemy. The attack assumes whichever elemental type the target is least resistant to."
+			},
+			"mp": 80,
+			"target": "Single Enemy",
+			"elements": ["fire", "freeze"]
+		},
+		"Frost Slash": {
+			"en": "Frost Slash",
+			"desc": {
+				"en": "A slashing attack that inflicts minor ice-elemental damage on a single enemy."
+			},
+			"mp": 2,
+			"target": "Single Enemy",
+			"elements": ["freeze"]
+		},
+		"Hand of God": {
+			"en": "Hand of God",
+			"desc": {
+				"en": "A punching technique that inflicts major light-elemental damage on a single enemy."
+			},
+			"mp": 15,
+			"target": "Single Enemy",
+			"elements": ["light"]
+		},
+		"Hawkeye Claw": {
+			"en": "Hawkeye Claw",
+			"desc": {
+				"en": "A punching technique that inflicts damage on a single enemy, regardless of whether the enemy is defending, protecting allies, or avoiding attacks."
+			},
+			"mp": 8,
+			"target": "Single Enemy"
+		},
+		"Maelstrom": {
+			"en": "Maelstrom",
+			"desc": {
+				"en": "Inflicts major water-elemental spell damage on all enemies and occasionally stuns them for 1 turn."
+			},
+			"mp": 25,
+			"target": "All Enemies",
+			"elements": ["water"]
+		},
+		"Pinpoint Punch": {
+			"en": "Pinpoint Punch",
+			"desc": {
+				"en": "A slashing attack that inflicts medium damage on all enemies and bypasses the effects of their traits."
+			},
+			"mp": 12,
+			"target": "All Enemies"
+		},
+		"Prezing": {
+			"en": "Prezing",
+			"desc": {
+				"en": "Allows a single ally to return to life one time should they later die in battle."
+			},
+			"mp": 60,
+			"target": "Single Ally"
+		},
+		"Rake 'n' Break": {
+			"en": "Rake 'n' Break",
+			"desc": {
+				"en": "A punching technique that inflicts damage on a single enemy and removes most beneficial effects it may be enjoying."
+			},
+			"mp": 15,
+			"target": "Single Enemy"
+		},
+		"Scathing Comet": {
+			"en": "Scathing Comet",
+			"desc": {
+				"en": "Inflicts outrageous earth-elemental or explosive breath damage on all enemies. The attack assumes whichever elemental type each target is least resistant to."
+			},
+			"mp": 80,
+			"target": "All Enemies",
+			"elements": ["earth", "explosion"]
+		},
+		"Slowstorm": {
+			"en": "Slowstorm",
+			"desc": {
+				"en": "Inflicts outrageous ice-elemental damage on all enemies and occasionally lowers their agility for 4 to 7 turns."
+			},
+			"mp": 55,
+			"target": "All Enemies",
+			"elements": ["freeze"]
+		},
+		"Solar Flair": {
+			"en": "Solar Flair",
+			"desc": {
+				"en": "A slashing attack that inflicts either medium light- or dark-elemental damage on all enemies. The attack assumes whichever elemental type each target is least resistant to."
+			},
+			"mp": 40,
+			"target": "All Enemies",
+			"elements": ["light", "darkness"]
+		},
+		"Storm Dance": {
+			"en": "Storm Dance",
+			"desc": {
+				"en": "Inflicts outrageous wind-elemental or electrical damage on all enemies. The attack assumes whichever elemental type each target is least resistant to. The higher the user's level, the greater the damage that will be inflicted."
+			},
+			"mp": 50,
+			"target": "All Enemies",
+			"elements": ["wind", "thunder"]
+		},
+		"Uncharity Ball": {
+			"en": "Uncharity Ball",
+			"desc": {
+				"en": "Inflicts extreme damage on enemies at random, 4 times in total, and occasionally status ailments as well."
+			},
+			"mp": 42,
+			"target": "Random Enemies"
+		},
+		"Wind Shear": {
+			"en": "Wind Shear",
+			"desc": {
+				"en": "Inflicts outrageous wind-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+			},
+			"mp": 36,
+			"target": "All Enemies",
+			"elements": ["wind"]
+		},
+		"Wind Sickles": {
+			"en": "Wind Sickles",
+			"desc": {
+				"en": "Inflicts minor wind-elemental damage on a single enemy."
+			},
+			"mp": 4,
+			"target": "Single Enemy",
+			"elements": ["wind"]
 		}
 	},
 	"talents": {
@@ -2313,12 +2488,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Max. MP +16",
-				"Wisdom +16",
-				"Ultra Spellbinder",
-				"Auto-Cadabra"
-			]
+			"traits": ["Max. MP +16", "Wisdom +16", "Ultra Spellbinder", "Auto-Cadabra"]
 		},
 		"Antimagician": {
 			"moves": [
@@ -2844,7 +3014,7 @@
 					"sp": 20
 				},
 				{
-					"move": "Kacrackle Slash",
+					"move": "Frost Slash",
 					"sp": 30
 				},
 				{
@@ -2975,7 +3145,7 @@
 					"sp": 50
 				},
 				{
-					"move": "Cyclown",
+					"move": "Wind Sickles",
 					"sp": 70
 				},
 				{
@@ -3016,7 +3186,7 @@
 					"sp": 50
 				},
 				{
-					"move": "Cyclown",
+					"move": "Wind Sickles",
 					"sp": 70
 				},
 				{
@@ -3272,12 +3442,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Max. HP +8",
-				"Defence +16",
-				"Ultra Clear Thinker",
-				"Auto-Restora"
-			]
+			"traits": ["Max. HP +8", "Defence +16", "Ultra Clear Thinker", "Auto-Restora"]
 		},
 		"Crack Afficionado": {
 			"moves": [
@@ -3286,7 +3451,7 @@
 					"sp": 3
 				},
 				{
-					"move": "Kacrackle Slash",
+					"move": "Frost Slash",
 					"sp": 10
 				},
 				{
@@ -3762,12 +3927,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Max. HP +8",
-				"Max. MP +16",
-				"Ultra Death Defier",
-				"Auto-Restora"
-			]
+			"traits": ["Max. HP +8", "Max. MP +16", "Ultra Death Defier", "Auto-Restora"]
 		},
 		"Debilitation Ducker": {
 			"moves": [
@@ -4172,12 +4332,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Max. MP +16",
-				"Agility +8",
-				"Ultra Drain Blocker",
-				"Auto-Cadabra"
-			]
+			"traits": ["Max. MP +16", "Agility +8", "Ultra Drain Blocker", "Auto-Cadabra"]
 		},
 		"Enfeebler": {
 			"moves": [
@@ -4334,7 +4489,7 @@
 		"Freeze Popper": {
 			"moves": [
 				{
-					"move": "Kacrackle Slash",
+					"move": "Frost Slash",
 					"sp": 10
 				},
 				{
@@ -4372,7 +4527,7 @@
 		"Freezer Burner": {
 			"moves": [
 				{
-					"move": "Kacrackle Slash",
+					"move": "Frost Slash",
 					"sp": 10
 				},
 				{
@@ -4533,7 +4688,7 @@
 					"sp": 3
 				},
 				{
-					"move": "Kacrackle Slash",
+					"move": "Frost Slash",
 					"sp": 10
 				},
 				{
@@ -4745,7 +4900,7 @@
 					"sp": 30
 				},
 				{
-					"move": "Cyclown",
+					"move": "Wind Sickles",
 					"sp": 50
 				},
 				{
@@ -5980,12 +6135,7 @@
 					"sp": 150
 				}
 			],
-			"traits": [
-				"Max. HP +8",
-				"Max. MP +16",
-				"Ultra Antitoxidant",
-				"Auto-Restora"
-			]
+			"traits": ["Max. HP +8", "Max. MP +16", "Ultra Antitoxidant", "Auto-Restora"]
 		},
 		"Polariser": {
 			"moves": [
@@ -6556,7 +6706,7 @@
 		"Soggy Slasher": {
 			"moves": [
 				{
-					"move": "Kacrackle Slash",
+					"move": "Frost Slash",
 					"sp": 3
 				},
 				{
@@ -7581,7 +7731,7 @@
 					"sp": 30
 				},
 				{
-					"move": "Cyclown",
+					"move": "Wind Sickles",
 					"sp": 50
 				},
 				{
@@ -7906,6 +8056,7648 @@
 				}
 			],
 			"traits": ["Wisdom +16", "Max. MP +16", "Ultra Zap Ward", "Castslasher"]
+		},
+		"Aamon": {
+			"moves": [
+				{
+					"move": "Kaswoosh",
+					"sp": 10
+				},
+				{
+					"move": "Meditation",
+					"sp": 20
+				},
+				{
+					"move": "Katoxle",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +8",
+					"sp": 50
+				},
+				{
+					"move": "Kaboom",
+					"sp": 70
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 85
+				},
+				{
+					"move": "Bounce",
+					"sp": 100
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 120
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 150
+				},
+				{
+					"move": "Kacrackle",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +8", "Auto-Restora"]
+		},
+		"Agent Provocateur": {
+			"moves": [
+				{
+					"move": "Confusion Attack",
+					"sp": 3
+				},
+				{
+					"move": "Sizzle",
+					"sp": 10
+				},
+				{
+					"move": "Midheal",
+					"sp": 20
+				},
+				{
+					"move": "Black Breath",
+					"sp": 30
+				},
+				{
+					"move": "Kazam",
+					"sp": 50
+				},
+				{
+					"move": "Multiheal",
+					"sp": 70
+				},
+				{
+					"move": "Power Surge",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Clear Thinker",
+					"sp": 100
+				},
+				{
+					"move": "Kasizzle",
+					"sp": 120
+				}
+			],
+			"traits": ["Ultra Clear Thinker"]
+		},
+		"Airhead": {
+			"moves": [
+				{
+					"move": "Snooze",
+					"sp": 3
+				},
+				{
+					"move": "Thin Air",
+					"sp": 10
+				},
+				{
+					"move": "Stomp",
+					"sp": 20
+				},
+				{
+					"move": "Lightning",
+					"sp": 30
+				},
+				{
+					"move": "Seethe",
+					"sp": 50
+				},
+				{
+					"move": "Max. MP +24",
+					"sp": 70
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 85
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 100
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 120
+				},
+				{
+					"move": "Big Banga",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +24"]
+		},
+		"Alabast Dragon": {
+			"moves": [
+				{
+					"move": "Zapple",
+					"sp": 10
+				},
+				{
+					"move": "Multiheal",
+					"sp": 20
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 30
+				},
+				{
+					"move": "Kazap",
+					"sp": 50
+				},
+				{
+					"move": "Pearly Gates",
+					"sp": 70
+				},
+				{
+					"move": "Ultra Zap Ward",
+					"sp": 85
+				},
+				{
+					"move": "Gigagash",
+					"sp": 100
+				},
+				{
+					"move": "Omniheal",
+					"sp": 120
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Zap Ward"]
+		},
+		"Alizarin": {
+			"moves": [
+				{
+					"move": "Deceleratle",
+					"sp": 10
+				},
+				{
+					"move": "Ultra Splish Ward",
+					"sp": 20
+				},
+				{
+					"move": "Ultra Visionary",
+					"sp": 30
+				},
+				{
+					"move": "Seasplitter",
+					"sp": 50
+				},
+				{
+					"move": "Tidal Wave",
+					"sp": 70
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 85
+				},
+				{
+					"move": "Scorch",
+					"sp": 100
+				},
+				{
+					"move": "Ice Age",
+					"sp": 120
+				},
+				{
+					"move": "Maelstrom",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Splish Ward", "Ultra Visionary"]
+		},
+		"Ally of Convenience": {
+			"moves": [
+				{
+					"move": "Heal",
+					"sp": 3
+				},
+				{
+					"move": "Gust Slash",
+					"sp": 10
+				},
+				{
+					"move": "Max. HP +4",
+					"sp": 20
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 30
+				},
+				{
+					"move": "Knuckle Sandwich",
+					"sp": 50
+				},
+				{
+					"move": "Midheal",
+					"sp": 70
+				},
+				{
+					"move": "Miracle Slash",
+					"sp": 85
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 100
+				}
+			],
+			"traits": ["Max. HP +4", "Auto-Restora"]
+		},
+		"Altruist": {
+			"moves": [
+				{
+					"move": "Dodgy Dance",
+					"sp": 10
+				},
+				{
+					"move": "Intense Defence",
+					"sp": 20
+				},
+				{
+					"move": "Mist Me",
+					"sp": 30
+				},
+				{
+					"move": "Selflessness",
+					"sp": 50
+				},
+				{
+					"move": "Meditation",
+					"sp": 75
+				},
+				{
+					"move": "Right as Rain",
+					"sp": 100
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 200
+				}
+			]
+		},
+		"Anaesthetist": {
+			"moves": [
+				{
+					"move": "Numb",
+					"sp": 3
+				},
+				{
+					"move": "Tongue Lashing",
+					"sp": 10
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 20
+				},
+				{
+					"move": "Paralysing Punch",
+					"sp": 30
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 50
+				},
+				{
+					"move": "Parallax",
+					"sp": 70
+				},
+				{
+					"move": "Kanumb",
+					"sp": 85
+				},
+				{
+					"move": "Tongue Bashing",
+					"sp": 100
+				}
+			]
+		},
+		"Annihilator": {
+			"moves": [
+				{
+					"move": "Fire Breath",
+					"sp": 3
+				},
+				{
+					"move": "Sandstorm",
+					"sp": 10
+				},
+				{
+					"move": "Attack Attacker",
+					"sp": 20
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 30
+				},
+				{
+					"move": "Multifists",
+					"sp": 50
+				},
+				{
+					"move": "Roundhouse Kick",
+					"sp": 70
+				},
+				{
+					"move": "Inferno",
+					"sp": 85
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 100
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 120
+				}
+			]
+		},
+		"Archeagle Lucifus": {
+			"moves": [
+				{
+					"move": "Insulatle",
+					"sp": 10
+				},
+				{
+					"move": "Shining Shot",
+					"sp": 20
+				},
+				{
+					"move": "Omniheal",
+					"sp": 30
+				},
+				{
+					"move": "Kazing",
+					"sp": 50
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 70
+				},
+				{
+					"move": "Kerplunk",
+					"sp": 85
+				},
+				{
+					"move": "Blossom Blitz",
+					"sp": 100
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 120
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 150
+				},
+				{
+					"move": "Cosmic Breathing",
+					"sp": 200
+				}
+			]
+		},
+		"Archeagle Michelos": {
+			"moves": [
+				{
+					"move": "Blessed Breath",
+					"sp": 10
+				},
+				{
+					"move": "Moreheal",
+					"sp": 20
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 30
+				},
+				{
+					"move": "Hand of God",
+					"sp": 50
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 70
+				},
+				{
+					"move": "Prezing",
+					"sp": 85
+				},
+				{
+					"move": "Pearly Gates",
+					"sp": 100
+				},
+				{
+					"move": "Kazapple",
+					"sp": 120
+				},
+				{
+					"move": "Big Banga",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 200
+				}
+			]
+		},
+		"Baramos": {
+			"moves": [
+				{
+					"move": "Fuddle",
+					"sp": 10
+				},
+				{
+					"move": "Kafrizz",
+					"sp": 20
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 30
+				},
+				{
+					"move": "Boulder Toss",
+					"sp": 50
+				},
+				{
+					"move": "Kafuddle",
+					"sp": 70
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 85
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 100
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 120
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +16", "Auto-Restora"]
+		},
+		"Barbarus": {
+			"moves": [
+				{
+					"move": "Black Breath",
+					"sp": 10
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 20
+				},
+				{
+					"move": "Roundhouse Kick",
+					"sp": 30
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 50
+				},
+				{
+					"move": "Wisdom +8",
+					"sp": 70
+				},
+				{
+					"move": "Kazammle",
+					"sp": 85
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 100
+				},
+				{
+					"move": "Max. HP +12",
+					"sp": 120
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +8", "Max. HP +12"]
+		},
+		"Berserker": {
+			"moves": [
+				{
+					"move": "Flame Slash",
+					"sp": 10
+				},
+				{
+					"move": "Lightning Slash",
+					"sp": 20
+				},
+				{
+					"move": "Seasplitter",
+					"sp": 30
+				},
+				{
+					"move": "Earthsplitter",
+					"sp": 50
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 70
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 85
+				},
+				{
+					"move": "Frost Fangs",
+					"sp": 100
+				},
+				{
+					"move": "Pinpoint Punch",
+					"sp": 120
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 150
+				},
+				{
+					"move": "Gigacross",
+					"sp": 200
+				}
+			]
+		},
+		"Bewitcher": {
+			"moves": [
+				{
+					"move": "Sweet Breath",
+					"sp": 3
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Zammle",
+					"sp": 20
+				},
+				{
+					"move": "Sultry Dance",
+					"sp": 30
+				},
+				{
+					"move": "Tap Dance",
+					"sp": 50
+				},
+				{
+					"move": "Black Light",
+					"sp": 70
+				},
+				{
+					"move": "Kafuddle",
+					"sp": 85
+				},
+				{
+					"move": "Kazam",
+					"sp": 100
+				},
+				{
+					"move": "Kanumb",
+					"sp": 120
+				},
+				{
+					"move": "Death Dance",
+					"sp": 150
+				}
+			]
+		},
+		"Bishop Ladja": {
+			"moves": [
+				{
+					"move": "Numb",
+					"sp": 10
+				},
+				{
+					"move": "Magma Blast",
+					"sp": 20
+				},
+				{
+					"move": "Hatchet Man",
+					"sp": 30
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 50
+				},
+				{
+					"move": "Kanumb",
+					"sp": 70
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 85
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 100
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 120
+				},
+				{
+					"move": "Bounce",
+					"sp": 150
+				},
+				{
+					"move": "Ice Age",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +16", "Auto-Restora"]
+		},
+		"Bjørn": {
+			"moves": [
+				{
+					"move": "War Cry",
+					"sp": 10
+				},
+				{
+					"move": "Stomp",
+					"sp": 20
+				},
+				{
+					"move": "Nature Nerfer",
+					"sp": 30
+				},
+				{
+					"move": "Beast Tamer",
+					"sp": 50
+				},
+				{
+					"move": "Kacrag",
+					"sp": 70
+				},
+				{
+					"move": "Earthsplitter",
+					"sp": 85
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 100
+				},
+				{
+					"move": "Boulder Toss",
+					"sp": 120
+				},
+				{
+					"move": "Kacraggle",
+					"sp": 150
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 200
+				}
+			],
+			"traits": ["Auto-Restora"]
+		},
+		"Blighter": {
+			"moves": [
+				{
+					"move": "Whack",
+					"sp": 3
+				},
+				{
+					"move": "Kadim",
+					"sp": 10
+				},
+				{
+					"move": "Zammle",
+					"sp": 20
+				},
+				{
+					"move": "Chilly Breath",
+					"sp": 30
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 50
+				},
+				{
+					"move": "Black Breath",
+					"sp": 70
+				},
+				{
+					"move": "Max. MP +24",
+					"sp": 85
+				},
+				{
+					"move": "Kazammle",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Zam Ward",
+					"sp": 120
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +24", "Ultra Zam Ward"]
+		},
+		"Block Aide": {
+			"moves": [
+				{
+					"move": "Buff",
+					"sp": 3
+				},
+				{
+					"move": "Attack Attacker",
+					"sp": 10
+				},
+				{
+					"move": "Bang",
+					"sp": 20
+				},
+				{
+					"move": "Stone's Throw",
+					"sp": 30
+				},
+				{
+					"move": "Kabuff",
+					"sp": 50
+				},
+				{
+					"move": "Intense Defence",
+					"sp": 70
+				},
+				{
+					"move": "Stomp",
+					"sp": 85
+				},
+				{
+					"move": "Defence +16",
+					"sp": 100
+				},
+				{
+					"move": "Kaboom",
+					"sp": 120
+				}
+			],
+			"traits": ["Defence +16"]
+		},
+		"Bobby-Dazzler": {
+			"moves": [
+				{
+					"move": "Sizzle",
+					"sp": 3
+				},
+				{
+					"move": "Miracle Slash",
+					"sp": 10
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 20
+				},
+				{
+					"move": "Max. HP +4",
+					"sp": 30
+				},
+				{
+					"move": "Brightsplitter",
+					"sp": 50
+				},
+				{
+					"move": "Moreheal",
+					"sp": 70
+				},
+				{
+					"move": "Butterfly Bop",
+					"sp": 85
+				},
+				{
+					"move": "Shining Shot",
+					"sp": 100
+				},
+				{
+					"move": "Max. MP +60",
+					"sp": 120
+				},
+				{
+					"move": "Gigagash",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +4", "Max. MP +60"]
+		},
+		"Bombshell": {
+			"moves": [
+				{
+					"move": "Bang",
+					"sp": 3
+				},
+				{
+					"move": "Stomp",
+					"sp": 8
+				},
+				{
+					"move": "Craggle",
+					"sp": 16
+				},
+				{
+					"move": "Boom",
+					"sp": 28
+				},
+				{
+					"move": "Kacrag",
+					"sp": 40
+				},
+				{
+					"move": "Kaboom",
+					"sp": 55
+				},
+				{
+					"move": "Attack +30",
+					"sp": 75
+				},
+				{
+					"move": "Multifists",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Bang Ward",
+					"sp": 120
+				},
+				{
+					"move": "Kamikazee",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +30", "Ultra Bang Ward"]
+		},
+		"Booga": {
+			"moves": [
+				{
+					"move": "Sultry Dance",
+					"sp": 10
+				},
+				{
+					"move": "Dodgy Dance",
+					"sp": 20
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 30
+				},
+				{
+					"move": "Ultra Insomniac",
+					"sp": 50
+				},
+				{
+					"move": "Blossom Blitz",
+					"sp": 70
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 85
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 100
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 120
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Insomniac"]
+		},
+		"Bottom Feeder": {
+			"moves": [
+				{
+					"move": "Zam",
+					"sp": 3
+				},
+				{
+					"move": "Dazzle",
+					"sp": 10
+				},
+				{
+					"move": "Splash",
+					"sp": 20
+				},
+				{
+					"move": "Splash Damage",
+					"sp": 30
+				},
+				{
+					"move": "Whack",
+					"sp": 50
+				},
+				{
+					"move": "Kazam",
+					"sp": 70
+				},
+				{
+					"move": "Seasplitter",
+					"sp": 85
+				},
+				{
+					"move": "Black Breath",
+					"sp": 100
+				},
+				{
+					"move": "Maelstrom",
+					"sp": 120
+				}
+			]
+		},
+		"Breath Worker": {
+			"moves": [
+				{
+					"move": "Dazzleflash",
+					"sp": 10
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 20
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 30
+				},
+				{
+					"move": "Blessed Breath",
+					"sp": 50
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 75
+				},
+				{
+					"move": "Sandy Sigh",
+					"sp": 100
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 200
+				}
+			]
+		},
+		"Calasmos": {
+			"moves": [
+				{
+					"move": "Meditation",
+					"sp": 10
+				},
+				{
+					"move": "Poison Attack",
+					"sp": 20
+				},
+				{
+					"move": "Confusion Attack",
+					"sp": 30
+				},
+				{
+					"move": "Paralysing Punch",
+					"sp": 50
+				},
+				{
+					"move": "Max. HP +8",
+					"sp": 70
+				},
+				{
+					"move": "Kaswooshle",
+					"sp": 85
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 100
+				},
+				{
+					"move": "Max. HP +12",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 150
+				},
+				{
+					"move": "Hold Fire",
+					"sp": 200
+				}
+			],
+			"traits": ["Max. HP +8", "Max. HP +12"]
+		},
+		"Captive Taster": {
+			"moves": [
+				{
+					"move": "Drain Magic",
+					"sp": 3
+				},
+				{
+					"move": "Zam",
+					"sp": 10
+				},
+				{
+					"move": "Fuddle",
+					"sp": 20
+				},
+				{
+					"move": "Fizzle",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 50
+				},
+				{
+					"move": "Confusion Attack",
+					"sp": 70
+				},
+				{
+					"move": "Chilly Breath",
+					"sp": 85
+				},
+				{
+					"move": "Zammle",
+					"sp": 100
+				}
+			],
+			"traits": ["Wisdom +16"]
+		},
+		"Charge Leader": {
+			"moves": [
+				{
+					"move": "Lightning Slash",
+					"sp": 3
+				},
+				{
+					"move": "Heal",
+					"sp": 10
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 20
+				},
+				{
+					"move": "Oomphle",
+					"sp": 30
+				},
+				{
+					"move": "Midheal",
+					"sp": 50
+				},
+				{
+					"move": "Kazap",
+					"sp": 70
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Zap Ward",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Sizz Ward",
+					"sp": 120
+				},
+				{
+					"move": "Gigagash",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Zap Ward", "Ultra Sizz Ward"]
+		},
+		"Chiron": {
+			"moves": [
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 10
+				},
+				{
+					"move": "Undead Undoer",
+					"sp": 20
+				},
+				{
+					"move": "Paralysing Punch",
+					"sp": 30
+				},
+				{
+					"move": "Lightning",
+					"sp": 50
+				},
+				{
+					"move": "Hawkeye Claw",
+					"sp": 70
+				},
+				{
+					"move": "Frost Fangs",
+					"sp": 85
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Antitoxidant",
+					"sp": 120
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 150
+				},
+				{
+					"move": "Ultra Clear Thinker",
+					"sp": 200
+				}
+			],
+			"traits": ["Ultra Antitoxidant", "Ultra Clear Thinker"]
+		},
+		"Cleric": {
+			"moves": [
+				{
+					"move": "Oomph",
+					"sp": 3
+				},
+				{
+					"move": "Attack +4",
+					"sp": 10
+				},
+				{
+					"move": "Brightsplitter",
+					"sp": 20
+				},
+				{
+					"move": "Zing",
+					"sp": 30
+				},
+				{
+					"move": "Multiheal",
+					"sp": 50
+				},
+				{
+					"move": "Starfall",
+					"sp": 70
+				},
+				{
+					"move": "Pearly Gates",
+					"sp": 85
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 100
+				},
+				{
+					"move": "Omniheal",
+					"sp": 120
+				},
+				{
+					"move": "Gigagash",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +4"]
+		},
+		"Cold Snapper": {
+			"moves": [
+				{
+					"move": "Frost Slash",
+					"sp": 3
+				},
+				{
+					"move": "Snooze",
+					"sp": 10
+				},
+				{
+					"move": "Chilly Breath",
+					"sp": 20
+				},
+				{
+					"move": "Numb",
+					"sp": 30
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 50
+				},
+				{
+					"move": "Freezing Blizzard",
+					"sp": 70
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 85
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Crack Ward",
+					"sp": 120
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Crack Ward"]
+		},
+		"Cool Customer": {
+			"moves": [
+				{
+					"move": "Kasnooze",
+					"sp": 3
+				},
+				{
+					"move": "Chilly Breath",
+					"sp": 10
+				},
+				{
+					"move": "Kanumb",
+					"sp": 20
+				},
+				{
+					"move": "Critical Meltdown",
+					"sp": 30
+				},
+				{
+					"move": "Black Breath",
+					"sp": 50
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 70
+				},
+				{
+					"move": "Withering Look",
+					"sp": 85
+				},
+				{
+					"move": "Slowstorm",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Crack Ward",
+					"sp": 120
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 150
+				}
+			],
+			"traits": ["Wisdom +16", "Ultra Crack Ward"]
+		},
+		"Corvus": {
+			"moves": [
+				{
+					"move": "Burning Breath",
+					"sp": 10
+				},
+				{
+					"move": "Seethe",
+					"sp": 20
+				},
+				{
+					"move": "Meditation",
+					"sp": 30
+				},
+				{
+					"move": "Multifists",
+					"sp": 50
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 70
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 85
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 100
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 120
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 150
+				},
+				{
+					"move": "Ice Age",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +16"]
+		},
+		"Cure-All": {
+			"moves": [
+				{
+					"move": "Heal",
+					"sp": 3
+				},
+				{
+					"move": "Kabuff",
+					"sp": 10
+				},
+				{
+					"move": "Zing",
+					"sp": 20
+				},
+				{
+					"move": "Multiheal",
+					"sp": 30
+				},
+				{
+					"move": "Right as Rain",
+					"sp": 50
+				},
+				{
+					"move": "Insulatle",
+					"sp": 70
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 85
+				},
+				{
+					"move": "Max. MP +32",
+					"sp": 100
+				},
+				{
+					"move": "Omniheal",
+					"sp": 120
+				}
+			],
+			"traits": ["Max. MP +32"]
+		},
+		"Dark Horse": {
+			"moves": [
+				{
+					"move": "Mercurial Thrust",
+					"sp": 3
+				},
+				{
+					"move": "Acceleratle",
+					"sp": 10
+				},
+				{
+					"move": "Zammle",
+					"sp": 20
+				},
+				{
+					"move": "Sandstorm",
+					"sp": 30
+				},
+				{
+					"move": "Black Breath",
+					"sp": 50
+				},
+				{
+					"move": "Agility +12",
+					"sp": 70
+				},
+				{
+					"move": "Kazam",
+					"sp": 85
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Zam Ward",
+					"sp": 120
+				},
+				{
+					"move": "Bad Hand",
+					"sp": 150
+				}
+			],
+			"traits": ["Agility +12", "Ultra Zam Ward"]
+		},
+		"Dark Knight": {
+			"moves": [
+				{
+					"move": "Zammle",
+					"sp": 3
+				},
+				{
+					"move": "Frenzy",
+					"sp": 10
+				},
+				{
+					"move": "Dazzle",
+					"sp": 20
+				},
+				{
+					"move": "Multifists",
+					"sp": 30
+				},
+				{
+					"move": "Freezing Blizzard",
+					"sp": 50
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 70
+				},
+				{
+					"move": "Kaboom",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Insomniac",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Fidget",
+					"sp": 120
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Insomniac", "Ultra Fidget"]
+		},
+		"Dark Soldier": {
+			"moves": [
+				{
+					"move": "Frost Slash",
+					"sp": 3
+				},
+				{
+					"move": "Sap",
+					"sp": 10
+				},
+				{
+					"move": "Attack Attacker",
+					"sp": 20
+				},
+				{
+					"move": "Seethe",
+					"sp": 30
+				},
+				{
+					"move": "Multislash",
+					"sp": 50
+				},
+				{
+					"move": "Anchorman",
+					"sp": 70
+				},
+				{
+					"move": "Whack",
+					"sp": 85
+				},
+				{
+					"move": "Zammle",
+					"sp": 100
+				}
+			]
+		},
+		"Demoniac": {
+			"moves": [
+				{
+					"move": "Whack",
+					"sp": 3
+				},
+				{
+					"move": "Frenzy",
+					"sp": 10
+				},
+				{
+					"move": "Zammle",
+					"sp": 20
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 30
+				},
+				{
+					"move": "Freezing Blizzard",
+					"sp": 50
+				},
+				{
+					"move": "Kazam",
+					"sp": 70
+				},
+				{
+					"move": "Ultra Clear Thinker",
+					"sp": 85
+				},
+				{
+					"move": "Kanumb",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 120
+				},
+				{
+					"move": "Slowstorm",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Clear Thinker", "Ultra Tough Customer"]
+		},
+		"Despot": {
+			"moves": [
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Frenzy",
+					"sp": 20
+				},
+				{
+					"move": "Kasap",
+					"sp": 30
+				},
+				{
+					"move": "Multifists",
+					"sp": 50
+				},
+				{
+					"move": "Scorch",
+					"sp": 70
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 100
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 120
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				},
+				{
+					"move": "Shadow Blast",
+					"sp": 200
+				}
+			]
+		},
+		"Destroyer": {
+			"moves": [
+				{
+					"move": "Undead Undoer",
+					"sp": 3
+				},
+				{
+					"move": "Helm Splitter",
+					"sp": 10
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 20
+				},
+				{
+					"move": "Death Dance",
+					"sp": 30
+				},
+				{
+					"move": "Thwack",
+					"sp": 50
+				},
+				{
+					"move": "Withering Look",
+					"sp": 70
+				},
+				{
+					"move": "Tidal Wave",
+					"sp": 85
+				},
+				{
+					"move": "Attack +48",
+					"sp": 100
+				},
+				{
+					"move": "Kamikazee",
+					"sp": 120
+				},
+				{
+					"move": "Gigagash",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +48"]
+		},
+		"Devil's Advocate": {
+			"moves": [
+				{
+					"move": "Sandstorm",
+					"sp": 3
+				},
+				{
+					"move": "Poison Breath",
+					"sp": 10
+				},
+				{
+					"move": "Sleep Attack",
+					"sp": 20
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 30
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 50
+				},
+				{
+					"move": "Sandy Sigh",
+					"sp": 70
+				},
+				{
+					"move": "Katoxle",
+					"sp": 85
+				},
+				{
+					"move": "Withering Look",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Fidget",
+					"sp": 120
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Fidget"]
+		},
+		"Dhoulmagus": {
+			"moves": [
+				{
+					"move": "Thin Air",
+					"sp": 10
+				},
+				{
+					"move": "War Cry",
+					"sp": 20
+				},
+				{
+					"move": "Multiheal",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 50
+				},
+				{
+					"move": "Kacrack",
+					"sp": 70
+				},
+				{
+					"move": "Kasizz",
+					"sp": 85
+				},
+				{
+					"move": "Boulder Toss",
+					"sp": 100
+				},
+				{
+					"move": "Kasplashle",
+					"sp": 120
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +16"]
+		},
+		"Dominator": {
+			"moves": [
+				{
+					"move": "Blessed Breath",
+					"sp": 10
+				},
+				{
+					"move": "Scorch",
+					"sp": 20
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 30
+				},
+				{
+					"move": "Defence +32",
+					"sp": 50
+				},
+				{
+					"move": "Cremate",
+					"sp": 70
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 85
+				},
+				{
+					"move": "Ice Age",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Frizz Ward",
+					"sp": 120
+				},
+				{
+					"move": "Scathing Comet",
+					"sp": 150
+				},
+				{
+					"move": "Irresistant Breath",
+					"sp": 200
+				}
+			],
+			"traits": ["Defence +32", "Ultra Frizz Ward", "Irresistant Breath"],
+			"category": "Combination",
+			"from": [["Muddlemage", "Rising Dragon"]]
+		},
+		"Doomsayer": {
+			"moves": [
+				{
+					"move": "Sandstorm",
+					"sp": 3
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 20
+				},
+				{
+					"move": "Black Light",
+					"sp": 30
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 50
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 70
+				},
+				{
+					"move": "Sandy Sigh",
+					"sp": 85
+				},
+				{
+					"move": "Death Dance",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Death Defier",
+					"sp": 120
+				},
+				{
+					"move": "Kamikazee",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Death Defier"]
+		},
+		"Duelist": {
+			"moves": [
+				{
+					"move": "Gust Slash",
+					"sp": 3
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Helm Splitter",
+					"sp": 20
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 30
+				},
+				{
+					"move": "Hatchet Man",
+					"sp": 50
+				},
+				{
+					"move": "Attack +16",
+					"sp": 70
+				},
+				{
+					"move": "Skysplitter",
+					"sp": 85
+				},
+				{
+					"move": "Pinpoint Punch",
+					"sp": 100
+				},
+				{
+					"move": "Attack +36",
+					"sp": 120
+				},
+				{
+					"move": "Gigagash",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +16", "Attack +36"]
+		},
+		"Egg of Steel": {
+			"moves": [
+				{
+					"move": "Heal",
+					"sp": 3
+				},
+				{
+					"move": "Sizz",
+					"sp": 10
+				},
+				{
+					"move": "Metal Slash",
+					"sp": 20
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 30
+				},
+				{
+					"move": "Defence +16",
+					"sp": 50
+				},
+				{
+					"move": "Kabuff",
+					"sp": 70
+				},
+				{
+					"move": "Sizzle",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 100
+				}
+			],
+			"traits": ["Defence +16", "Ultra Tough Customer"]
+		},
+		"Empath": {
+			"moves": [
+				{
+					"move": "Heal",
+					"sp": 3
+				},
+				{
+					"move": "Ping",
+					"sp": 10
+				},
+				{
+					"move": "Intense Defence",
+					"sp": 20
+				},
+				{
+					"move": "Max. HP +8",
+					"sp": 30
+				},
+				{
+					"move": "Selflessness",
+					"sp": 50
+				},
+				{
+					"move": "Moreheal",
+					"sp": 70
+				},
+				{
+					"move": "Max. MP +32",
+					"sp": 85
+				},
+				{
+					"move": "Multiheal",
+					"sp": 100
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 120
+				},
+				{
+					"move": "Gigagash",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +8", "Max. MP +32"]
+		},
+		"Enigma": {
+			"moves": [
+				{
+					"move": "Weird Dance",
+					"sp": 3
+				},
+				{
+					"move": "Victimiser",
+					"sp": 10
+				},
+				{
+					"move": "Sandstorm",
+					"sp": 20
+				},
+				{
+					"move": "Persecutter",
+					"sp": 30
+				},
+				{
+					"move": "Blunt",
+					"sp": 50
+				},
+				{
+					"move": "Tongue Bashing",
+					"sp": 70
+				},
+				{
+					"move": "Max. MP +24",
+					"sp": 85
+				},
+				{
+					"move": "Black Light",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Insomniac",
+					"sp": 120
+				},
+				{
+					"move": "Kamikazee",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +24", "Ultra Insomniac"]
+		},
+		"Enthusiast": {
+			"moves": [
+				{
+					"move": "Flame Slash",
+					"sp": 3
+				},
+				{
+					"move": "Pyre o' Fire",
+					"sp": 10
+				},
+				{
+					"move": "War Cry",
+					"sp": 20
+				},
+				{
+					"move": "Frizzle",
+					"sp": 30
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 50
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 70
+				},
+				{
+					"move": "Inferno",
+					"sp": 85
+				},
+				{
+					"move": "Magma Blast",
+					"sp": 100
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 120
+				}
+			]
+		},
+		"Environmentalist": {
+			"moves": [
+				{
+					"move": "Waterspout",
+					"sp": 3
+				},
+				{
+					"move": "Poison Attack",
+					"sp": 10
+				},
+				{
+					"move": "Snow Globe",
+					"sp": 20
+				},
+				{
+					"move": "Propeller Blade",
+					"sp": 30
+				},
+				{
+					"move": "Lightning",
+					"sp": 50
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 70
+				},
+				{
+					"move": "Multiheal",
+					"sp": 85
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 100
+				},
+				{
+					"move": "Kaswoosh",
+					"sp": 120
+				}
+			],
+			"traits": ["Auto-Restora"]
+		},
+		"Estark": {
+			"moves": [
+				{
+					"move": "Multislash",
+					"sp": 10
+				},
+				{
+					"move": "Black Light",
+					"sp": 20
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 30
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 50
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 70
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 85
+				},
+				{
+					"move": "Gigagash",
+					"sp": 100
+				},
+				{
+					"move": "Shadow Blast",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			],
+			"traits": ["Auto-Restora"]
+		},
+		"Evil Genius": {
+			"moves": [
+				{
+					"move": "Kasap",
+					"sp": 3
+				},
+				{
+					"move": "Confusion Attack",
+					"sp": 10
+				},
+				{
+					"move": "Katox",
+					"sp": 20
+				},
+				{
+					"move": "Kanumb",
+					"sp": 30
+				},
+				{
+					"move": "Thwack",
+					"sp": 50
+				},
+				{
+					"move": "Multi-Persecutter",
+					"sp": 70
+				},
+				{
+					"move": "Black Light",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Fidget",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Antitoxidant",
+					"sp": 120
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Fidget", "Ultra Antitoxidant"]
+		},
+		"Fire Chief": {
+			"moves": [
+				{
+					"move": "Flame Slash",
+					"sp": 3
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 10
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 20
+				},
+				{
+					"move": "Boom",
+					"sp": 30
+				},
+				{
+					"move": "Inferno",
+					"sp": 50
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 70
+				},
+				{
+					"move": "Kaboom",
+					"sp": 85
+				},
+				{
+					"move": "Scorch",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Frizz Ward",
+					"sp": 120
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Frizz Ward"]
+		},
+		"Firebrand": {
+			"moves": [
+				{
+					"move": "Flame Slash",
+					"sp": 3
+				},
+				{
+					"move": "Attack +16",
+					"sp": 10
+				},
+				{
+					"move": "Frizzle",
+					"sp": 20
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 30
+				},
+				{
+					"move": "Flamesplitter",
+					"sp": 50
+				},
+				{
+					"move": "Kafrizz",
+					"sp": 70
+				},
+				{
+					"move": "Oomphle",
+					"sp": 85
+				},
+				{
+					"move": "Cremate",
+					"sp": 100
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 120
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +16"]
+		},
+		"Firebreather": {
+			"moves": [
+				{
+					"move": "Pyre o' Fire",
+					"sp": 3
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 10
+				},
+				{
+					"move": "Multifists",
+					"sp": 20
+				},
+				{
+					"move": "Attack +8",
+					"sp": 30
+				},
+				{
+					"move": "Frizzle",
+					"sp": 50
+				},
+				{
+					"move": "Oomph",
+					"sp": 70
+				},
+				{
+					"move": "Flamesplitter",
+					"sp": 85
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 100
+				},
+				{
+					"move": "Kafrizz",
+					"sp": 120
+				}
+			],
+			"traits": ["Attack +8"]
+		},
+		"Freestyler": {
+			"moves": [
+				{
+					"move": "Weird Dance",
+					"sp": 3
+				},
+				{
+					"move": "Accelerate",
+					"sp": 10
+				},
+				{
+					"move": "Woosh",
+					"sp": 20
+				},
+				{
+					"move": "Sultry Dance",
+					"sp": 30
+				},
+				{
+					"move": "Agility +8",
+					"sp": 50
+				},
+				{
+					"move": "Propeller Blade",
+					"sp": 70
+				},
+				{
+					"move": "Roundhouse Kick",
+					"sp": 85
+				},
+				{
+					"move": "Thin Air",
+					"sp": 100
+				}
+			],
+			"traits": ["Agility +8"]
+		},
+		"Fuzzy Thinker": {
+			"moves": [
+				{
+					"move": "Dodgy Dance",
+					"sp": 10
+				},
+				{
+					"move": "Dazzleflash",
+					"sp": 20
+				},
+				{
+					"move": "Max. HP +16",
+					"sp": 30
+				},
+				{
+					"move": "Magic Pop",
+					"sp": 50
+				},
+				{
+					"move": "Tongue Bashing",
+					"sp": 70
+				},
+				{
+					"move": "Right as Rain",
+					"sp": 85
+				},
+				{
+					"move": "Max. MP +16",
+					"sp": 100
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			],
+			"traits": ["Max. HP +16", "Max. MP +16"]
+		},
+		"Gize the Red": {
+			"moves": [
+				{
+					"move": "Gigaslash",
+					"sp": 10
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 20
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 30
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 50
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 70
+				},
+				{
+					"move": "Ultra Antitoxidant",
+					"sp": 85
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 100
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 120
+				},
+				{
+					"move": "Gigacross",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Tough Customer", "Ultra Antitoxidant"]
+		},
+		"Greygnarl": {
+			"moves": [
+				{
+					"move": "Magma Blast",
+					"sp": 10
+				},
+				{
+					"move": "Blessed Breath",
+					"sp": 20
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 30
+				},
+				{
+					"move": "Attack +8",
+					"sp": 50
+				},
+				{
+					"move": "Kazapple",
+					"sp": 70
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 85
+				},
+				{
+					"move": "Attack +12",
+					"sp": 100
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 150
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +8", "Attack +12"]
+		},
+		"Grump": {
+			"moves": [
+				{
+					"move": "Dazzle",
+					"sp": 10
+				},
+				{
+					"move": "Katoxle",
+					"sp": 20
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 30
+				},
+				{
+					"move": "Kafuddle",
+					"sp": 50
+				},
+				{
+					"move": "Kanumb",
+					"sp": 70
+				},
+				{
+					"move": "Fizzle",
+					"sp": 85
+				},
+				{
+					"move": "Thwack",
+					"sp": 100
+				},
+				{
+					"move": "Black Light",
+					"sp": 120
+				},
+				{
+					"move": "Kamikazee",
+					"sp": 150
+				},
+				{
+					"move": "Doomstare",
+					"sp": 200
+				}
+			]
+		},
+		"Guru": {
+			"moves": [
+				{
+					"move": "Starfall",
+					"sp": 10
+				},
+				{
+					"move": "Magma Blast",
+					"sp": 20
+				},
+				{
+					"move": "Multiheal",
+					"sp": 30
+				},
+				{
+					"move": "Kasizz",
+					"sp": 50
+				},
+				{
+					"move": "Maelstrom",
+					"sp": 70
+				},
+				{
+					"move": "Black Light",
+					"sp": 85
+				},
+				{
+					"move": "Bounce",
+					"sp": 100
+				},
+				{
+					"move": "Right as Rain",
+					"sp": 120
+				},
+				{
+					"move": "Prezing",
+					"sp": 150
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 200
+				}
+			]
+		},
+		"Gyldygga": {
+			"moves": [
+				{
+					"move": "Acceleratle",
+					"sp": 10
+				},
+				{
+					"move": "Kabuff",
+					"sp": 20
+				},
+				{
+					"move": "Multifists",
+					"sp": 30
+				},
+				{
+					"move": "Oomph",
+					"sp": 50
+				},
+				{
+					"move": "Anchorman",
+					"sp": 70
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Sizz Ward",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Clear Thinker",
+					"sp": 120
+				},
+				{
+					"move": "Hand of God",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Sizz Ward", "Ultra Clear Thinker"]
+		},
+		"Hard Warder": {
+			"moves": [
+				{
+					"move": "Ultra Drain Blocker",
+					"sp": 10
+				},
+				{
+					"move": "Ultra Splish Ward",
+					"sp": 20
+				},
+				{
+					"move": "Ultra Granite Chin",
+					"sp": 30
+				},
+				{
+					"move": "Ultra Visionary",
+					"sp": 50
+				},
+				{
+					"move": "Ultra Crag Ward",
+					"sp": 75
+				},
+				{
+					"move": "Ultra Clear Thinker",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Crack Ward",
+					"sp": 150
+				},
+				{
+					"move": "Ultra Spellbinder",
+					"sp": 200
+				}
+			],
+			"traits": [
+				"Ultra Drain Blocker",
+				"Ultra Splish Ward",
+				"Ultra Granite Chin",
+				"Ultra Visionary",
+				"Ultra Crag Ward",
+				"Ultra Clear Thinker",
+				"Ultra Crack Ward",
+				"Ultra Spellbinder"
+			]
+		},
+		"Hardliner": {
+			"moves": [
+				{
+					"move": "Mercurial Thrust",
+					"sp": 3
+				},
+				{
+					"move": "Gust Slash",
+					"sp": 10
+				},
+				{
+					"move": "Frizzle",
+					"sp": 20
+				},
+				{
+					"move": "Knuckle Sandwich",
+					"sp": 30
+				},
+				{
+					"move": "Attack +12",
+					"sp": 50
+				},
+				{
+					"move": "Anchorman",
+					"sp": 70
+				},
+				{
+					"move": "Hotstepper",
+					"sp": 85
+				},
+				{
+					"move": "Pinpoint Punch",
+					"sp": 100
+				},
+				{
+					"move": "Attack +20",
+					"sp": 120
+				},
+				{
+					"move": "Kazap",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +12", "Attack +20"]
+		},
+		"Hardman": {
+			"moves": [
+				{
+					"move": "Helm Splitter",
+					"sp": 3
+				},
+				{
+					"move": "Kabuff",
+					"sp": 10
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 20
+				},
+				{
+					"move": "Multislash",
+					"sp": 30
+				},
+				{
+					"move": "Intense Defence",
+					"sp": 50
+				},
+				{
+					"move": "Crushed Ice",
+					"sp": 70
+				},
+				{
+					"move": "Selflessness",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 100
+				},
+				{
+					"move": "Frost Fangs",
+					"sp": 120
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Tough Customer"]
+		},
+		"Hargon": {
+			"moves": [
+				{
+					"move": "Snooze",
+					"sp": 10
+				},
+				{
+					"move": "Kasizz",
+					"sp": 20
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 30
+				},
+				{
+					"move": "Moreheal",
+					"sp": 50
+				},
+				{
+					"move": "Wisdom +8",
+					"sp": 70
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 85
+				},
+				{
+					"move": "Zing",
+					"sp": 100
+				},
+				{
+					"move": "Multiheal",
+					"sp": 120
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 150
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +8", "Wisdom +16"]
+		},
+		"Hater": {
+			"moves": [
+				{
+					"move": "Undead Undoer",
+					"sp": 3
+				},
+				{
+					"move": "Gobstopper",
+					"sp": 10
+				},
+				{
+					"move": "War Cry",
+					"sp": 20
+				},
+				{
+					"move": "Critical Meltdown",
+					"sp": 30
+				},
+				{
+					"move": "Multi-Victimiser",
+					"sp": 50
+				},
+				{
+					"move": "Wisdom +24",
+					"sp": 70
+				},
+				{
+					"move": "Multi-Persecutter",
+					"sp": 85
+				},
+				{
+					"move": "Black Breath",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Death Defier",
+					"sp": 120
+				},
+				{
+					"move": "Death Dance",
+					"sp": 150
+				}
+			],
+			"traits": ["Wisdom +24", "Ultra Death Defier"]
+		},
+		"Haunter": {
+			"moves": [
+				{
+					"move": "Frost Slash",
+					"sp": 3
+				},
+				{
+					"move": "Cool Breath",
+					"sp": 10
+				},
+				{
+					"move": "Whack",
+					"sp": 20
+				},
+				{
+					"move": "Critical Meltdown",
+					"sp": 30
+				},
+				{
+					"move": "Katox",
+					"sp": 50
+				},
+				{
+					"move": "Freezing Blizzard",
+					"sp": 70
+				},
+				{
+					"move": "Kafuddle",
+					"sp": 85
+				},
+				{
+					"move": "Death Dance",
+					"sp": 100
+				},
+				{
+					"move": "Kacrack",
+					"sp": 120
+				}
+			]
+		},
+		"Headturner": {
+			"moves": [
+				{
+					"move": "Weird Dance",
+					"sp": 3
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 10
+				},
+				{
+					"move": "Shining Shot",
+					"sp": 20
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 30
+				},
+				{
+					"move": "Ultra Drain Blocker",
+					"sp": 50
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 70
+				},
+				{
+					"move": "Blossom Blitz",
+					"sp": 85
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 100
+				},
+				{
+					"move": "Kasizzle",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Drain Blocker"]
+		},
+		"Heavenly Herald": {
+			"moves": [
+				{
+					"move": "Magic Pop",
+					"sp": 3
+				},
+				{
+					"move": "Midheal",
+					"sp": 10
+				},
+				{
+					"move": "Kabuff",
+					"sp": 20
+				},
+				{
+					"move": "Fizzle",
+					"sp": 30
+				},
+				{
+					"move": "Blessed Breath",
+					"sp": 50
+				},
+				{
+					"move": "Max. MP +16",
+					"sp": 70
+				},
+				{
+					"move": "Hand of God",
+					"sp": 85
+				},
+				{
+					"move": "Max. MP +24",
+					"sp": 100
+				},
+				{
+					"move": "Omniheal",
+					"sp": 120
+				},
+				{
+					"move": "Kazapple",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +16", "Max. MP +24"]
+		},
+		"Heavenly Hoofer": {
+			"moves": [
+				{
+					"move": "Kaswoosh",
+					"sp": 10
+				},
+				{
+					"move": "Electric Boogie",
+					"sp": 20
+				},
+				{
+					"move": "Sultry Dance",
+					"sp": 30
+				},
+				{
+					"move": "Agility +16",
+					"sp": 50
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 70
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 85
+				},
+				{
+					"move": "Blossom Blitz",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Woosh Ward",
+					"sp": 120
+				},
+				{
+					"move": "Storm Dance",
+					"sp": 150
+				},
+				{
+					"move": "Irresistant Dance",
+					"sp": 200
+				}
+			],
+			"traits": ["Agility +16", "Ultra Woosh Ward", "Irresistant Dance"],
+			"category": "Combination",
+			"from": [["Rising Dragon", "Shiny Dancer"]]
+		},
+		"Heavyweight": {
+			"moves": [
+				{
+					"move": "Stomp",
+					"sp": 3
+				},
+				{
+					"move": "Oomph",
+					"sp": 10
+				},
+				{
+					"move": "War Cry",
+					"sp": 20
+				},
+				{
+					"move": "Max. HP +12",
+					"sp": 30
+				},
+				{
+					"move": "Anchorman",
+					"sp": 50
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 70
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 85
+				},
+				{
+					"move": "Attack +24",
+					"sp": 100
+				},
+				{
+					"move": "Tidal Wave",
+					"sp": 120
+				},
+				{
+					"move": "Big Banga",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +12", "Attack +24"]
+		},
+		"Hellish Breather": {
+			"moves": [
+				{
+					"move": "Poison Breath",
+					"sp": 10
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 20
+				},
+				{
+					"move": "War Cry",
+					"sp": 30
+				},
+				{
+					"move": "Black Breath",
+					"sp": 50
+				},
+				{
+					"move": "Scorch",
+					"sp": 75
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 100
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 200
+				}
+			]
+		},
+		"Heretic": {
+			"moves": [
+				{
+					"move": "Kasizz",
+					"sp": 10
+				},
+				{
+					"move": "Pearly Gates",
+					"sp": 20
+				},
+				{
+					"move": "Bounce",
+					"sp": 30
+				},
+				{
+					"move": "Kazammle",
+					"sp": 50
+				},
+				{
+					"move": "Kamikazee",
+					"sp": 70
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 100
+				},
+				{
+					"move": "Kerplunk",
+					"sp": 120
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 150
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 200
+				}
+			]
+		},
+		"Holy Warder": {
+			"moves": [
+				{
+					"move": "Ultra Drain Blocker",
+					"sp": 10
+				},
+				{
+					"move": "Ultra Antitoxidant",
+					"sp": 20
+				},
+				{
+					"move": "Ultra Zam Ward",
+					"sp": 30
+				},
+				{
+					"move": "Ultra Death Defier",
+					"sp": 50
+				},
+				{
+					"move": "Ultra Bang Ward",
+					"sp": 75
+				},
+				{
+					"move": "Ultra Visionary",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Woosh Ward",
+					"sp": 150
+				},
+				{
+					"move": "Ultra Insomniac",
+					"sp": 200
+				}
+			],
+			"traits": [
+				"Ultra Drain Blocker",
+				"Ultra Antitoxidant",
+				"Ultra Zam Ward",
+				"Ultra Death Defier",
+				"Ultra Bang Ward",
+				"Ultra Visionary",
+				"Ultra Woosh Ward",
+				"Ultra Insomniac"
+			]
+		},
+		"Hunter": {
+			"moves": [
+				{
+					"move": "Tap Dance",
+					"sp": 3
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 10
+				},
+				{
+					"move": "Zammle",
+					"sp": 20
+				},
+				{
+					"move": "Poison Breath",
+					"sp": 30
+				},
+				{
+					"move": "Hatchet Man",
+					"sp": 50
+				},
+				{
+					"move": "Ultra Drain Blocker",
+					"sp": 70
+				},
+				{
+					"move": "Black Breath",
+					"sp": 85
+				},
+				{
+					"move": "Kazammle",
+					"sp": 100
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Drain Blocker"]
+		},
+		"Illusionist": {
+			"moves": [
+				{
+					"move": "Pyre o' Fire",
+					"sp": 3
+				},
+				{
+					"move": "Zapple",
+					"sp": 10
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 20
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 30
+				},
+				{
+					"move": "Kazam",
+					"sp": 50
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 70
+				},
+				{
+					"move": "Kasizz",
+					"sp": 85
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 100
+				},
+				{
+					"move": "Cremate",
+					"sp": 120
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 150
+				}
+			],
+			"traits": ["Wisdom +16"]
+		},
+		"Indignus": {
+			"moves": [
+				{
+					"move": "Kacrackle",
+					"sp": 10
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 20
+				},
+				{
+					"move": "Flamesplitter",
+					"sp": 30
+				},
+				{
+					"move": "Ultra Crack Ward",
+					"sp": 50
+				},
+				{
+					"move": "Gigagash",
+					"sp": 70
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 85
+				},
+				{
+					"move": "Big Banga",
+					"sp": 100
+				},
+				{
+					"move": "Ice Age",
+					"sp": 120
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Crack Ward", "Ultra Tough Customer"]
+		},
+		"Infectious Agent": {
+			"moves": [
+				{
+					"move": "Poison Attack",
+					"sp": 3
+				},
+				{
+					"move": "Dazzle",
+					"sp": 10
+				},
+				{
+					"move": "Poison Breath",
+					"sp": 20
+				},
+				{
+					"move": "Tongue Bashing",
+					"sp": 30
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 50
+				},
+				{
+					"move": "Black Light",
+					"sp": 70
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 85
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 100
+				},
+				{
+					"move": "Black Breath",
+					"sp": 120
+				}
+			]
+		},
+		"Jasper Unbound": {
+			"moves": [
+				{
+					"move": "Multifists",
+					"sp": 10
+				},
+				{
+					"move": "Knuckle Sandwich",
+					"sp": 20
+				},
+				{
+					"move": "Fizzle",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +8",
+					"sp": 50
+				},
+				{
+					"move": "Power Surge",
+					"sp": 70
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 85
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 100
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 120
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +8", "Wisdom +16"]
+		},
+		"Just Ruler": {
+			"moves": [
+				{
+					"move": "Midheal",
+					"sp": 3
+				},
+				{
+					"move": "Kabuff",
+					"sp": 10
+				},
+				{
+					"move": "Attack +16",
+					"sp": 20
+				},
+				{
+					"move": "Zapple",
+					"sp": 30
+				},
+				{
+					"move": "Selflessness",
+					"sp": 50
+				},
+				{
+					"move": "Zing",
+					"sp": 70
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 85
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 100
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 120
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +16"]
+		},
+		"King Korol": {
+			"moves": [
+				{
+					"move": "Dim",
+					"sp": 10
+				},
+				{
+					"move": "Freezing Blizzard",
+					"sp": 20
+				},
+				{
+					"move": "Kafuddle",
+					"sp": 30
+				},
+				{
+					"move": "Kaboom",
+					"sp": 50
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 70
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 85
+				},
+				{
+					"move": "Bounce",
+					"sp": 100
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 120
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			]
+		},
+		"Leading Light": {
+			"moves": [
+				{
+					"move": "Dragon Slash",
+					"sp": 3
+				},
+				{
+					"move": "Kabuff",
+					"sp": 10
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 20
+				},
+				{
+					"move": "Flamesplitter",
+					"sp": 30
+				},
+				{
+					"move": "Oomphle",
+					"sp": 50
+				},
+				{
+					"move": "Max. HP +12",
+					"sp": 70
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 85
+				},
+				{
+					"move": "Pinpoint Punch",
+					"sp": 100
+				},
+				{
+					"move": "Max. MP +32",
+					"sp": 120
+				},
+				{
+					"move": "Kazapple",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +12", "Max. MP +32"]
+		},
+		"Lightning Rod": {
+			"moves": [
+				{
+					"move": "Lightning Slash",
+					"sp": 3
+				},
+				{
+					"move": "Max. HP +8",
+					"sp": 10
+				},
+				{
+					"move": "Sizzle",
+					"sp": 20
+				},
+				{
+					"move": "Brightsplitter",
+					"sp": 30
+				},
+				{
+					"move": "Lightning",
+					"sp": 50
+				},
+				{
+					"move": "Kasizz",
+					"sp": 70
+				},
+				{
+					"move": "Agility +30",
+					"sp": 85
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Zap Ward",
+					"sp": 120
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +8", "Agility +30", "Ultra Zap Ward"]
+		},
+		"Lord of the Dragovians": {
+			"moves": [
+				{
+					"move": "Insulatle",
+					"sp": 10
+				},
+				{
+					"move": "Scorch",
+					"sp": 20
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 30
+				},
+				{
+					"move": "War Cry",
+					"sp": 50
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 70
+				},
+				{
+					"move": "Kazapple",
+					"sp": 85
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 100
+				},
+				{
+					"move": "Attack +12",
+					"sp": 120
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 150
+				},
+				{
+					"move": "Gigacross",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +12"]
+		},
+		"Lucifus, Eagle of Death": {
+			"moves": [
+				{
+					"move": "Katoxle",
+					"sp": 10
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 20
+				},
+				{
+					"move": "Withering Look",
+					"sp": 30
+				},
+				{
+					"move": "Black Light",
+					"sp": 50
+				},
+				{
+					"move": "Thwack",
+					"sp": 70
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 85
+				},
+				{
+					"move": "Ice Age",
+					"sp": 100
+				},
+				{
+					"move": "Hold Fire",
+					"sp": 120
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 150
+				},
+				{
+					"move": "Doomstare",
+					"sp": 200
+				}
+			]
+		},
+		"Lucifus, the Fallen Eagle": {
+			"moves": [
+				{
+					"move": "Black Breath",
+					"sp": 10
+				},
+				{
+					"move": "Sandy Sigh",
+					"sp": 20
+				},
+				{
+					"move": "Propeller Blade",
+					"sp": 30
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 50
+				},
+				{
+					"move": "Black Light",
+					"sp": 70
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 85
+				},
+				{
+					"move": "Death Dance",
+					"sp": 100
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 120
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 200
+				}
+			]
+		},
+		"Mad Scientist": {
+			"moves": [
+				{
+					"move": "Squelch",
+					"sp": 3
+				},
+				{
+					"move": "Nature Nerfer",
+					"sp": 10
+				},
+				{
+					"move": "Defuddle",
+					"sp": 20
+				},
+				{
+					"move": "Bang",
+					"sp": 30
+				},
+				{
+					"move": "Poison Attack",
+					"sp": 50
+				},
+				{
+					"move": "Wisdom +8",
+					"sp": 70
+				},
+				{
+					"move": "Katox",
+					"sp": 85
+				},
+				{
+					"move": "Wisdom +24",
+					"sp": 100
+				},
+				{
+					"move": "Boom",
+					"sp": 120
+				}
+			],
+			"traits": ["Wisdom +8", "Wisdom +24"]
+		},
+		"Magician": {
+			"moves": [
+				{
+					"move": "Zammle",
+					"sp": 3
+				},
+				{
+					"move": "Fizzle",
+					"sp": 10
+				},
+				{
+					"move": "Hatchet Man",
+					"sp": 20
+				},
+				{
+					"move": "Kafuddle",
+					"sp": 30
+				},
+				{
+					"move": "Moreheal",
+					"sp": 50
+				},
+				{
+					"move": "Thwack",
+					"sp": 70
+				},
+				{
+					"move": "Bounce",
+					"sp": 85
+				},
+				{
+					"move": "Kaboom",
+					"sp": 100
+				},
+				{
+					"move": "Kamikazee",
+					"sp": 120
+				}
+			]
+		},
+		"Malroth": {
+			"moves": [
+				{
+					"move": "Sleep Attack",
+					"sp": 10
+				},
+				{
+					"move": "Kabuff",
+					"sp": 20
+				},
+				{
+					"move": "Kasap",
+					"sp": 30
+				},
+				{
+					"move": "Attack +8",
+					"sp": 50
+				},
+				{
+					"move": "Defence +16",
+					"sp": 70
+				},
+				{
+					"move": "Moreheal",
+					"sp": 85
+				},
+				{
+					"move": "Kazammle",
+					"sp": 100
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 120
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +8", "Defence +16"]
+		},
+		"Maniac": {
+			"moves": [
+				{
+					"move": "Frenzy",
+					"sp": 3
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Multislash",
+					"sp": 20
+				},
+				{
+					"move": "Sword Dance",
+					"sp": 30
+				},
+				{
+					"move": "Agility +20",
+					"sp": 50
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 70
+				},
+				{
+					"move": "Parallax",
+					"sp": 85
+				},
+				{
+					"move": "Multifists",
+					"sp": 100
+				},
+				{
+					"move": "Attack +36",
+					"sp": 120
+				},
+				{
+					"move": "Multi-Victimiser",
+					"sp": 150
+				}
+			],
+			"traits": ["Agility +20", "Attack +36"]
+		},
+		"Manipulator": {
+			"moves": [
+				{
+					"move": "Sleep Attack",
+					"sp": 3
+				},
+				{
+					"move": "Hatchet Man",
+					"sp": 10
+				},
+				{
+					"move": "Fizzle",
+					"sp": 20
+				},
+				{
+					"move": "Zammle",
+					"sp": 30
+				},
+				{
+					"move": "Seethe",
+					"sp": 50
+				},
+				{
+					"move": "Crackle",
+					"sp": 70
+				},
+				{
+					"move": "Paralysing Punch",
+					"sp": 85
+				},
+				{
+					"move": "Black Light",
+					"sp": 100
+				},
+				{
+					"move": "Kazam",
+					"sp": 120
+				}
+			]
+		},
+		"Mariner": {
+			"moves": [
+				{
+					"move": "Frost Slash",
+					"sp": 3
+				},
+				{
+					"move": "Splash",
+					"sp": 10
+				},
+				{
+					"move": "Midheal",
+					"sp": 20
+				},
+				{
+					"move": "Max. MP +8",
+					"sp": 30
+				},
+				{
+					"move": "Kasplash",
+					"sp": 50
+				},
+				{
+					"move": "Anchorman",
+					"sp": 70
+				},
+				{
+					"move": "Moreheal",
+					"sp": 85
+				},
+				{
+					"move": "Seasplitter",
+					"sp": 100
+				},
+				{
+					"move": "Tidal Wave",
+					"sp": 120
+				},
+				{
+					"move": "Kasplashle",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +8"]
+		},
+		"Martial Maven": {
+			"moves": [
+				{
+					"move": "Helm Splitter",
+					"sp": 3
+				},
+				{
+					"move": "Seethe",
+					"sp": 10
+				},
+				{
+					"move": "Max. HP +8",
+					"sp": 20
+				},
+				{
+					"move": "Roundhouse Kick",
+					"sp": 30
+				},
+				{
+					"move": "Propeller Blade",
+					"sp": 50
+				},
+				{
+					"move": "Anchorman",
+					"sp": 70
+				},
+				{
+					"move": "Hawkeye Claw",
+					"sp": 85
+				},
+				{
+					"move": "Meditation",
+					"sp": 100
+				},
+				{
+					"move": "Multifists",
+					"sp": 120
+				}
+			],
+			"traits": ["Max. HP +8"]
+		},
+		"Mega Mage": {
+			"moves": [
+				{
+					"move": "Maelstrom",
+					"sp": 10
+				},
+				{
+					"move": "Kanumb",
+					"sp": 20
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +32",
+					"sp": 50
+				},
+				{
+					"move": "Omniheal",
+					"sp": 70
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 85
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Bang Ward",
+					"sp": 120
+				},
+				{
+					"move": "Frizz Cracker",
+					"sp": 150
+				},
+				{
+					"move": "Irresistant Spell",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +32", "Ultra Bang Ward", "Irresistant Spell"],
+			"category": "Combination",
+			"from": [["Muddlemage", "Shadow Knight"]]
+		},
+		"Minor Mage": {
+			"moves": [
+				{
+					"move": "Frizz",
+					"sp": 3
+				},
+				{
+					"move": "Zap",
+					"sp": 10
+				},
+				{
+					"move": "Ping",
+					"sp": 20
+				},
+				{
+					"move": "Buff",
+					"sp": 30
+				},
+				{
+					"move": "Bang",
+					"sp": 50
+				},
+				{
+					"move": "Snooze",
+					"sp": 70
+				},
+				{
+					"move": "Midheal",
+					"sp": 85
+				},
+				{
+					"move": "Crackle",
+					"sp": 100
+				}
+			]
+		},
+		"Monarch Marine": {
+			"moves": [
+				{
+					"move": "Splash Damage",
+					"sp": 10
+				},
+				{
+					"move": "Multislash",
+					"sp": 20
+				},
+				{
+					"move": "Seasplitter",
+					"sp": 30
+				},
+				{
+					"move": "Kasplash",
+					"sp": 50
+				},
+				{
+					"move": "Crushed Ice",
+					"sp": 70
+				},
+				{
+					"move": "Kacrack",
+					"sp": 85
+				},
+				{
+					"move": "Katoxle",
+					"sp": 100
+				},
+				{
+					"move": "Kasplashle",
+					"sp": 120
+				},
+				{
+					"move": "Tidal Wave",
+					"sp": 150
+				},
+				{
+					"move": "Maelstrom",
+					"sp": 200
+				}
+			]
+		},
+		"Mordegon, Lord of Shadows": {
+			"moves": [
+				{
+					"move": "Kacrack",
+					"sp": 10
+				},
+				{
+					"move": "Black Light",
+					"sp": 20
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 50
+				},
+				{
+					"move": "Kaboom",
+					"sp": 70
+				},
+				{
+					"move": "Power Surge",
+					"sp": 85
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 100
+				},
+				{
+					"move": "Kazammle",
+					"sp": 120
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +16"]
+		},
+		"Mortamor": {
+			"moves": [
+				{
+					"move": "Mercurial Thrust",
+					"sp": 10
+				},
+				{
+					"move": "Freezing Blizzard",
+					"sp": 20
+				},
+				{
+					"move": "Intense Defence",
+					"sp": 30
+				},
+				{
+					"move": "Oomph",
+					"sp": 50
+				},
+				{
+					"move": "Kafrizz",
+					"sp": 70
+				},
+				{
+					"move": "Meditation",
+					"sp": 85
+				},
+				{
+					"move": "Kaboom",
+					"sp": 100
+				},
+				{
+					"move": "Bounce",
+					"sp": 120
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 150
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 200
+				}
+			]
+		},
+		"Mouth Guard": {
+			"moves": [
+				{
+					"move": "Insulate",
+					"sp": 3
+				},
+				{
+					"move": "Fizzle",
+					"sp": 10
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 20
+				},
+				{
+					"move": "Insulatle",
+					"sp": 30
+				},
+				{
+					"move": "Max. MP +16",
+					"sp": 50
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 70
+				},
+				{
+					"move": "Mirror Moves",
+					"sp": 85
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 100
+				},
+				{
+					"move": "Defence +40",
+					"sp": 120
+				},
+				{
+					"move": "Bounce",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +16", "Defence +40"]
+		},
+		"Muddlemage": {
+			"moves": [
+				{
+					"move": "Zammle",
+					"sp": 10
+				},
+				{
+					"move": "Swoosh",
+					"sp": 20
+				},
+				{
+					"move": "Oomph",
+					"sp": 30
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 50
+				},
+				{
+					"move": "Starfall",
+					"sp": 70
+				},
+				{
+					"move": "Multiheal",
+					"sp": 100
+				},
+				{
+					"move": "Kaboom",
+					"sp": 150
+				},
+				{
+					"move": "Maelstrom",
+					"sp": 200
+				}
+			],
+			"category": "Combination",
+			"from": [["Minor Mage", "Dark Soldier"]]
+		},
+		"Multidisciplinarian": {
+			"moves": [
+				{
+					"move": "Attack Attacker",
+					"sp": 10
+				},
+				{
+					"move": "Helm Splitter",
+					"sp": 20
+				},
+				{
+					"move": "Poison Attack",
+					"sp": 30
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 50
+				},
+				{
+					"move": "Sleep Attack",
+					"sp": 70
+				},
+				{
+					"move": "Confusion Attack",
+					"sp": 85
+				},
+				{
+					"move": "Paralysing Punch",
+					"sp": 100
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 120
+				},
+				{
+					"move": "Multi-Victimiser",
+					"sp": 150
+				},
+				{
+					"move": "Multi-Persecutter",
+					"sp": 200
+				}
+			]
+		},
+		"Murdaw": {
+			"moves": [
+				{
+					"move": "Kasap",
+					"sp": 10
+				},
+				{
+					"move": "Poison Breath",
+					"sp": 20
+				},
+				{
+					"move": "Wisdom +8",
+					"sp": 30
+				},
+				{
+					"move": "Dazzleflash",
+					"sp": 50
+				},
+				{
+					"move": "Lightning",
+					"sp": 70
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 85
+				},
+				{
+					"move": "Withering Look",
+					"sp": 100
+				},
+				{
+					"move": "Kazapple",
+					"sp": 120
+				},
+				{
+					"move": "Max. MP +16",
+					"sp": 150
+				},
+				{
+					"move": "Ice Age",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +8", "Wisdom +16", "Max. MP +16"]
+		},
+		"Musclehead": {
+			"moves": [
+				{
+					"move": "Heart Breaker",
+					"sp": 3
+				},
+				{
+					"move": "Sandstorm",
+					"sp": 10
+				},
+				{
+					"move": "Dodgy Dance",
+					"sp": 20
+				},
+				{
+					"move": "Seethe",
+					"sp": 30
+				},
+				{
+					"move": "Attack +16",
+					"sp": 50
+				},
+				{
+					"move": "Intense Defence",
+					"sp": 70
+				},
+				{
+					"move": "Knuckle Sandwich",
+					"sp": 85
+				},
+				{
+					"move": "Selflessness",
+					"sp": 100
+				},
+				{
+					"move": "Max. HP +36",
+					"sp": 120
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +16", "Max. HP +36"]
+		},
+		"Mystic": {
+			"moves": [
+				{
+					"move": "Midheal",
+					"sp": 10
+				},
+				{
+					"move": "Squelch",
+					"sp": 20
+				},
+				{
+					"move": "Tingle",
+					"sp": 30
+				},
+				{
+					"move": "Moreheal",
+					"sp": 50
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 70
+				},
+				{
+					"move": "Multiheal",
+					"sp": 85
+				},
+				{
+					"move": "Cock-a-Doodle-Doo",
+					"sp": 100
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 120
+				},
+				{
+					"move": "Omniheal",
+					"sp": 150
+				},
+				{
+					"move": "Kazing",
+					"sp": 200
+				}
+			]
+		},
+		"Nelgel the Netherfiend": {
+			"moves": [
+				{
+					"move": "Roundhouse Kick",
+					"sp": 10
+				},
+				{
+					"move": "Oomph",
+					"sp": 20
+				},
+				{
+					"move": "Starfall",
+					"sp": 30
+				},
+				{
+					"move": "Meditation",
+					"sp": 50
+				},
+				{
+					"move": "Attack +12",
+					"sp": 70
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 85
+				},
+				{
+					"move": "Kazammle",
+					"sp": 100
+				},
+				{
+					"move": "Kacrackle",
+					"sp": 120
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +12"]
+		},
+		"Nimzo": {
+			"moves": [
+				{
+					"move": "Kasap",
+					"sp": 10
+				},
+				{
+					"move": "Inferno",
+					"sp": 20
+				},
+				{
+					"move": "Meditation",
+					"sp": 30
+				},
+				{
+					"move": "Attack +12",
+					"sp": 50
+				},
+				{
+					"move": "Black Light",
+					"sp": 70
+				},
+				{
+					"move": "Kaboom",
+					"sp": 85
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 100
+				},
+				{
+					"move": "Bounce",
+					"sp": 120
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +12", "Auto-Restora"]
+		},
+		"Nokturnus": {
+			"moves": [
+				{
+					"move": "Oomph",
+					"sp": 10
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 20
+				},
+				{
+					"move": "Kazap",
+					"sp": 30
+				},
+				{
+					"move": "Parallax",
+					"sp": 50
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 70
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 85
+				},
+				{
+					"move": "Pearly Gates",
+					"sp": 100
+				},
+				{
+					"move": "Ice Age",
+					"sp": 120
+				},
+				{
+					"move": "Gigacross",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			]
+		},
+		"Nuisance": {
+			"moves": [
+				{
+					"move": "Dazzle",
+					"sp": 3
+				},
+				{
+					"move": "Fuddle",
+					"sp": 10
+				},
+				{
+					"move": "Poison Attack",
+					"sp": 20
+				},
+				{
+					"move": "Sleep Attack",
+					"sp": 30
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 50
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 70
+				},
+				{
+					"move": "Tongue Bashing",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Insomniac",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Fidget",
+					"sp": 120
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Insomniac", "Ultra Fidget"]
+		},
+		"Orgodemir": {
+			"moves": [
+				{
+					"move": "Magma Blast",
+					"sp": 10
+				},
+				{
+					"move": "Kafrizz",
+					"sp": 20
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 30
+				},
+				{
+					"move": "Paralysing Punch",
+					"sp": 50
+				},
+				{
+					"move": "Attack +8",
+					"sp": 70
+				},
+				{
+					"move": "Kaboom",
+					"sp": 85
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 100
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 120
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 150
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +8", "Wisdom +16"]
+		},
+		"Paladin": {
+			"moves": [
+				{
+					"move": "Helm Splitter",
+					"sp": 3
+				},
+				{
+					"move": "Miracle Slash",
+					"sp": 10
+				},
+				{
+					"move": "Attack +8",
+					"sp": 20
+				},
+				{
+					"move": "Frizzle",
+					"sp": 30
+				},
+				{
+					"move": "Oomph",
+					"sp": 50
+				},
+				{
+					"move": "Zapple",
+					"sp": 70
+				},
+				{
+					"move": "Multiheal",
+					"sp": 85
+				},
+				{
+					"move": "Max. HP +12",
+					"sp": 100
+				},
+				{
+					"move": "Kazap",
+					"sp": 120
+				}
+			],
+			"traits": ["Attack +8", "Max. HP +12"]
+		},
+		"Paragon": {
+			"moves": [
+				{
+					"move": "Attack Attacker",
+					"sp": 3
+				},
+				{
+					"move": "Helm Splitter",
+					"sp": 10
+				},
+				{
+					"move": "Intense Defence",
+					"sp": 20
+				},
+				{
+					"move": "Propeller Blade",
+					"sp": 30
+				},
+				{
+					"move": "Attack +8",
+					"sp": 50
+				},
+				{
+					"move": "Crushed Ice",
+					"sp": 70
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 85
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 100
+				},
+				{
+					"move": "Attack +30",
+					"sp": 120
+				},
+				{
+					"move": "Boulder Toss",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +8", "Attack +30"]
+		},
+		"Party Monster": {
+			"moves": [
+				{
+					"move": "Sultry Dance",
+					"sp": 3
+				},
+				{
+					"move": "Dodgy Dance",
+					"sp": 10
+				},
+				{
+					"move": "Agility +4",
+					"sp": 20
+				},
+				{
+					"move": "Sword Dance",
+					"sp": 30
+				},
+				{
+					"move": "Tap Dance",
+					"sp": 50
+				},
+				{
+					"move": "Fan Dango",
+					"sp": 70
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 85
+				},
+				{
+					"move": "Mirror Moves",
+					"sp": 100
+				},
+				{
+					"move": "Hotstepper",
+					"sp": 120
+				}
+			],
+			"traits": ["Agility +4"]
+		},
+		"Peacemaker": {
+			"moves": [
+				{
+					"move": "Accelerate",
+					"sp": 3
+				},
+				{
+					"move": "Buff",
+					"sp": 10
+				},
+				{
+					"move": "Sword Dance",
+					"sp": 20
+				},
+				{
+					"move": "Midheal",
+					"sp": 30
+				},
+				{
+					"move": "Oomph",
+					"sp": 50
+				},
+				{
+					"move": "Fan Dango",
+					"sp": 70
+				},
+				{
+					"move": "Multiheal",
+					"sp": 85
+				},
+				{
+					"move": "Prezing",
+					"sp": 100
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 120
+				}
+			],
+			"traits": ["Auto-Restora"]
+		},
+		"Pest Controller": {
+			"moves": [
+				{
+					"move": "Dragon Slash",
+					"sp": 10
+				},
+				{
+					"move": "Slime Squisher",
+					"sp": 20
+				},
+				{
+					"move": "Nature Nerfer",
+					"sp": 30
+				},
+				{
+					"move": "Frenzy",
+					"sp": 50
+				},
+				{
+					"move": "Beast Tamer",
+					"sp": 70
+				},
+				{
+					"move": "Matter Scatterer",
+					"sp": 85
+				},
+				{
+					"move": "Demon Demeaner",
+					"sp": 100
+				},
+				{
+					"move": "Undead Undoer",
+					"sp": 120
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 150
+				},
+				{
+					"move": "Shadow Blast",
+					"sp": 200
+				}
+			]
+		},
+		"Pop Diva": {
+			"moves": [
+				{
+					"move": "Sultry Dance",
+					"sp": 3
+				},
+				{
+					"move": "Dazzleflash",
+					"sp": 10
+				},
+				{
+					"move": "Tap Dance",
+					"sp": 20
+				},
+				{
+					"move": "Max. MP +24",
+					"sp": 30
+				},
+				{
+					"move": "Sword Dance",
+					"sp": 50
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 70
+				},
+				{
+					"move": "Mirror Moves",
+					"sp": 85
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 100
+				},
+				{
+					"move": "Starfall",
+					"sp": 120
+				},
+				{
+					"move": "Butterfly Bop",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +24"]
+		},
+		"Pop Idol": {
+			"moves": [
+				{
+					"move": "Dodgy Dance",
+					"sp": 3
+				},
+				{
+					"move": "Max. HP +4",
+					"sp": 10
+				},
+				{
+					"move": "Dazzleflash",
+					"sp": 20
+				},
+				{
+					"move": "Magic Pop",
+					"sp": 30
+				},
+				{
+					"move": "Fan Dango",
+					"sp": 50
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 70
+				},
+				{
+					"move": "Shining Shot",
+					"sp": 85
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Sizz Ward",
+					"sp": 120
+				},
+				{
+					"move": "Electric Boogie",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +4", "Ultra Sizz Ward"]
+		},
+		"Prince": {
+			"moves": [
+				{
+					"move": "Flame Slash",
+					"sp": 3
+				},
+				{
+					"move": "Heal",
+					"sp": 10
+				},
+				{
+					"move": "Miracle Slash",
+					"sp": 20
+				},
+				{
+					"move": "Oomph",
+					"sp": 30
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 50
+				},
+				{
+					"move": "Anchorman",
+					"sp": 70
+				},
+				{
+					"move": "Sword Dance",
+					"sp": 85
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 100
+				},
+				{
+					"move": "Skysplitter",
+					"sp": 120
+				}
+			]
+		},
+		"Protector": {
+			"moves": [
+				{
+					"move": "Attack Attacker",
+					"sp": 3
+				},
+				{
+					"move": "Kabuff",
+					"sp": 10
+				},
+				{
+					"move": "Fizzle",
+					"sp": 20
+				},
+				{
+					"move": "Intense Defence",
+					"sp": 30
+				},
+				{
+					"move": "Max. HP +8",
+					"sp": 50
+				},
+				{
+					"move": "Mist Me",
+					"sp": 70
+				},
+				{
+					"move": "Selflessness",
+					"sp": 85
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 100
+				},
+				{
+					"move": "Defence +40",
+					"sp": 120
+				},
+				{
+					"move": "Bounce",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +8", "Defence +40"]
+		},
+		"Psaro the Manslayer": {
+			"moves": [
+				{
+					"move": "Inferno",
+					"sp": 10
+				},
+				{
+					"move": "Kabuff",
+					"sp": 20
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 30
+				},
+				{
+					"move": "Kasizz",
+					"sp": 50
+				},
+				{
+					"move": "Meditation",
+					"sp": 70
+				},
+				{
+					"move": "Attack +12",
+					"sp": 85
+				},
+				{
+					"move": "Kacrack",
+					"sp": 100
+				},
+				{
+					"move": "Bounce",
+					"sp": 120
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +12"]
+		},
+		"Pyrotechnician": {
+			"moves": [
+				{
+					"move": "Pyre o' Fire",
+					"sp": 3
+				},
+				{
+					"move": "Frizzle",
+					"sp": 10
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 20
+				},
+				{
+					"move": "Magma Blast",
+					"sp": 30
+				},
+				{
+					"move": "Thwack",
+					"sp": 50
+				},
+				{
+					"move": "Wisdom +24",
+					"sp": 70
+				},
+				{
+					"move": "Kazam",
+					"sp": 85
+				},
+				{
+					"move": "Hotstepper",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Frizz Ward",
+					"sp": 120
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				}
+			],
+			"traits": ["Wisdom +24", "Ultra Frizz Ward"]
+		},
+		"Raging Dragon": {
+			"moves": [
+				{
+					"move": "Flame Breath",
+					"sp": 3
+				},
+				{
+					"move": "Chilly Breath",
+					"sp": 10
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 20
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 30
+				},
+				{
+					"move": "Anchorman",
+					"sp": 50
+				},
+				{
+					"move": "Inferno",
+					"sp": 70
+				},
+				{
+					"move": "Roundhouse Kick",
+					"sp": 85
+				},
+				{
+					"move": "Freezing Blizzard",
+					"sp": 100
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 120
+				}
+			]
+		},
+		"Rainmaker": {
+			"moves": [
+				{
+					"move": "Blessed Breath",
+					"sp": 10
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 20
+				},
+				{
+					"move": "Moreheal",
+					"sp": 30
+				},
+				{
+					"move": "Zing",
+					"sp": 50
+				},
+				{
+					"move": "Starfall",
+					"sp": 70
+				},
+				{
+					"move": "Multiheal",
+					"sp": 100
+				},
+				{
+					"move": "Right as Rain",
+					"sp": 120
+				},
+				{
+					"move": "Prezing",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 200
+				}
+			]
+		},
+		"Ramia": {
+			"moves": [
+				{
+					"move": "Blessed Breath",
+					"sp": 10
+				},
+				{
+					"move": "Moreheal",
+					"sp": 20
+				},
+				{
+					"move": "Prezing",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +8",
+					"sp": 50
+				},
+				{
+					"move": "Pearly Gates",
+					"sp": 70
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 85
+				},
+				{
+					"move": "Shining Shot",
+					"sp": 100
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 150
+				},
+				{
+					"move": "Kerplunk",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +8", "Wisdom +16"]
+		},
+		"Randolfo the Tyrant": {
+			"moves": [
+				{
+					"move": "Parallax",
+					"sp": 10
+				},
+				{
+					"move": "Katoxle",
+					"sp": 20
+				},
+				{
+					"move": "Kazammle",
+					"sp": 30
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 50
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 70
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 85
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 100
+				},
+				{
+					"move": "Bad Hand",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 150
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 200
+				}
+			]
+		},
+		"Razerburn": {
+			"moves": [
+				{
+					"move": "Seethe",
+					"sp": 10
+				},
+				{
+					"move": "Roundhouse Kick",
+					"sp": 20
+				},
+				{
+					"move": "Hawkeye Claw",
+					"sp": 30
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 50
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 70
+				},
+				{
+					"move": "Defence +8",
+					"sp": 85
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 100
+				},
+				{
+					"move": "Attack +12",
+					"sp": 120
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 200
+				}
+			],
+			"traits": ["Defence +8", "Attack +12"]
+		},
+		"Refrigerator": {
+			"moves": [
+				{
+					"move": "Frost Slash",
+					"sp": 3
+				},
+				{
+					"move": "Sleep Attack",
+					"sp": 10
+				},
+				{
+					"move": "Zammle",
+					"sp": 20
+				},
+				{
+					"move": "Crackle",
+					"sp": 30
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 50
+				},
+				{
+					"move": "Max. MP +24",
+					"sp": 70
+				},
+				{
+					"move": "Frost Fangs",
+					"sp": 85
+				},
+				{
+					"move": "Kacrack",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Crack Ward",
+					"sp": 120
+				},
+				{
+					"move": "Slowstorm",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +24", "Ultra Crack Ward"]
+		},
+		"Respirator": {
+			"moves": [
+				{
+					"move": "Poison Breath",
+					"sp": 3
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 10
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 20
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 30
+				},
+				{
+					"move": "Freezing Blizzard",
+					"sp": 50
+				},
+				{
+					"move": "Blessed Breath",
+					"sp": 70
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 85
+				},
+				{
+					"move": "Scorch",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Frizz Ward",
+					"sp": 120
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Frizz Ward"]
+		},
+		"Rhapthorne": {
+			"moves": [
+				{
+					"move": "Inferno",
+					"sp": 10
+				},
+				{
+					"move": "Dazzleflash",
+					"sp": 20
+				},
+				{
+					"move": "Starfall",
+					"sp": 30
+				},
+				{
+					"move": "Meditation",
+					"sp": 50
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 70
+				},
+				{
+					"move": "Kafrizzle",
+					"sp": 85
+				},
+				{
+					"move": "Black Light",
+					"sp": 100
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 120
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 150
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 200
+				}
+			]
+		},
+		"Rising Dragon": {
+			"moves": [
+				{
+					"move": "Flame Breath",
+					"sp": 10
+				},
+				{
+					"move": "Frizzle",
+					"sp": 20
+				},
+				{
+					"move": "Insulate",
+					"sp": 30
+				},
+				{
+					"move": "Thin Air",
+					"sp": 50
+				},
+				{
+					"move": "Lightning",
+					"sp": 70
+				},
+				{
+					"move": "Meditation",
+					"sp": 100
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 150
+				},
+				{
+					"move": "Cremate",
+					"sp": 200
+				}
+			],
+			"category": "Combination",
+			"from": [["Wise Dragon", "Wind Dancer"]]
+		},
+		"Rockin' Roller": {
+			"moves": [
+				{
+					"move": "Buff",
+					"sp": 3
+				},
+				{
+					"move": "Matter Scatterer",
+					"sp": 10
+				},
+				{
+					"move": "Craggle",
+					"sp": 20
+				},
+				{
+					"move": "Dodgy Dance",
+					"sp": 30
+				},
+				{
+					"move": "Stone's Throw",
+					"sp": 50
+				},
+				{
+					"move": "Sultry Dance",
+					"sp": 70
+				},
+				{
+					"move": "Earthsplitter",
+					"sp": 85
+				},
+				{
+					"move": "Kerplunk",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Crag Ward",
+					"sp": 120
+				},
+				{
+					"move": "Boulder Toss",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Crag Ward"]
+		},
+		"Rug Cutter": {
+			"moves": [
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Blessed Breath",
+					"sp": 20
+				},
+				{
+					"move": "Fuddle Dance",
+					"sp": 30
+				},
+				{
+					"move": "Electric Boogie",
+					"sp": 50
+				},
+				{
+					"move": "Mirror Moves",
+					"sp": 70
+				},
+				{
+					"move": "Cremate",
+					"sp": 85
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 100
+				},
+				{
+					"move": "Blossom Blitz",
+					"sp": 120
+				},
+				{
+					"move": "Big Banga",
+					"sp": 150
+				},
+				{
+					"move": "Kerplunk Dance",
+					"sp": 200
+				}
+			]
+		},
+		"Rug Shredder": {
+			"moves": [
+				{
+					"move": "Mercurial Thrust",
+					"sp": 3
+				},
+				{
+					"move": "Accelerate",
+					"sp": 10
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 20
+				},
+				{
+					"move": "Confusion Attack",
+					"sp": 30
+				},
+				{
+					"move": "Sword Dance",
+					"sp": 50
+				},
+				{
+					"move": "Skysplitter",
+					"sp": 70
+				},
+				{
+					"move": "Fuddle Dance",
+					"sp": 85
+				},
+				{
+					"move": "Kaswoosh",
+					"sp": 100
+				},
+				{
+					"move": "Electric Boogie",
+					"sp": 120
+				}
+			]
+		},
+		"Sage": {
+			"moves": [
+				{
+					"move": "Deceleratle",
+					"sp": 10
+				},
+				{
+					"move": "Kablunt",
+					"sp": 20
+				},
+				{
+					"move": "Acceleratle",
+					"sp": 30
+				},
+				{
+					"move": "Kasap",
+					"sp": 50
+				},
+				{
+					"move": "Kaping",
+					"sp": 70
+				},
+				{
+					"move": "Kadim",
+					"sp": 85
+				},
+				{
+					"move": "Kabuff",
+					"sp": 100
+				},
+				{
+					"move": "Oomphle",
+					"sp": 120
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 150
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 200
+				}
+			]
+		},
+		"Sagittar": {
+			"moves": [
+				{
+					"move": "Dodgy Dance",
+					"sp": 10
+				},
+				{
+					"move": "Nature Nerfer",
+					"sp": 20
+				},
+				{
+					"move": "Confusion Attack",
+					"sp": 30
+				},
+				{
+					"move": "Thin Air",
+					"sp": 50
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 70
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 85
+				},
+				{
+					"move": "Shining Shot",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 120
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 150
+				},
+				{
+					"move": "Ultra Visionary",
+					"sp": 200
+				}
+			],
+			"traits": ["Ultra Tough Customer", "Ultra Visionary"]
+		},
+		"Samurai": {
+			"moves": [
+				{
+					"move": "Demon Demeaner",
+					"sp": 3
+				},
+				{
+					"move": "Metal Slash",
+					"sp": 10
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 20
+				},
+				{
+					"move": "Oomph",
+					"sp": 30
+				},
+				{
+					"move": "Meditation",
+					"sp": 50
+				},
+				{
+					"move": "Parallax",
+					"sp": 70
+				},
+				{
+					"move": "Oomphle",
+					"sp": 85
+				},
+				{
+					"move": "Pinpoint Punch",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 120
+				}
+			],
+			"traits": ["Ultra Tough Customer"]
+		},
+		"Self-Defender": {
+			"moves": [
+				{
+					"move": "Buff",
+					"sp": 3
+				},
+				{
+					"move": "Propeller Blade",
+					"sp": 10
+				},
+				{
+					"move": "Mist Me",
+					"sp": 20
+				},
+				{
+					"move": "Hawkeye Claw",
+					"sp": 30
+				},
+				{
+					"move": "Anchorman",
+					"sp": 50
+				},
+				{
+					"move": "Roundhouse Kick",
+					"sp": 70
+				},
+				{
+					"move": "Meditation",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Visionary",
+					"sp": 100
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 120
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Visionary"]
+		},
+		"Serpentine Soul": {
+			"moves": [
+				{
+					"move": "Zap",
+					"sp": 3
+				},
+				{
+					"move": "Fire Breath",
+					"sp": 10
+				},
+				{
+					"move": "Max. HP +4",
+					"sp": 20
+				},
+				{
+					"move": "Seethe",
+					"sp": 30
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 50
+				},
+				{
+					"move": "Oomphle",
+					"sp": 70
+				},
+				{
+					"move": "Lightning",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Zap Ward",
+					"sp": 100
+				}
+			],
+			"traits": ["Max. HP +4", "Ultra Zap Ward"]
+		},
+		"Shadow Knight": {
+			"moves": [
+				{
+					"move": "Mercurial Thrust",
+					"sp": 10
+				},
+				{
+					"move": "Zammle",
+					"sp": 20
+				},
+				{
+					"move": "Helm Splitter",
+					"sp": 30
+				},
+				{
+					"move": "Kabuff",
+					"sp": 50
+				},
+				{
+					"move": "Crushed Ice",
+					"sp": 70
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 100
+				},
+				{
+					"move": "Kazam",
+					"sp": 150
+				},
+				{
+					"move": "Frost Fangs",
+					"sp": 200
+				}
+			],
+			"category": "Combination",
+			"from": [["Dark Soldier", "Wise Dragon"]]
+		},
+		"Shiny Dancer": {
+			"moves": [
+				{
+					"move": "Magic Pop",
+					"sp": 10
+				},
+				{
+					"move": "Dodgy Dance",
+					"sp": 20
+				},
+				{
+					"move": "Sultry Dance",
+					"sp": 30
+				},
+				{
+					"move": "Multiheal",
+					"sp": 50
+				},
+				{
+					"move": "Starfall",
+					"sp": 70
+				},
+				{
+					"move": "Hotstepper",
+					"sp": 100
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 150
+				},
+				{
+					"move": "Blossom Blitz",
+					"sp": 200
+				}
+			],
+			"category": "Combination",
+			"from": [["Minor Mage", "Wind Dancer"]]
+		},
+		"Slayer": {
+			"moves": [
+				{
+					"move": "Frost Slash",
+					"sp": 3
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Poison Attack",
+					"sp": 20
+				},
+				{
+					"move": "Frenzy",
+					"sp": 30
+				},
+				{
+					"move": "Agility +20",
+					"sp": 50
+				},
+				{
+					"move": "Paralysing Punch",
+					"sp": 70
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 85
+				},
+				{
+					"move": "Frost Fangs",
+					"sp": 100
+				},
+				{
+					"move": "Attack +48",
+					"sp": 120
+				},
+				{
+					"move": "Multi-Victimiser",
+					"sp": 150
+				}
+			],
+			"traits": ["Agility +20", "Attack +48"]
+		},
+		"Smarty-Pants": {
+			"moves": [
+				{
+					"move": "Kaping",
+					"sp": 3
+				},
+				{
+					"move": "Insulatle",
+					"sp": 10
+				},
+				{
+					"move": "Fizzle",
+					"sp": 20
+				},
+				{
+					"move": "Frizzle",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 50
+				},
+				{
+					"move": "Thwack",
+					"sp": 70
+				},
+				{
+					"move": "Kabuff",
+					"sp": 85
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 100
+				},
+				{
+					"move": "Auto-Cadabra",
+					"sp": 120
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 150
+				}
+			],
+			"traits": ["Wisdom +16", "Auto-Cadabra"]
+		},
+		"Sneak": {
+			"moves": [
+				{
+					"move": "Weird Dance",
+					"sp": 3
+				},
+				{
+					"move": "Sap",
+					"sp": 10
+				},
+				{
+					"move": "Oomph",
+					"sp": 20
+				},
+				{
+					"move": "Agility +16",
+					"sp": 30
+				},
+				{
+					"move": "Multiheal",
+					"sp": 50
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 70
+				},
+				{
+					"move": "Blessed Breath",
+					"sp": 85
+				},
+				{
+					"move": "Max. MP +32",
+					"sp": 100
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 120
+				},
+				{
+					"move": "Death Dance",
+					"sp": 150
+				}
+			],
+			"traits": ["Agility +16", "Max. MP +32"]
+		},
+		"Snow Drifter": {
+			"moves": [
+				{
+					"move": "Propeller Blade",
+					"sp": 3
+				},
+				{
+					"move": "Thin Air",
+					"sp": 10
+				},
+				{
+					"move": "Insulatle",
+					"sp": 20
+				},
+				{
+					"move": "Blessed Breath",
+					"sp": 30
+				},
+				{
+					"move": "Kaswoosh",
+					"sp": 50
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 70
+				},
+				{
+					"move": "Multiheal",
+					"sp": 85
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 100
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 120
+				}
+			]
+		},
+		"Sovereign": {
+			"moves": [
+				{
+					"move": "Kazap",
+					"sp": 10
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 20
+				},
+				{
+					"move": "Brightsplitter",
+					"sp": 30
+				},
+				{
+					"move": "Multiheal",
+					"sp": 50
+				},
+				{
+					"move": "Scorch",
+					"sp": 75
+				},
+				{
+					"move": "Pearly Gates",
+					"sp": 100
+				},
+				{
+					"move": "C-C-Cold Breath",
+					"sp": 150
+				},
+				{
+					"move": "Kazapple",
+					"sp": 200
+				}
+			]
+		},
+		"Sparkler": {
+			"moves": [
+				{
+					"move": "Zap",
+					"sp": 3
+				},
+				{
+					"move": "Dazzleflash",
+					"sp": 10
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 20
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 30
+				},
+				{
+					"move": "Sizzle",
+					"sp": 50
+				},
+				{
+					"move": "Lightning",
+					"sp": 70
+				},
+				{
+					"move": "Ultra Sizz Ward",
+					"sp": 85
+				},
+				{
+					"move": "Electric Boogie",
+					"sp": 100
+				},
+				{
+					"move": "Kazap",
+					"sp": 120
+				}
+			],
+			"traits": ["Ultra Sizz Ward"]
+		},
+		"Sparkling Warder": {
+			"moves": [
+				{
+					"move": "Ultra Drain Blocker",
+					"sp": 10
+				},
+				{
+					"move": "Ultra Frizz Ward",
+					"sp": 20
+				},
+				{
+					"move": "Ultra Antitoxidant",
+					"sp": 30
+				},
+				{
+					"move": "Ultra Visionary",
+					"sp": 50
+				},
+				{
+					"move": "Ultra Zap Ward",
+					"sp": 75
+				},
+				{
+					"move": "Ultra Fidget",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Sizz Ward",
+					"sp": 150
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 200
+				}
+			],
+			"traits": [
+				"Ultra Drain Blocker",
+				"Ultra Frizz Ward",
+				"Ultra Antitoxidant",
+				"Ultra Visionary",
+				"Ultra Zap Ward",
+				"Ultra Fidget",
+				"Ultra Sizz Ward",
+				"Ultra Tough Customer"
+			]
+		},
+		"Spearhead": {
+			"moves": [
+				{
+					"move": "Accelerate",
+					"sp": 3
+				},
+				{
+					"move": "Mercurial Thrust",
+					"sp": 10
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 20
+				},
+				{
+					"move": "Agility +4",
+					"sp": 30
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 50
+				},
+				{
+					"move": "Crushed Ice",
+					"sp": 70
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 85
+				},
+				{
+					"move": "Kamikazee",
+					"sp": 100
+				}
+			],
+			"traits": ["Agility +4"]
+		},
+		"Storm Chaser": {
+			"moves": [
+				{
+					"move": "Dazzleflash",
+					"sp": 3
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 8
+				},
+				{
+					"move": "Max. HP +12",
+					"sp": 16
+				},
+				{
+					"move": "Thin Air",
+					"sp": 28
+				},
+				{
+					"move": "Swoosh",
+					"sp": 40
+				},
+				{
+					"move": "Skysplitter",
+					"sp": 55
+				},
+				{
+					"move": "Agility +20",
+					"sp": 75
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 100
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 120
+				},
+				{
+					"move": "Kaboomle",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +12", "Agility +20"]
+		},
+		"Sucker Puncher": {
+			"moves": [
+				{
+					"move": "Heart Breaker",
+					"sp": 3
+				},
+				{
+					"move": "Mercurial Thrust",
+					"sp": 10
+				},
+				{
+					"move": "Kasap",
+					"sp": 20
+				},
+				{
+					"move": "Poison Attack",
+					"sp": 30
+				},
+				{
+					"move": "Sleep Attack",
+					"sp": 50
+				},
+				{
+					"move": "Hawkeye Claw",
+					"sp": 70
+				},
+				{
+					"move": "Paralysing Punch",
+					"sp": 85
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 100
+				}
+			]
+		},
+		"Super Naturalist": {
+			"moves": [
+				{
+					"move": "Tongue Lashing",
+					"sp": 3
+				},
+				{
+					"move": "Wind Sickles",
+					"sp": 10
+				},
+				{
+					"move": "Poison Attack",
+					"sp": 20
+				},
+				{
+					"move": "Persecutter",
+					"sp": 30
+				},
+				{
+					"move": "War Cry",
+					"sp": 50
+				},
+				{
+					"move": "Mist Me",
+					"sp": 70
+				},
+				{
+					"move": "Max. HP +48",
+					"sp": 85
+				},
+				{
+					"move": "Tongue Bashing",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Granite Chin",
+					"sp": 120
+				},
+				{
+					"move": "Multi-Persecutter",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. HP +48", "Ultra Granite Chin"]
+		},
+		"Supersaint": {
+			"moves": [
+				{
+					"move": "Miracle Slash",
+					"sp": 3
+				},
+				{
+					"move": "Midheal",
+					"sp": 10
+				},
+				{
+					"move": "Max. MP +16",
+					"sp": 20
+				},
+				{
+					"move": "Zapple",
+					"sp": 30
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 50
+				},
+				{
+					"move": "Multiheal",
+					"sp": 70
+				},
+				{
+					"move": "Prezing",
+					"sp": 85
+				},
+				{
+					"move": "Hand of God",
+					"sp": 100
+				},
+				{
+					"move": "Kazap",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +16"]
+		},
+		"Supreme Healer": {
+			"moves": [
+				{
+					"move": "Moreheal",
+					"sp": 10
+				},
+				{
+					"move": "Dodgy Dance",
+					"sp": 20
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 30
+				},
+				{
+					"move": "Multiheal",
+					"sp": 50
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 70
+				},
+				{
+					"move": "Kerplunk Dance",
+					"sp": 100
+				},
+				{
+					"move": "Kazing",
+					"sp": 150
+				},
+				{
+					"move": "Omniheal",
+					"sp": 200
+				}
+			],
+			"category": "Combination",
+			"from": [
+				["Healer", "Cure-All"],
+				["Paramedic", "Cure-All"]
+			]
+		},
+		"Sweet Dreamer": {
+			"moves": [
+				{
+					"move": "Blunt",
+					"sp": 3
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Sweet Breath",
+					"sp": 20
+				},
+				{
+					"move": "Victimiser",
+					"sp": 30
+				},
+				{
+					"move": "Max. MP +16",
+					"sp": 50
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 70
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Fidget",
+					"sp": 100
+				}
+			],
+			"traits": ["Max. MP +16", "Ultra Fidget"]
+		},
+		"Swordmaster": {
+			"moves": [
+				{
+					"move": "Miracle Slash",
+					"sp": 10
+				},
+				{
+					"move": "Brightsplitter",
+					"sp": 20
+				},
+				{
+					"move": "Multiheal",
+					"sp": 30
+				},
+				{
+					"move": "Attack +16",
+					"sp": 50
+				},
+				{
+					"move": "Pinpoint Punch",
+					"sp": 70
+				},
+				{
+					"move": "Prezing",
+					"sp": 85
+				},
+				{
+					"move": "Gigagash",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Sizz Ward",
+					"sp": 120
+				},
+				{
+					"move": "Solar Flair",
+					"sp": 150
+				},
+				{
+					"move": "Irresistant Strike",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +16", "Ultra Sizz Ward", "Irresistant Strike"],
+			"category": "Combination",
+			"from": [["Shadow Knight", "Shiny Dancer"]]
+		},
+		"Tempest": {
+			"moves": [
+				{
+					"move": "Mist Me",
+					"sp": 3
+				},
+				{
+					"move": "Swoosh",
+					"sp": 10
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 20
+				},
+				{
+					"move": "Lightning",
+					"sp": 30
+				},
+				{
+					"move": "Multiheal",
+					"sp": 50
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 70
+				},
+				{
+					"move": "Ultra Woosh Ward",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Clear Thinker",
+					"sp": 100
+				},
+				{
+					"move": "Bounce",
+					"sp": 120
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Woosh Ward", "Ultra Clear Thinker"]
+		},
+		"The Almighty": {
+			"moves": [
+				{
+					"move": "Sultry Dance",
+					"sp": 10
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 20
+				},
+				{
+					"move": "Hotstepper",
+					"sp": 30
+				},
+				{
+					"move": "Max. HP +12",
+					"sp": 50
+				},
+				{
+					"move": "Multiheal",
+					"sp": 70
+				},
+				{
+					"move": "Hand of God",
+					"sp": 85
+				},
+				{
+					"move": "Prezing",
+					"sp": 100
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 120
+				},
+				{
+					"move": "Hustle Dance",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 200
+				}
+			],
+			"traits": ["Max. HP +12"]
+		},
+		"The Dragonlord": {
+			"moves": [
+				{
+					"move": "Inferno",
+					"sp": 10
+				},
+				{
+					"move": "Moreheal",
+					"sp": 20
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 30
+				},
+				{
+					"move": "Black Light",
+					"sp": 50
+				},
+				{
+					"move": "Defence +8",
+					"sp": 70
+				},
+				{
+					"move": "Burning Breath",
+					"sp": 85
+				},
+				{
+					"move": "Kasizzle",
+					"sp": 100
+				},
+				{
+					"move": "Defence +16",
+					"sp": 120
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 200
+				}
+			],
+			"traits": ["Defence +8", "Defence +16"]
+		},
+		"The Mono-Pod": {
+			"moves": [
+				{
+					"move": "Seethe",
+					"sp": 10
+				},
+				{
+					"move": "Mist Me",
+					"sp": 20
+				},
+				{
+					"move": "Seasplitter",
+					"sp": 30
+				},
+				{
+					"move": "Katoxle",
+					"sp": 50
+				},
+				{
+					"move": "Snap, Crackle, Poof",
+					"sp": 70
+				},
+				{
+					"move": "Right as Rain",
+					"sp": 85
+				},
+				{
+					"move": "Maelstrom",
+					"sp": 100
+				},
+				{
+					"move": "Tidal Wave",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 150
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 200
+				}
+			]
+		},
+		"Therapist": {
+			"moves": [
+				{
+					"move": "Heal",
+					"sp": 3
+				},
+				{
+					"move": "Squelch",
+					"sp": 10
+				},
+				{
+					"move": "Kabuff",
+					"sp": 20
+				},
+				{
+					"move": "Midheal",
+					"sp": 30
+				},
+				{
+					"move": "Zing",
+					"sp": 50
+				},
+				{
+					"move": "Insulatle",
+					"sp": 70
+				},
+				{
+					"move": "Multiheal",
+					"sp": 85
+				},
+				{
+					"move": "Buffer Zone",
+					"sp": 100
+				},
+				{
+					"move": "Prezing",
+					"sp": 120
+				}
+			]
+		},
+		"Thespidor Revival": {
+			"moves": [
+				{
+					"move": "Kafuddle",
+					"sp": 10
+				},
+				{
+					"move": "Black Breath",
+					"sp": 20
+				},
+				{
+					"move": "Thwack",
+					"sp": 30
+				},
+				{
+					"move": "Multi-Persecutter",
+					"sp": 50
+				},
+				{
+					"move": "Slowstorm",
+					"sp": 70
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 85
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 100
+				},
+				{
+					"move": "Bad Hand",
+					"sp": 120
+				},
+				{
+					"move": "Uncharity Ball",
+					"sp": 150
+				},
+				{
+					"move": "Confusing Twist",
+					"sp": 200
+				}
+			]
+		},
+		"Thespidor": {
+			"moves": [
+				{
+					"move": "Fizzle",
+					"sp": 10
+				},
+				{
+					"move": "Katoxle",
+					"sp": 20
+				},
+				{
+					"move": "Multi-Victimiser",
+					"sp": 30
+				},
+				{
+					"move": "Kanumb",
+					"sp": 50
+				},
+				{
+					"move": "Kazammle",
+					"sp": 70
+				},
+				{
+					"move": "Maelstrom",
+					"sp": 85
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 100
+				},
+				{
+					"move": "Cremate",
+					"sp": 120
+				},
+				{
+					"move": "Kacraggle",
+					"sp": 150
+				},
+				{
+					"move": "Uncharity Ball",
+					"sp": 200
+				}
+			]
+		},
+		"Tormentor": {
+			"moves": [
+				{
+					"move": "Fizzle",
+					"sp": 3
+				},
+				{
+					"move": "Zammle",
+					"sp": 10
+				},
+				{
+					"move": "Max. MP +16",
+					"sp": 20
+				},
+				{
+					"move": "Critical Meltdown",
+					"sp": 30
+				},
+				{
+					"move": "War Cry",
+					"sp": 50
+				},
+				{
+					"move": "Kazam",
+					"sp": 70
+				},
+				{
+					"move": "Ultra Tough Customer",
+					"sp": 85
+				},
+				{
+					"move": "Hellish Howl",
+					"sp": 100
+				},
+				{
+					"move": "Giga Drain Magic",
+					"sp": 120
+				},
+				{
+					"move": "Slowstorm",
+					"sp": 150
+				}
+			],
+			"traits": ["Max. MP +16", "Ultra Tough Customer"]
+		},
+		"Troublemaker": {
+			"moves": [
+				{
+					"move": "Weird Dance",
+					"sp": 3
+				},
+				{
+					"move": "Woosh",
+					"sp": 10
+				},
+				{
+					"move": "Dodgy Dance",
+					"sp": 20
+				},
+				{
+					"move": "Gobstopper",
+					"sp": 30
+				},
+				{
+					"move": "Fuddle",
+					"sp": 50
+				},
+				{
+					"move": "Kasnooze",
+					"sp": 70
+				},
+				{
+					"move": "Thin Air",
+					"sp": 85
+				},
+				{
+					"move": "Kafuddle",
+					"sp": 100
+				},
+				{
+					"move": "Brake Wind",
+					"sp": 120
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 150
+				}
+			]
+		},
+		"Tyriant": {
+			"moves": [
+				{
+					"move": "Oomph",
+					"sp": 10
+				},
+				{
+					"move": "Kasap",
+					"sp": 20
+				},
+				{
+					"move": "Falcon Slash",
+					"sp": 30
+				},
+				{
+					"move": "Armour Harmer",
+					"sp": 50
+				},
+				{
+					"move": "Frost Fangs",
+					"sp": 70
+				},
+				{
+					"move": "Kazammle",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Zam Ward",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Visionary",
+					"sp": 120
+				},
+				{
+					"move": "Shadow Blast",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Zam Ward", "Ultra Visionary"]
+		},
+		"Überkilling Machine": {
+			"moves": [
+				{
+					"move": "Dragon Slash",
+					"sp": 10
+				},
+				{
+					"move": "Multislash",
+					"sp": 20
+				},
+				{
+					"move": "Helm Splitter",
+					"sp": 30
+				},
+				{
+					"move": "Parallax",
+					"sp": 50
+				},
+				{
+					"move": "Attack +12",
+					"sp": 70
+				},
+				{
+					"move": "Frost Fangs",
+					"sp": 85
+				},
+				{
+					"move": "Seasplitter",
+					"sp": 100
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 120
+				},
+				{
+					"move": "Attack +16",
+					"sp": 150
+				},
+				{
+					"move": "Gigacross",
+					"sp": 200
+				}
+			],
+			"traits": ["Attack +12", "Attack +16"]
+		},
+		"V. Big Jumper": {
+			"moves": [
+				{
+					"move": "Helm Splitter",
+					"sp": 3
+				},
+				{
+					"move": "Zap",
+					"sp": 10
+				},
+				{
+					"move": "Bang",
+					"sp": 20
+				},
+				{
+					"move": "Hatchet Man",
+					"sp": 30
+				},
+				{
+					"move": "Attack +8",
+					"sp": 50
+				},
+				{
+					"move": "Oomph",
+					"sp": 70
+				},
+				{
+					"move": "Boom",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Zam Ward",
+					"sp": 100
+				}
+			],
+			"traits": ["Attack +8", "Ultra Zam Ward"]
+		},
+		"Vagabond": {
+			"moves": [
+				{
+					"move": "Gust Slash",
+					"sp": 3
+				},
+				{
+					"move": "Lightning Slash",
+					"sp": 10
+				},
+				{
+					"move": "Mercurial Thrust",
+					"sp": 20
+				},
+				{
+					"move": "Multislash",
+					"sp": 30
+				},
+				{
+					"move": "Skysplitter",
+					"sp": 50
+				},
+				{
+					"move": "Pinpoint Punch",
+					"sp": 70
+				},
+				{
+					"move": "Kaswoosh",
+					"sp": 85
+				},
+				{
+					"move": "Gigaslash",
+					"sp": 100
+				},
+				{
+					"move": "Ultra Woosh Ward",
+					"sp": 120
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Woosh Ward"]
+		},
+		"Vaudevillian": {
+			"moves": [
+				{
+					"move": "War Cry",
+					"sp": 3
+				},
+				{
+					"move": "Flame Breath",
+					"sp": 10
+				},
+				{
+					"move": "Miracle Slash",
+					"sp": 20
+				},
+				{
+					"move": "Sword Dance",
+					"sp": 30
+				},
+				{
+					"move": "Lightning",
+					"sp": 50
+				},
+				{
+					"move": "Tongue Bashing",
+					"sp": 70
+				},
+				{
+					"move": "Pearly Gates",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Woosh Ward",
+					"sp": 100
+				},
+				{
+					"move": "Kerplunk Dance",
+					"sp": 120
+				}
+			],
+			"traits": ["Ultra Woosh Ward"]
+		},
+		"Walking Disaster": {
+			"moves": [
+				{
+					"move": "Starfall",
+					"sp": 10
+				},
+				{
+					"move": "Cremate",
+					"sp": 20
+				},
+				{
+					"move": "Tidal Wave",
+					"sp": 30
+				},
+				{
+					"move": "Boulder Toss",
+					"sp": 50
+				},
+				{
+					"move": "Wind Shear",
+					"sp": 75
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 100
+				},
+				{
+					"move": "Big Banga",
+					"sp": 150
+				},
+				{
+					"move": "Bad Hand",
+					"sp": 200
+				}
+			]
+		},
+		"Warmonger": {
+			"moves": [
+				{
+					"move": "Mercurial Thrust",
+					"sp": 10
+				},
+				{
+					"move": "Propeller Blade",
+					"sp": 20
+				},
+				{
+					"move": "Roundhouse Kick",
+					"sp": 30
+				},
+				{
+					"move": "Miracle Slash",
+					"sp": 50
+				},
+				{
+					"move": "Knuckle Sandwich",
+					"sp": 70
+				},
+				{
+					"move": "Hawkeye Claw",
+					"sp": 85
+				},
+				{
+					"move": "Anchorman",
+					"sp": 100
+				},
+				{
+					"move": "Rake 'n' Break",
+					"sp": 120
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 150
+				},
+				{
+					"move": "Hand of God",
+					"sp": 200
+				}
+			]
+		},
+		"Water Baby": {
+			"moves": [
+				{
+					"move": "Splash",
+					"sp": 3
+				},
+				{
+					"move": "Kabuff",
+					"sp": 10
+				},
+				{
+					"move": "Splash Damage",
+					"sp": 20
+				},
+				{
+					"move": "Moreheal",
+					"sp": 30
+				},
+				{
+					"move": "Multiheal",
+					"sp": 50
+				},
+				{
+					"move": "Kasplash",
+					"sp": 70
+				},
+				{
+					"move": "Right as Rain",
+					"sp": 85
+				},
+				{
+					"move": "Ultra Splish Ward",
+					"sp": 100
+				},
+				{
+					"move": "Maelstrom",
+					"sp": 120
+				},
+				{
+					"move": "Auto-Cadabra",
+					"sp": 150
+				}
+			],
+			"traits": ["Ultra Splish Ward", "Auto-Cadabra"]
+		},
+		"Waylayer": {
+			"moves": [
+				{
+					"move": "Heart Breaker",
+					"sp": 3
+				},
+				{
+					"move": "Tox",
+					"sp": 10
+				},
+				{
+					"move": "Numb",
+					"sp": 20
+				},
+				{
+					"move": "Assassin's Stab",
+					"sp": 30
+				},
+				{
+					"move": "Parallax",
+					"sp": 50
+				},
+				{
+					"move": "Black Light",
+					"sp": 70
+				},
+				{
+					"move": "Blightsplitter",
+					"sp": 85
+				},
+				{
+					"move": "Kazam",
+					"sp": 100
+				},
+				{
+					"move": "Multi-Victimiser",
+					"sp": 120
+				}
+			]
+		},
+		"Wind Dancer": {
+			"moves": [
+				{
+					"move": "Woosh",
+					"sp": 3
+				},
+				{
+					"move": "Weird Dance",
+					"sp": 10
+				},
+				{
+					"move": "Sultry Dance",
+					"sp": 20
+				},
+				{
+					"move": "Wind Sickles",
+					"sp": 30
+				},
+				{
+					"move": "Fan Dango",
+					"sp": 50
+				},
+				{
+					"move": "Insulate",
+					"sp": 70
+				},
+				{
+					"move": "Swoosh",
+					"sp": 85
+				},
+				{
+					"move": "Thin Air",
+					"sp": 100
+				}
+			]
+		},
+		"Wise Dragon": {
+			"moves": [
+				{
+					"move": "Fire Breath",
+					"sp": 3
+				},
+				{
+					"move": "Heart Breaker",
+					"sp": 10
+				},
+				{
+					"move": "Attack Attacker",
+					"sp": 20
+				},
+				{
+					"move": "Pyre o' Fire",
+					"sp": 30
+				},
+				{
+					"move": "War Cry",
+					"sp": 50
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 70
+				},
+				{
+					"move": "Chilly Breath",
+					"sp": 85
+				},
+				{
+					"move": "Magma Blast",
+					"sp": 100
+				}
+			]
+		},
+		"Wrecker": {
+			"moves": [
+				{
+					"move": "Helm Splitter",
+					"sp": 3
+				},
+				{
+					"move": "Frenzy",
+					"sp": 10
+				},
+				{
+					"move": "Stomp",
+					"sp": 20
+				},
+				{
+					"move": "War Cry",
+					"sp": 30
+				},
+				{
+					"move": "Anchorman",
+					"sp": 50
+				},
+				{
+					"move": "Attack +16",
+					"sp": 70
+				},
+				{
+					"move": "Critical Gambit",
+					"sp": 85
+				},
+				{
+					"move": "Withering Look",
+					"sp": 100
+				},
+				{
+					"move": "Attack +36",
+					"sp": 120
+				},
+				{
+					"move": "Big Banga",
+					"sp": 150
+				}
+			],
+			"traits": ["Attack +16", "Attack +36"]
+		},
+		"Wyrmhole Dragon": {
+			"moves": [
+				{
+					"move": "Skysplitter",
+					"sp": 10
+				},
+				{
+					"move": "Kasizzle",
+					"sp": 20
+				},
+				{
+					"move": "Wisdom +8",
+					"sp": 30
+				},
+				{
+					"move": "Lightning Storm",
+					"sp": 50
+				},
+				{
+					"move": "Attack +12",
+					"sp": 70
+				},
+				{
+					"move": "Grim Breath",
+					"sp": 85
+				},
+				{
+					"move": "Magic Burst",
+					"sp": 100
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 120
+				},
+				{
+					"move": "Wave of Panic",
+					"sp": 150
+				},
+				{
+					"move": "Cosmic Breathing",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +8", "Attack +12"]
+		},
+		"Xenlon": {
+			"moves": [
+				{
+					"move": "Freezing Blizzard",
+					"sp": 10
+				},
+				{
+					"move": "Deep Breath",
+					"sp": 20
+				},
+				{
+					"move": "Magic Pop",
+					"sp": 30
+				},
+				{
+					"move": "Scorch",
+					"sp": 50
+				},
+				{
+					"move": "Defence +8",
+					"sp": 70
+				},
+				{
+					"move": "Kazapple",
+					"sp": 85
+				},
+				{
+					"move": "Defence +16",
+					"sp": 100
+				},
+				{
+					"move": "Hellitosis",
+					"sp": 120
+				},
+				{
+					"move": "Ice Age",
+					"sp": 150
+				},
+				{
+					"move": "Wave of Relief",
+					"sp": 200
+				}
+			],
+			"traits": ["Defence +8", "Defence +16"]
+		},
+		"Zoma": {
+			"moves": [
+				{
+					"move": "Freezing Blizzard",
+					"sp": 10
+				},
+				{
+					"move": "Black Light",
+					"sp": 20
+				},
+				{
+					"move": "Kacrackle",
+					"sp": 30
+				},
+				{
+					"move": "Wisdom +16",
+					"sp": 50
+				},
+				{
+					"move": "Bounce",
+					"sp": 70
+				},
+				{
+					"move": "Slowstorm",
+					"sp": 85
+				},
+				{
+					"move": "Ice Age",
+					"sp": 100
+				},
+				{
+					"move": "Auto-Restora",
+					"sp": 120
+				},
+				{
+					"move": "Disruptive Wave",
+					"sp": 150
+				},
+				{
+					"move": "Big Banga",
+					"sp": 200
+				}
+			],
+			"traits": ["Wisdom +16", "Auto-Restora"]
 		}
 	}
 }

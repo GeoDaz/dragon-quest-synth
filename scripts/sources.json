@@ -126,7 +126,17 @@
 		{
 			"url": "https://meowdb.com/db/dragon-quest-monsters-withered-world/monsters",
 			"data": ["noms EN officiels", "noms FR officiels", "familles", "rangs", "taille", "œuf", "stats", "résistances", "traits", "talents", "synthèses"],
-			"notes": "Liste en tableau HTML (nom, No., famille, rang, taille, stats ; No. « Collab » pour les monstres collab). Recettes dans chaque fiche /monsters/<slug>, section « Make it » (li : a.bst-m = monstre, span.bst-any = « any [rank X] Famille », tag « Needs +N », « Family rule », « Four-monster »). Recoupe GameWith : toutes nos recettes y figurent ; ajoute celles des rangs S/X. Détails des fiches (sections res-heading, stats-heading, traits-heading, talent-heading, other-names) identiques à DQM4Details.json pour 157 monstres sur 158 ; résistances de statut = valeur S. Pas de talents aléatoires ni de taux de butin."
+			"notes": "Liste en tableau HTML (nom, No., famille, rang, taille, stats ; No. « Collab » pour les monstres collab). Recettes dans chaque fiche /monsters/<slug>, section « Make it » (li : a.bst-m = monstre, span.bst-any = « any [rank X] Famille », tag « Needs +N », « Family rule », « Four-monster »). Recoupe GameWith : toutes nos recettes y figurent ; ajoute celles des rangs S/X. Détails des fiches (sections res-heading, stats-heading, traits-heading, talent-heading, other-names) identiques à DQM4Details.json pour 157 monstres sur 158 ; résistances de statut = valeur S. Pas de talents aléatoires ni de taux de butin. Section « Find it » (find-heading) : zone, niveau, moment (Any/Day/Night → always/day/night), EXP, or ; zones officielles du jeu complet (KarekiPlain de la démo = Witherwood Plains, KarekiWasteland = The Parchland, KarekiWetland = The Sogswamp, KarekiCave = The Spelunk, KarekiShrineB1F = Shrine of Serenity, Interior)."
+		},
+		{
+			"url": "https://meowdb.com/db/dragon-quest-monsters-withered-world/talents",
+			"data": ["talents", "paliers de SP", "combinaisons de talents"],
+			"notes": "La liste omet les traits de stats des talents mixtes : prendre chaque page /talents/<slug> (tableau « Steps by points », type « Trait » pour les traits, nom JP, « Evolves into X. », « Made by combining A with B. », « A or B » possible). Fait foi sur la démo : 10 talents de la démo différaient (Kacrackle Slash → Frost Slash, Cyclown → Wind Sickles), alignés le 2026-12-04. « A, B or C with A, B or C » = paires distinctes."
+		},
+		{
+			"url": "https://meowdb.com/db/dragon-quest-monsters-withered-world/skills",
+			"data": ["compétences", "élément", "cible", "MP", "description EN"],
+			"notes": "Tableau HTML de 227 compétences. Éléments : Electricity → thunder, Ice → freeze, Explosions → explosion, Stun → rest, Bedazzlement → bedazzle, MP Absorption → drain_mp, Antimagic → seal, « A and B » → deux éléments. Pas de description FR. Fait foi sur la démo pour les PM, la cible et la description EN (ex. Gigagash 56 → 40 PM)."
 		}
 	],
 	"DQMJ1": [
