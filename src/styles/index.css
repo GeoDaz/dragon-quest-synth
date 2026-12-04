@@ -3505,7 +3505,7 @@ img.family {
 	}
 }
 
-@media (max-width: 992px) {
+@media (min-width: 577px) and (max-width: 992px) {
 	.reserve-expand-button {
 		display: none;
 	}
@@ -3513,8 +3513,103 @@ img.family {
 
 @media (max-width: 576px) {
 	.reserve-panel {
+		width: 96px;
+		max-width: 96px;
+	}
+
+	.reserve-sidebar.expanded .reserve-panel {
 		width: calc(100vw - 56px);
 		max-width: calc(100vw - 56px);
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-head {
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 6px;
+		padding: 8px 4px;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-title {
+		flex: 1 0 100%;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 4px;
+		font-size: 0.85em;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-search,
+	.reserve-sidebar:not(.expanded) .reserve-possible,
+	.reserve-sidebar:not(.expanded) .reserve-subtitle .reserve-icon-button,
+	.reserve-sidebar:not(.expanded) .reserve-parents,
+	.reserve-sidebar:not(.expanded) .reserve-goal-none,
+	.reserve-sidebar:not(.expanded) .reserve-goal-more,
+	.reserve-sidebar:not(.expanded) .reserve-stepper,
+	.reserve-sidebar:not(.expanded) .reserve-row > .reserve-icon-button,
+	.reserve-sidebar:not(.expanded) .reserve-option > .reserve-icon-button {
+		display: none;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-body {
+		padding: 8px 6px 96px;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-section {
+		margin-top: 12px;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-subtitle {
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 4px;
+		font-size: 0.7em;
+		text-align: center;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-row,
+	.reserve-sidebar:not(.expanded) .reserve-option {
+		flex-direction: column;
+		gap: 2px;
+		padding: 4px 2px;
+		text-align: center;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-link {
+		flex-direction: column;
+		gap: 2px;
+		width: 100%;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-option-body {
+		align-items: center;
+		width: 100%;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-name {
+		display: -webkit-box;
+		width: 100%;
+		font-size: 0.7em;
+		line-height: 1.2;
+		white-space: normal;
+		overflow-wrap: anywhere;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-option-marks {
+		flex-direction: row;
+		align-items: center;
+		justify-content: center;
+		gap: 4px;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-rank {
+		width: 28px;
+	}
+
+	.reserve-sidebar:not(.expanded) .reserve-empty,
+	.reserve-sidebar:not(.expanded) .reserve-more {
+		font-size: 0.7em;
+		text-align: center;
 	}
 }
 

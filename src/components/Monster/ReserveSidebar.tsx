@@ -6,6 +6,7 @@ import {
 	SynthesisOption,
 	GoalRecipe,
 	familyOf,
+	goalConsumption,
 	goalRecipes,
 	possibleSyntheses,
 	rankIndexer,
@@ -39,6 +40,7 @@ interface Props {
 	onClear: () => void;
 	goals: string[];
 	onToggleGoal: (name: string) => void;
+	onSynthesizeGoal: (name: string, used: ReserveEntry[]) => void;
 	onClearGoals: () => void;
 }
 
@@ -57,6 +59,7 @@ const ReserveSidebar: React.FC<Props> = ({
 	onClear,
 	goals,
 	onToggleGoal,
+	onSynthesizeGoal,
 	onClearGoals,
 }) => {
 	const [shown, setShown] = useState(PAGE_SIZE);
@@ -204,6 +207,17 @@ const ReserveSidebar: React.FC<Props> = ({
 												goal={goal}
 												recipes={recipes}
 												onRemove={onToggleGoal}
+												onSynthesize={() =>
+													onSynthesizeGoal(
+														goal.name,
+														recipes[0]
+															? goalConsumption(
+																	recipes[0],
+																	stock
+																)
+															: []
+													)
+												}
 											/>
 										))}
 									</ul>
@@ -249,7 +263,7 @@ const ReserveSidebar: React.FC<Props> = ({
 							)}
 						</section>
 						{!!entries.length && (
-							<section className="reserve-section">
+							<section className="reserve-section reserve-possible">
 								<h3 className="reserve-subtitle">
 									{translateUI('Possible syntheses')}
 									<span className="reserve-count">
@@ -358,10 +372,12 @@ const GoalRow = ({
 	goal,
 	recipes,
 	onRemove,
+	onSynthesize,
 }: {
 	goal: Monster;
 	recipes: GoalRecipe[];
 	onRemove: (name: string) => void;
+	onSynthesize: () => void;
 }) => {
 	const { translateMonster, translateUI } = useTranslate();
 	const { walkFrom } = useContext(TrailContext);
@@ -418,6 +434,14 @@ const GoalRow = ({
 					</button>
 				)}
 			</span>
+			<button
+				type="button"
+				className={makeClassName('reserve-icon-button', ready && 'owned')}
+				onClick={onSynthesize}
+				title={translateUI('Synthesize and move to the reserve')}
+			>
+				<Icon name="box-arrow-in-down" />
+			</button>
 			<button
 				type="button"
 				className="reserve-icon-button"

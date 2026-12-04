@@ -230,6 +230,7 @@ const PageLines: React.FC<Props> = props => {
 		expanded: reserveExpanded,
 		toggleExpanded: toggleReserveExpanded,
 		addToReserve,
+		synthesizeGoal,
 		removeFromReserve,
 		dropFromReserve,
 		clearReserve,
@@ -613,6 +614,7 @@ const PageLines: React.FC<Props> = props => {
 									entries={entries}
 									goals={goals}
 									onToggleGoal={toggleGoal}
+									onSynthesizeGoal={synthesizeGoal}
 									onClearGoals={clearGoals}
 									stock={stock}
 									monsters={allMonsters}

@@ -216,6 +216,22 @@ export interface GoalRecipe {
 	combo: ReserveEntry[] | null;
 }
 
+export const goalConsumption = (
+	recipe: GoalRecipe,
+	stock: ReserveStock
+): ReserveEntry[] => {
+	const left = { ...stock };
+	const used: string[] = [];
+	recipe.parts
+		.filter(part => part.kind == 'monster')
+		.forEach(part => {
+			if (!left[part.token]) return;
+			left[part.token]--;
+			used.push(part.token);
+		});
+	return countUsed(used);
+};
+
 export const goalRecipes = (
 	goal: Monster,
 	monsters: Monsters,

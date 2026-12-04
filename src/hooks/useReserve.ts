@@ -98,6 +98,23 @@ const useReserve = (game: string) => {
 		);
 	}, []);
 
+	const synthesizeGoal = useCallback((name: string, used: ReserveEntry[]) => {
+		setEntries(current => {
+			const consumed = current
+				.map(entry => {
+					const spent = used.find(parent => parent.name == entry.name);
+					return spent ? { ...entry, count: entry.count - spent.count } : entry;
+				})
+				.filter(entry => entry.count > 0);
+			return consumed.some(entry => entry.name == name)
+				? consumed.map(entry =>
+						entry.name == name ? { ...entry, count: entry.count + 1 } : entry
+					)
+				: [...consumed, { name, count: 1 }];
+		});
+		setGoals(current => current.filter(goal => goal != name));
+	}, []);
+
 	const removeFromReserve = useCallback((name: string) => {
 		setEntries(current =>
 			current
@@ -157,6 +174,7 @@ const useReserve = (game: string) => {
 		expanded,
 		toggleExpanded,
 		addToReserve,
+		synthesizeGoal,
 		removeFromReserve,
 		dropFromReserve,
 		clearReserve,
