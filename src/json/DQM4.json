@@ -1112,17 +1112,17 @@
 				"rank": "S",
 				"family": "Dragon",
 				"synthesis": [["Dragonlord", "Dread Dragon"]]
-			},
+			}
+		],
+		"X": [
 			{
 				"name": "Lord Of The Dragovians",
-				"rank": "S",
+				"rank": "X",
 				"family": "Dragon",
 				"synthesis": [
 					["True Dragonlord", "Alabast Dragon", "Rhapthorne", "The Almighty"]
 				]
-			}
-		],
-		"X": [
+			},
 			{
 				"name": "Xenlon",
 				"rank": "X",
