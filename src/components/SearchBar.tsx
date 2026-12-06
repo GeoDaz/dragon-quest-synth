@@ -2,6 +2,7 @@ import React, { useState, useEffect, useContext } from 'react';
 import { Button } from 'react-bootstrap';
 import Form from 'react-bootstrap/Form';
 import Icon from './Icon';
+import ClearInput from './ClearInput';
 import { SearchContext } from '@/context/search';
 import { makeClassName } from '@/functions';
 import { Option } from '@/types/Ui';
@@ -91,24 +92,32 @@ const SearchBar: React.FC<Props> = ({
 		onSubmit(value);
 	};
 
+	const handleClear = () => {
+		setSearch('');
+		setSelection(null);
+		handleSubmit('');
+	};
+
 	return (
 		<div className="form search d-flex mb-3">
 			<Form.Label htmlFor="lines-search" visuallyHidden>
 				Research
 			</Form.Label>
-			<Form.Control
-				ref={forwardRef}
-				type="text"
-				id="lines-search"
-				placeholder={label}
-				style={{ width, maxWidth: '100%' }}
-				onChange={handleSearch}
-				value={search || ''}
-				onKeyDown={onKeyDown}
-				autoComplete="off"
-				className="research"
-				disabled={disabled}
-			/>
+			<ClearInput show={!!search && !disabled} onClear={handleClear}>
+				<Form.Control
+					ref={forwardRef}
+					type="text"
+					id="lines-search"
+					placeholder={label}
+					style={{ width, maxWidth: '100%' }}
+					onChange={handleSearch}
+					value={search || ''}
+					onKeyDown={onKeyDown}
+					autoComplete="off"
+					className="research"
+					disabled={disabled}
+				/>
+			</ClearInput>
 			{previews.length > 0 && (
 				<div className="previews" role="listbox" aria-expanded tabIndex={0}>
 					{previews.map((preview, i) => (

@@ -19,6 +19,7 @@ import useReserveFilter from '@/hooks/useReserveFilter';
 import { TrailContext } from '@/context/trail';
 import AnchorLink from '../AnchorLink';
 import Icon from '../Icon';
+import ClearInput from '../ClearInput';
 import MonsterImg from './MonsterImg';
 import Rank from './Rank';
 import { Button } from 'react-bootstrap';
@@ -163,23 +164,15 @@ const ReserveSidebar: React.FC<Props> = ({
 					{(!!entries.length || !!goals.length) && (
 						<div className="reserve-search">
 							<Icon name="search" />
-							<input
-								type="search"
-								value={query}
-								onChange={e => setQuery(e.target.value)}
-								placeholder={translateUI('Search a monster')}
-								aria-label={translateUI('Search a monster')}
-							/>
-							{!!query && (
-								<button
-									type="button"
-									className="reserve-icon-button"
-									onClick={() => setQuery('')}
-									title={translateUI('Void')}
-								>
-									<Icon name="x-lg" />
-								</button>
-							)}
+							<ClearInput show={!!query} onClear={() => setQuery('')}>
+								<input
+									type="search"
+									value={query}
+									onChange={e => setQuery(e.target.value)}
+									placeholder={translateUI('Search a monster')}
+									aria-label={translateUI('Search a monster')}
+								/>
+							</ClearInput>
 						</div>
 					)}
 					<div className="reserve-body">

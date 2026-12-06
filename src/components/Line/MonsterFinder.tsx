@@ -2,6 +2,7 @@ import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { Button } from 'react-bootstrap';
 import Form from 'react-bootstrap/Form';
 import Icon from '@/components/Icon';
+import ClearInput from '@/components/ClearInput';
 import LineImage from './LineImage';
 import { SearchContext } from '@/context/search';
 import { MonsterInfoContext } from '@/context/monsterInfo';
@@ -141,7 +142,7 @@ const MonsterFinder: React.FC<Props> = ({
 
 	return (
 		<div className="monster-finder mb-3">
-			<div className="position-relative">
+			<ClearInput show={!!query && !disabled} onClear={() => setQuery('')}>
 				<Form.Label htmlFor={id} visuallyHidden>
 					{translateUI(label)}
 				</Form.Label>
@@ -154,14 +155,14 @@ const MonsterFinder: React.FC<Props> = ({
 					onChange={e => setQuery(e.target.value)}
 					onKeyDown={onKeyDown}
 					autoComplete="off"
-					className="research pe-5"
+					className="research"
 					disabled={disabled}
 				/>
 				<Icon
 					name="search"
 					className="position-absolute top-50 end-0 translate-middle-y me-3"
 				/>
-			</div>
+			</ClearInput>
 			{!!trimmedQuery && (
 				<>
 					<div className="text-muted small mt-2 mb-1">

@@ -4977,3 +4977,69 @@ a.talent-recipe-link:focus-visible {
 .navbar .licence-nav-measure > * {
 	flex-shrink: 0;
 }
+
+/* clearable inputs */
+.clearable {
+	position: relative;
+	display: flex;
+	align-items: center;
+	min-width: 0;
+	max-width: 100%;
+}
+
+.clearable > input {
+	padding-right: 2em;
+}
+
+.clear-input {
+	position: absolute;
+	top: 50%;
+	right: 0.6em;
+	display: flex;
+	padding: 0;
+	border: none;
+	background: none;
+	line-height: 1;
+	font-size: 0.95em;
+	color: var(--dl-muted);
+	transform: translateY(-50%);
+	opacity: 0;
+	pointer-events: none;
+	transition:
+		opacity 0.2s,
+		color 0.2s;
+}
+
+.clear-input:hover,
+.clear-input:focus-visible {
+	color: #e7ecf2;
+}
+
+.clearable:hover .clear-input,
+.clear-input:focus-visible {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+@media (hover: none) {
+	.clear-input {
+		opacity: 1;
+		pointer-events: auto;
+	}
+}
+
+.monster-finder .clearable > input {
+	padding-right: 4.5em;
+}
+
+.monster-finder .clear-input {
+	right: 2.75em;
+}
+
+.reserve-search .clearable {
+	flex: 1;
+}
+
+.reserve-search .clear-input {
+	right: 0.25em;
+}
