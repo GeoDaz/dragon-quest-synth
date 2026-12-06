@@ -3275,6 +3275,7 @@ img.family {
 .reserve-list,
 .reserve-options {
 	display: grid;
+	grid-template-columns: minmax(0, 1fr);
 	gap: 6px;
 	margin: 0;
 	padding: 0;
@@ -3563,6 +3564,7 @@ img.family {
 	.reserve-sidebar:not(.expanded) .reserve-parents,
 	.reserve-sidebar:not(.expanded) .reserve-goal-none,
 	.reserve-sidebar:not(.expanded) .reserve-goal-more,
+	.reserve-sidebar:not(.expanded) .reserve-goal-switch,
 	.reserve-sidebar:not(.expanded) .reserve-stepper,
 	.reserve-sidebar:not(.expanded) .reserve-row > .reserve-icon-button,
 	.reserve-sidebar:not(.expanded) .reserve-option > .reserve-icon-button {
@@ -3725,11 +3727,6 @@ body:has(.reserve-sidebar.open) .btn-scroll-up {
 	filter: grayscale(1);
 }
 
-.reserve-chip.missing {
-	opacity: 0.5;
-	text-decoration: line-through;
-}
-
 .reserve-goal-status {
 	font-size: 0.9em;
 	color: var(--dl-muted);
@@ -3760,6 +3757,57 @@ body:has(.reserve-sidebar.open) .btn-scroll-up {
 .reserve-goal-more:focus {
 	color: #e7ecf2;
 	border-color: var(--dl-label);
+}
+
+.reserve-goal a {
+	text-decoration: none;
+}
+
+.reserve-goal a.reserve-name {
+	color: #d5dde6;
+}
+
+.reserve-goal-thumb {
+	display: flex;
+	flex: none;
+}
+
+.reserve-goal-recipes {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 0;
+}
+
+.reserve-goal-lines {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	min-width: 0;
+}
+
+.reserve-goal-switch {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	gap: 1px;
+	white-space: nowrap;
+}
+
+.reserve-goal-arrow {
+	display: inline-flex;
+	padding: 0 1px;
+	border: none;
+	background: none;
+	font-size: 0.7em;
+	line-height: 1.6;
+	color: var(--dl-muted);
+	cursor: pointer;
+}
+
+.reserve-goal-arrow:hover,
+.reserve-goal-arrow:focus-visible {
+	color: #e7ecf2;
 }
 
 /* Game tabs */

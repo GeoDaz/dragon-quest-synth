@@ -113,13 +113,13 @@ const ReserveSidebar: React.FC<Props> = ({
 						className="reserve-expand-button"
 						aria-expanded={open}
 						title={translateUI(
-							expanded ? 'Shrink the reserve' : 'Expend the reserve'
+							expanded ? 'Shrink the reserve' : 'Expand the reserve'
 						)}
 					>
 						<Icon name={expanded ? 'chevron-right' : 'chevron-left'} />
 					</Button>
 				)}
-				{!expanded && (
+				{(!open || !expanded) && (
 					<Button
 						variant="outline"
 						type="button"
@@ -200,14 +200,11 @@ const ReserveSidebar: React.FC<Props> = ({
 												goal={goal}
 												recipes={recipes}
 												onRemove={onToggleGoal}
-												onSynthesize={() =>
+												onSynthesize={recipe =>
 													onSynthesizeGoal(
 														goal.name,
-														recipes[0]
-															? goalConsumption(
-																	recipes[0],
-																	stock
-																)
+														recipe
+															? goalConsumption(recipe, stock)
 															: []
 													)
 												}
@@ -370,39 +367,106 @@ const GoalRow = ({
 	goal: Monster;
 	recipes: GoalRecipe[];
 	onRemove: (name: string) => void;
-	onSynthesize: () => void;
+	onSynthesize: (recipe?: GoalRecipe) => void;
 }) => {
 	const { translateMonster, translateUI } = useTranslate();
 	const { walkFrom } = useContext(TrailContext);
 	const ready = recipes.some(recipe => !!recipe.combo);
 	const [unfolded, setUnfolded] = useState(false);
+	const [selected, setSelected] = useState<string>();
 	const label = translateMonster(goal.name);
+	const recipeKey = (recipe: GoalRecipe) => recipe.recipe.join('+');
+	const index = Math.max(
+		0,
+		recipes.findIndex(recipe => recipeKey(recipe) == selected)
+	);
+	const current = recipes[index];
+	const select = (i: number) =>
+		setSelected(recipeKey(recipes[(i + recipes.length) % recipes.length]));
+	const onNavigate =
+		walkFrom && current && (() => walkFrom(goal.name, current.recipe));
 	return (
 		<li className={makeClassName('reserve-option reserve-goal', ready && 'ready')}>
-			<AnchorLink
-				hash={goal.name}
-				className="reserve-link"
-				title={label}
-				onNavigate={
-					walkFrom &&
-					recipes[0] &&
-					(() => walkFrom(goal.name, recipes[0].recipe))
-				}
-			>
-				<MonsterImg name={goal.name} small title={label} />
+			<span className="reserve-link">
+				<AnchorLink
+					hash={goal.name}
+					onNavigate={onNavigate}
+					className="reserve-goal-thumb"
+					tabIndex={-1}
+					aria-hidden
+				>
+					<MonsterImg name={goal.name} small title={label} />
+				</AnchorLink>
 				<span className="reserve-option-body">
-					<span className="reserve-name">{label}</span>
+					<AnchorLink
+						hash={goal.name}
+						onNavigate={onNavigate}
+						className="reserve-name"
+						title={label}
+					>
+						{label}
+					</AnchorLink>
 					{recipes.length ? (
-						(unfolded ? recipes : recipes.slice(0, 1)).map((recipe, i) => (
-							<GoalRecipeLine key={i} recipe={recipe} />
-						))
+						<span className="reserve-goal-recipes">
+							<AnchorLink
+								hash={goal.name}
+								onNavigate={onNavigate}
+								className="reserve-goal-lines"
+								tabIndex={-1}
+							>
+								{(unfolded ? recipes : [current]).map((recipe, i) => (
+									<GoalRecipeLine key={i} recipe={recipe} />
+								))}
+							</AnchorLink>
+							{recipes.length > 1 && (
+								<span className="reserve-goal-switch">
+									{!unfolded && (
+										<button
+											type="button"
+											className="reserve-goal-arrow"
+											onClick={() => select(index - 1)}
+											title={translateUI('Previous synthesis')}
+										>
+											<Icon name="chevron-left" />
+										</button>
+									)}
+									<button
+										type="button"
+										className="reserve-goal-more"
+										onClick={() => setUnfolded(!unfolded)}
+										aria-expanded={unfolded}
+										title={translateUI(
+											unfolded
+												? 'Hide other syntheses'
+												: 'Show other syntheses'
+										)}
+									>
+										{unfolded ? (
+											<Icon name="chevron-up" />
+										) : (
+											`${index + 1}/${recipes.length}`
+										)}
+									</button>
+									{!unfolded && (
+										<button
+											type="button"
+											className="reserve-goal-arrow"
+											onClick={() => select(index + 1)}
+											title={translateUI('Next synthesis')}
+										>
+											<Icon name="chevron-right" />
+										</button>
+									)}
+								</span>
+							)}
+						</span>
 					) : (
 						<span className="reserve-goal-none">
 							{translateUI('No synthesis for this monster.')}
 						</span>
 					)}
 				</span>
-			</AnchorLink>
+			</span>
 			<span className="reserve-option-marks">
 				<span
 					className={makeClassName('reserve-goal-status', ready && 'ready')}
@@ -413,24 +477,11 @@ const GoalRow = ({
 					<Icon name={ready ? 'check-circle-fill' : 'hourglass-split'} />
 				</span>
 				<Rank name={goal.rank} className="reserve-rank" />
-				{recipes.length > 1 && (
-					<button
-						type="button"
-						className="reserve-goal-more"
-						onClick={() => setUnfolded(!unfolded)}
-						aria-expanded={unfolded}
-						title={translateUI(
-							unfolded ? 'Hide other syntheses' : 'Show other syntheses'
-						)}
-					>
-						{unfolded ? <Icon name="chevron-up" /> : `+${recipes.length - 1}`}
-					</button>
-				)}
 			</span>
 			<button
 				type="button"
 				className={makeClassName('reserve-icon-button', ready && 'owned')}
-				onClick={onSynthesize}
+				onClick={() => onSynthesize(current)}
 				title={translateUI('Synthesize and move to the reserve')}
 			>
 				<Icon name="box-arrow-in-down" />
@@ -449,7 +500,7 @@ const GoalRow = ({
 
 const GoalRecipeLine = ({ recipe }: { recipe: GoalRecipe }) => {
 	const { translateMonster, translateUI } = useTranslate();
-	const { parts, combo, rank, rankOk, plus } = recipe;
+	const { parts, combo, rank, plus } = recipe;
 	return (
 		<span
 			className={makeClassName(
@@ -492,12 +543,7 @@ const GoalRecipeLine = ({ recipe }: { recipe: GoalRecipe }) => {
 						</span>
 					))}
 			{!!rank && (
-				<span
-					className={makeClassName(
-						'reserve-chip',
-						!combo && (rankOk ? 'owned' : 'missing')
-					)}
-				>
+				<span className="reserve-chip">
 					{translateUI('Rank')} {rank}
 				</span>
 			)}

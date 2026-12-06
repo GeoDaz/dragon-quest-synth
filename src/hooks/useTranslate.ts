@@ -99,6 +99,8 @@ const translatedUI: StringObject = {
 	'Remove from goals': 'Retirer des objectifs',
 	'Clear the goals': 'Vider les objectifs',
 	'Synthesize and move to the reserve': 'Synthétiser et passer en réserve',
+	'Previous synthesis': 'Synthèse précédente',
+	'Next synthesis': 'Synthèse suivante',
 	'Ready to synthesize': 'Prêt à synthétiser',
 	'Missing components': 'Composants manquants',
 	'No synthesis for this monster.': 'Aucune synthèse pour ce monstre.',

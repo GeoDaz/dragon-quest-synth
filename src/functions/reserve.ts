@@ -211,7 +211,6 @@ export interface GoalRecipe {
 	recipe: string[];
 	parts: GoalPart[];
 	rank?: string;
-	rankOk: boolean;
 	plus?: string;
 	combo: ReserveEntry[] | null;
 }
@@ -258,6 +257,11 @@ export const goalRecipes = (
 			parents.forEach(token => {
 				needed[token] = (needed[token] || 0) + 1;
 			});
+			const anchored =
+				!rank ||
+				parents
+					.filter(isFamilyToken)
+					.some(token => !!index[familyOf(token)]?.[rank]?.length);
 			const parts: GoalPart[] = parents.map(token => {
 				if (token == 'Lower') {
 					return {
@@ -271,7 +275,12 @@ export const goalRecipes = (
 					const owned = lowestFirst(index[familyOf(token)]?.['']).filter(
 						name => rankIndex(monsters[name]?.rank) >= ceiling
 					);
-					return { token, kind: 'family', owned, ok: !!owned.length };
+					return {
+						token,
+						kind: 'family',
+						owned,
+						ok: anchored && !!owned.length,
+					};
 				}
 				const active = stock[token] || 0;
 				return {
@@ -281,11 +290,6 @@ export const goalRecipes = (
 					ok: active >= needed[token],
 				};
 			});
-			const families = parents.filter(isFamilyToken).map(familyOf);
-			const rankOk =
-				!rank ||
-				!families.length ||
-				families.some(family => !!index[family]?.[rank]?.length);
 			const lowers = parents.filter(token => token == 'Lower').length;
 			const strict = recipe.filter(token => token != 'Lower');
 			const combos = matchRecipe(strict, stock, monsters, rankIndex, index);
@@ -300,7 +304,6 @@ export const goalRecipes = (
 				recipe,
 				parts,
 				rank,
-				rankOk,
 				plus,
 				combo: best ? countUsed(best) : null,
 			};
