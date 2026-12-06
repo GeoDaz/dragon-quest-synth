@@ -76,18 +76,23 @@ const ReserveSidebar: React.FC<Props> = ({
 				rankIndex(monsters[a.name]?.rank) - rankIndex(monsters[b.name]?.rank)
 		);
 	}, [entries, monsters, ranks]);
-	const goalItems = useMemo(
-		() =>
-			open
-				? goals
-						.filter(name => monsters[name])
-						.map(name => ({
-							goal: monsters[name],
-							recipes: goalRecipes(monsters[name], monsters, stock, ranks),
-						}))
-				: [],
-		[open, goals, monsters, stock, ranks]
-	);
+	const goalItems = useMemo(() => {
+		if (!open) return [];
+		const required = (name: string) =>
+			(monsters[name]?.synthesis || []).flat().filter(token => !!monsters[token]);
+		return goals
+			.filter(name => monsters[name])
+			.map(name => ({
+				goal: monsters[name],
+				recipes: goalRecipes(
+					monsters[name],
+					monsters,
+					stock,
+					ranks,
+					new Set(goals.filter(other => other != name).flatMap(required))
+				),
+			}));
+	}, [open, goals, monsters, stock, ranks]);
 	const total = entries.reduce((sum, entry) => sum + entry.count, 0);
 	const { query, setQuery, search, filteredEntries, filteredOptions, filteredGoals } =
 		useReserveFilter(sortedEntries, options, goalItems);
@@ -498,6 +503,21 @@ const GoalRow = ({
 	);
 };
 
+const ParentImg = ({ parent }: { parent: ReserveEntry }) => {
+	const { translateMonster } = useTranslate();
+	return (
+		<span className="reserve-parent">
+			<span className="reserve-parent-img">
+				<MonsterImg name={parent.name} small title={translateMonster(parent.name)} />
+				{!!parent.family && (
+					<Family name={parent.family} className="reserve-parent-family" />
+				)}
+			</span>
+			{parent.count > 1 && <span className="reserve-times">×{parent.count}</span>}
+		</span>
+	);
+};
+
 const GoalRecipeLine = ({ recipe }: { recipe: GoalRecipe }) => {
 	const { translateMonster, translateUI } = useTranslate();
 	const { parts, combo, rank, plus } = recipe;
@@ -510,16 +530,7 @@ const GoalRecipeLine = ({ recipe }: { recipe: GoalRecipe }) => {
 		>
 			{combo
 				? combo.map(parent => (
-						<span key={parent.name} className="reserve-parent">
-							<MonsterImg
-								name={parent.name}
-								small
-								title={translateMonster(parent.name)}
-							/>
-							{parent.count > 1 && (
-								<span className="reserve-times">×{parent.count}</span>
-							)}
-						</span>
+						<ParentImg key={parent.name} parent={parent} />
 					))
 				: parts.map((part, i) => (
 						<span
@@ -566,16 +577,7 @@ const OptionRow = ({
 	const renderParents = (parents: ReserveEntry[], key?: number) => (
 		<span key={key} className="reserve-parents">
 			{parents.map(parent => (
-				<span key={parent.name} className="reserve-parent">
-					<MonsterImg
-						name={parent.name}
-						small
-						title={translateMonster(parent.name)}
-					/>
-					{parent.count > 1 && (
-						<span className="reserve-times">×{parent.count}</span>
-					)}
-				</span>
+				<ParentImg key={parent.name} parent={parent} />
 			))}
 			{!!rank && (
 				<span className="reserve-chip">

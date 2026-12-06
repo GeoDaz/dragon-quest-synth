@@ -3374,6 +3374,25 @@ img.family {
 	max-height: 100%;
 }
 
+.reserve-parent-img {
+	position: relative;
+	display: inline-flex;
+}
+
+.reserve-parent-img .reserve-parent-family {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	z-index: 2;
+	width: 10.5px;
+	height: 10.5px;
+	border-top: 1px solid #fff;
+	border-left: 1px solid #fff;
+	border-radius: 2px 2px 5px 2px;
+	opacity: 1;
+	pointer-events: none;
+}
+
 .reserve-times {
 	font-size: 0.75em;
 	font-weight: 700;

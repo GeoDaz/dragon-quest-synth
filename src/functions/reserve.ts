@@ -3,6 +3,7 @@ import { Monster, Monsters } from '@/types/Monster';
 export interface ReserveEntry {
 	name: string;
 	count: number;
+	family?: string;
 }
 
 export type ReserveStock = { [name: string]: number };
@@ -37,6 +38,34 @@ const countUsed = (names: string[]): ReserveEntry[] => {
 		counts[name] = (counts[name] || 0) + 1;
 	});
 	return Object.entries(counts).map(([name, count]) => ({ name, count }));
+};
+
+const familiesOf = (monster?: Monster): string[] =>
+	monster
+		? ([monster.family, monster.to, ...(monster.subfamily || [])].filter(
+				Boolean
+			) as string[])
+		: [];
+
+const withFamilies = (
+	recipe: string[],
+	entries: ReserveEntry[],
+	monsters: Monsters
+): ReserveEntry[] => {
+	const families = recipe.filter(isFamilyToken).map(familyOf);
+	if (!families.length) return entries;
+	const named: ReserveStock = {};
+	recipe
+		.filter(token => !isCondition(token) && !isFamilyToken(token))
+		.forEach(token => {
+			named[token] = (named[token] || 0) + 1;
+		});
+	return entries.map(entry => {
+		if (entry.count <= (named[entry.name] || 0)) return entry;
+		const owned = familiesOf(monsters[entry.name]);
+		const family = families.find(family => owned.includes(family));
+		return family ? { ...entry, family } : entry;
+	});
 };
 
 export type StockIndex = { [family: string]: { [rank: string]: string[] } };
@@ -87,6 +116,11 @@ export const rankIndexer = (ranks: string[]): RankIndex => {
 		rank && order[rank] !== undefined ? order[rank] : ranks.length;
 };
 
+const isSignature = (recipe: string[]) => !recipe.some(isFamilyToken);
+
+const signaturesFirst = (recipes: string[][]): string[][] =>
+	[...recipes].sort((a, b) => Number(isSignature(b)) - Number(isSignature(a)));
+
 const comboKey = (names: string[]) => [...names].sort().join('|');
 
 export const matchRecipe = (
@@ -95,7 +129,8 @@ export const matchRecipe = (
 	monsters: Monsters,
 	rankIndex: RankIndex,
 	index: StockIndex = indexStock(stock, monsters),
-	left: ReserveStock = { ...stock }
+	left: ReserveStock = { ...stock },
+	avoid: Set<string> = new Set()
 ): string[][] => {
 	const rank = recipe.find(isRankToken)?.split(' ').pop() || '';
 	const parents = recipe.filter(token => !isCondition(token));
@@ -120,6 +155,7 @@ export const matchRecipe = (
 	const lowestFirst = (names: string[] = []) =>
 		[...names].sort(
 			(a, b) =>
+				Number(avoid.has(a)) - Number(avoid.has(b)) ||
 				rankIndex(monsters[b]?.rank) - rankIndex(monsters[a]?.rank) ||
 				a.localeCompare(b)
 		);
@@ -172,7 +208,7 @@ export const possibleSyntheses = (
 		);
 
 	Object.values(monsters).forEach(result => {
-		for (const recipe of result.synthesis || []) {
+		for (const recipe of signaturesFirst(result.synthesis || [])) {
 			const combos = matchRecipe(recipe, stock, monsters, rankIndex, index, left);
 			if (!combos.length) continue;
 			combos.sort((a, b) => cost(a) - cost(b));
@@ -181,8 +217,10 @@ export const possibleSyntheses = (
 			options.push({
 				result,
 				recipe,
-				used: countUsed(used),
-				alternatives: others.map(countUsed),
+				used: withFamilies(recipe, countUsed(used), monsters),
+				alternatives: others.map(names =>
+					withFamilies(recipe, countUsed(names), monsters)
+				),
 				rank: recipe.find(isRankToken)?.split(' ').pop(),
 				plus: recipe.find(isPlusToken)?.split(' ').pop(),
 				gain: best - rankIndex(result.rank),
@@ -235,9 +273,12 @@ export const goalRecipes = (
 	goal: Monster,
 	monsters: Monsters,
 	stock: ReserveStock,
-	ranks: string[]
+	ranks: string[],
+	avoid: Set<string> = new Set()
 ): GoalRecipe[] => {
 	const rankIndex = rankIndexer(ranks);
+	const avoided = (names: string[] = []) =>
+		names.filter(name => avoid.has(name)).length;
 	const index = indexStock(stock, monsters);
 	const total = Object.values(stock).reduce((sum, count) => sum + count, 0);
 	const lowestFirst = (names: string[] = []) =>
@@ -292,21 +333,39 @@ export const goalRecipes = (
 			});
 			const lowers = parents.filter(token => token == 'Lower').length;
 			const strict = recipe.filter(token => token != 'Lower');
-			const combos = matchRecipe(strict, stock, monsters, rankIndex, index);
+			const combos = matchRecipe(
+				strict,
+				stock,
+				monsters,
+				rankIndex,
+				index,
+				{ ...stock },
+				avoid
+			);
 			const cost = (names: string[]) =>
 				names.reduce(
 					(sum, name) => sum + ranks.length - rankIndex(monsters[name]?.rank),
 					0
 				);
-			combos.sort((a, b) => cost(a) - cost(b));
+			combos.sort((a, b) => avoided(a) - avoided(b) || cost(a) - cost(b));
 			const best = combos.find(combo => total - combo.length >= lowers);
 			return {
 				recipe,
 				parts,
 				rank,
 				plus,
-				combo: best ? countUsed(best) : null,
+				combo: best ? withFamilies(recipe, countUsed(best), monsters) : null,
+				best,
+				matched: parts.filter(part => part.kind != 'lower' && part.ok).length,
 			};
 		})
-		.sort((a, b) => Number(!!b.combo) - Number(!!a.combo));
+		.sort(
+			(a, b) =>
+				Number(!!b.combo) - Number(!!a.combo) ||
+				(a.combo && b.combo
+					? Number(isSignature(b.recipe)) - Number(isSignature(a.recipe)) ||
+						avoided(a.best) - avoided(b.best)
+					: b.matched - a.matched)
+		)
+		.map(({ best, matched, ...recipe }) => recipe);
 };
