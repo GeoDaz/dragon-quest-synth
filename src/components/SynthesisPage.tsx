@@ -205,7 +205,8 @@ const PageLines: React.FC<Props> = props => {
 	const [families, setFamilies] = useState<Families>(props.families);
 	const { hash, nav, navigate } = useHash();
 	const scrollToAnchor = useScrollToAnchor();
-	const { isFr, translateUI, translateSkill, translateGame } = useTranslate();
+	const { isFr, translateUI, translateSkill, translateTrait, translateGame } =
+		useTranslate();
 	const [search, setSearch] = useState<string>();
 	const [only, setOnly] = useState<string>();
 	const [searchView, setSearchView] = useState<{ key: number; value?: string }>({
@@ -373,12 +374,17 @@ const PageLines: React.FC<Props> = props => {
 						parts.push(en);
 						if (isFr) parts.push(translateSkill(en));
 					});
+					detail?.traits?.forEach(trait => {
+						const en = terms.traits[trait.name]?.en || trait.name;
+						parts.push(en);
+						if (isFr) parts.push(translateTrait(en));
+					});
 					index[monster.name] = parts.map(stringToKey).join('|');
 				})
 			)
 		);
 		return index;
-	}, [props.families, isFr, details, terms, translateSkill]);
+	}, [props.families, isFr, details, terms, translateSkill, translateTrait]);
 
 	useEffect(() => {
 		if (!search && !only) {
@@ -500,7 +506,7 @@ const PageLines: React.FC<Props> = props => {
 			<div ref={filtersRef} className="synthesis-filters mb-4">
 				<SearchBar
 					key={searchView.key}
-					label={translateUI('Search a monster or a skill set')}
+					label={translateUI('Search a monster, a skill set or a trait')}
 					onSubmit={handleSearch}
 					defaultValue={searchView.value ?? search}
 				/>

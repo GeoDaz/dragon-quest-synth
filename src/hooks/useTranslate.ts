@@ -74,7 +74,8 @@ const translatedUI: StringObject = {
 	'Expand the tree': "Déployer l'arbre",
 	Resize: 'Redimensionner',
 	'Download the image': "Télécharger l'image",
-	'Search a monster or a skill set': 'Rechercher un monstre ou un talent',
+	'Search a monster, a skill set or a trait':
+		'Rechercher un monstre, un talent ou un attribut',
 	'Search a monster': 'Rechercher un monstre',
 	'No result.': 'Aucun résultat.',
 	Reserve: 'Réserve',
