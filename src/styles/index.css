@@ -3746,12 +3746,17 @@ body:has(.reserve-sidebar.open) .btn-scroll-up {
 	filter: grayscale(1);
 }
 
-.reserve-goal-status {
-	font-size: 0.9em;
-	color: var(--dl-muted);
+.reserve-goal-title {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	min-width: 0;
 }
 
-.reserve-goal-status.ready {
+.reserve-goal-ready {
+	flex: none;
+	font-size: 0.9em;
+	line-height: 1;
 	color: #6fcf7f;
 }
 
@@ -4411,12 +4416,8 @@ a.talent-recipe-link:focus-visible {
 	gap: 0.3rem;
 }
 
-.home-reserve-status {
-	color: #e3b341;
-	font-size: 1.1rem;
-}
-
-.home-reserve-status.ready {
+.home-reserve-ready {
+	margin-left: 0.3em;
 	color: #4cd38a;
 }
 

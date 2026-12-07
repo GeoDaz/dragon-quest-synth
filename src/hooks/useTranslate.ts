@@ -102,7 +102,6 @@ const translatedUI: StringObject = {
 	'Previous synthesis': 'Synthèse précédente',
 	'Next synthesis': 'Synthèse suivante',
 	'Ready to synthesize': 'Prêt à synthétiser',
-	'Missing components': 'Composants manquants',
 	'No synthesis for this monster.': 'Aucune synthèse pour ce monstre.',
 	'Show other syntheses': 'Voir les autres synthèses',
 	'Hide other syntheses': 'Masquer les autres synthèses',

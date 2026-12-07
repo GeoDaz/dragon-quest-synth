@@ -403,14 +403,23 @@ const GoalRow = ({
 					<MonsterImg name={goal.name} small title={label} />
 				</AnchorLink>
 				<span className="reserve-option-body">
-					<AnchorLink
-						hash={goal.name}
-						onNavigate={onNavigate}
-						className="reserve-name"
-						title={label}
-					>
-						{label}
-					</AnchorLink>
+					<span className="reserve-goal-title">
+						<AnchorLink
+							hash={goal.name}
+							onNavigate={onNavigate}
+							className="reserve-name"
+							title={label}
+						>
+							{label}
+						</AnchorLink>
+						{ready && (
+							<Icon
+								name="check-lg"
+								className="reserve-goal-ready"
+								title={translateUI('Ready to synthesize')}
+							/>
+						)}
+					</span>
 					{recipes.length ? (
 						<span className="reserve-goal-recipes">
 							<AnchorLink
@@ -473,14 +482,6 @@ const GoalRow = ({
 				</span>
 			</span>
 			<span className="reserve-option-marks">
-				<span
-					className={makeClassName('reserve-goal-status', ready && 'ready')}
-					title={translateUI(
-						ready ? 'Ready to synthesize' : 'Missing components'
-					)}
-				>
-					<Icon name={ready ? 'check-circle-fill' : 'hourglass-split'} />
-				</span>
 				<Rank name={goal.rank} className="reserve-rank" />
 			</span>
 			<button

@@ -70,6 +70,13 @@ const ReserveMock = () => {
 								<span className="home-reserve-main">
 									<span className="home-reserve-name">
 										{translateMonster(goal.name)}
+										{ready && (
+											<Icon
+												name="check-lg"
+												className="home-reserve-ready"
+												title={translateUI('Ready to synthesize')}
+											/>
+										)}
 									</span>
 									<span className="home-reserve-parents">
 										{goal.parents.map(parent => (
@@ -81,25 +88,6 @@ const ReserveMock = () => {
 											/>
 										))}
 									</span>
-								</span>
-								<span
-									className={makeClassName(
-										'home-reserve-status',
-										ready && 'ready'
-									)}
-									title={translateUI(
-										ready
-											? 'Ready to synthesize'
-											: 'Missing components'
-									)}
-								>
-									<Icon
-										name={
-											ready
-												? 'check-circle-fill'
-												: 'hourglass-split'
-										}
-									/>
 								</span>
 								<Rank name={goal.rank} />
 							</li>
