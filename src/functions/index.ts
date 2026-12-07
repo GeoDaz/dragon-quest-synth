@@ -119,6 +119,7 @@ export const monsterPath = (game: string, name: string): string =>
 export const stringToKey = (string: string): string =>
 	string
 		.toLowerCase()
+		.replace(/œ/g, 'oe')
 		.normalize('NFD')
 		.replace(/[\s\-_.'’:?%\u0300-\u036f]/g, '')
 		.toLowerCase();

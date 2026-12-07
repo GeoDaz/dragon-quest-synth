@@ -3233,7 +3233,7 @@ img.family {
 	padding: 4px 4px 4px 10px;
 	border: 1px solid var(--dl-border-soft);
 	border-radius: 8px;
-	background-color: var(--dl-panel-soft);
+	background-color: var(--dl-snd-dark);
 	color: var(--dl-label);
 	transition: border-color 0.3s;
 }
@@ -3248,7 +3248,7 @@ img.family {
 	height: 26px;
 	border: none;
 	outline: none;
-	background: transparent;
+	background-color: var(--dl-snd-dark);
 	font-size: 0.9em;
 	color: #d5dde6;
 }
