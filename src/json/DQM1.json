@@ -1766,7 +1766,7 @@
 				"name": "Excalipurr",
 				"rank": "S",
 				"family": "Beast",
-				"synthesis": [["Kamashki", "Lieutenant Goresby-Purrvis"]]
+				"synthesis": [["Klashmi", "Lieutenant Goresby-Purrvis"]]
 			},
 			{
 				"name": "Marquis De Léon",
@@ -3594,7 +3594,7 @@
 				"name": "Fowleye",
 				"rank": "S",
 				"family": "Demon",
-				"synthesis": [["Klashmi", "Lieutenant Hootingham-Gore"]]
+				"synthesis": [["Placeholder", "Lieutenant Hootingham-Gore"]]
 			},
 			{
 				"name": "Atlas",
@@ -4561,13 +4561,13 @@
 				"synthesis": []
 			},
 			{
-				"name": "Klashmi",
+				"name": "Placeholder",
 				"rank": "S",
 				"family": "???",
 				"synthesis": []
 			},
 			{
-				"name": "Kamashki",
+				"name": "Klashmi",
 				"rank": "S",
 				"family": "???",
 				"synthesis": []
