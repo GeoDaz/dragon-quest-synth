@@ -786,7 +786,7 @@
 				]
 			},
 			{
-				"name": "Drygon",
+				"name": "Drygon (Alt)",
 				"rank": "D",
 				"family": "Dragon",
 				"synthesis": [
@@ -2030,7 +2030,7 @@
 				"name": "Tumbledweeb",
 				"rank": "D",
 				"family": "Nature",
-				"synthesis": [["Cactiball", "Drygon"]]
+				"synthesis": [["Cactiball", "Drygon (Alt)"]]
 			},
 			{
 				"name": "Zaptile",
@@ -3941,7 +3941,7 @@
 				"family": "Undead",
 				"synthesis": [
 					["Undead Family", "Nature Family", "Rank C"],
-					["Beanie Meanie", "Drygon"]
+					["Beanie Meanie", "Drygon (Alt)"]
 				]
 			},
 			{
