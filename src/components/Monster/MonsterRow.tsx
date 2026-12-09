@@ -23,33 +23,116 @@ import Popup from '../Popup';
 import Link from '../Link';
 import { GameContext } from '@/context/game';
 import { MonsterLinkContext } from '@/context/monsterLink';
+import { rankRule } from '@/functions/reserve';
 
 interface Parent {
 	name?: string;
 	family?: string;
 	rank?: string;
-	plus?: string;
 	lower?: boolean;
+}
+interface ParsedRecipe {
+	parents: Parent[];
+	rank?: string;
+	anyRank?: boolean;
+	plus?: string;
 }
 const isCondition = (token: string) =>
 	token.includes('Rank') || token.startsWith('Plus ');
 
-export const parseRecipe = (list: string[]): Parent[] => {
+export const parseRecipe = (list: string[]): ParsedRecipe => {
 	const rankString = list.find(t => t.includes('Rank'));
 	const rank = rankString?.slice(rankString.indexOf(' ') + 1);
 	const plus = list
 		.find(token => token.startsWith('Plus '))
 		?.split(' ')
 		.pop();
-	return list
-		.filter(token => !isCondition(token))
-		.map(token =>
-			token == LOWER
-				? { lower: true, plus }
-				: token.includes('Family')
-					? { family: token.replace(' Family', ''), rank, plus }
-					: { name: token, plus }
-		);
+	const tokens = list.filter(token => !isCondition(token));
+	const anyRank = !rank && tokens.some(token => token.includes('Family'));
+	const ranked = rankRule(list)?.families || [];
+	const parents = tokens.map(token => {
+		if (token == LOWER) return { lower: true };
+		if (!token.includes('Family')) return { name: token };
+		const family = token.replace(' Family', '');
+		return { family, rank: ranked.includes(family) ? rank : undefined };
+	});
+	return { parents, rank, anyRank, plus };
+};
+
+const RANK_RULES = {
+	shared: 'One parent must be rank {rank}, the other of rank {rank} or lower.',
+	exact: 'The {family} parent must be rank {rank}.',
+	max: 'The {family} parent must be rank {rank} or lower.',
+	min: 'The {family} parent must be rank {rank} or higher.',
+};
+
+export const Recipe = ({ list, child }: { list: string[]; child: string }) => {
+	const { translateUI } = useTranslate();
+	const { parents, rank, anyRank, plus } = parseRecipe(list);
+	const rule = rankRule(list);
+	const rankName = rank && (rank.length > 1 ? translateUI(rank) : rank);
+	const rules = [
+		...(rule
+			? [
+					translateUI(
+						RANK_RULES[
+							rule.bound == 'exact' && rule.families.length > 1
+								? 'shared'
+								: rule.bound
+						]
+					)
+						.replace(/\{rank\}/g, rule.rank)
+						.replace(
+							/\{family\}/g,
+							rule.families.map(family => translateUI(family)).join(', ')
+						),
+				]
+			: []),
+		...(plus
+			? [
+					translateUI(
+						'The synthesis must reach +{plus}: a single parent at +{plus} is enough.'
+					).replace(/\{plus\}/g, plus),
+				]
+			: []),
+	];
+	const recipe = (
+		<div className={makeClassName('recipe', rules.length > 0 && 'ruled')}>
+			{parents.map((parent, j) => (
+				<ParentChip key={j} parent={parent} child={child} recipe={list} />
+			))}
+			{!!rankName && (
+				<span className="recipe-condition rank-tag">
+					<span className="chip-label">
+						{translateUI('Rank')} {rankName}
+					</span>
+				</span>
+			)}
+			{anyRank && (
+				<span className="recipe-condition rank-tag">
+					<span className="chip-label">{translateUI('Any rank')}</span>
+				</span>
+			)}
+			{!!plus && (
+				<span className="recipe-condition">
+					<span className="line-point-plus">+{plus}</span>
+				</span>
+			)}
+			{rules.map(rule => (
+				<span key={rule} className="sr-only">
+					{rule}
+				</span>
+			))}
+		</div>
+	);
+	if (!rules.length) return recipe;
+	return (
+		<Popup trigger={recipe}>
+			{rules.map(rule => (
+				<div key={rule}>{rule}</div>
+			))}
+		</Popup>
+	);
 };
 
 const MonsterRow = ({
@@ -261,16 +344,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 								&mdash; {translateUI('Or')} &mdash;
 							</div>
 						)}
-						<div className="recipe">
-							{parseRecipe(list).map((parent, j) => (
-								<ParentChip
-									key={j}
-									parent={parent}
-									child={monster.name}
-									recipe={list}
-								/>
-							))}
-						</div>
+						<Recipe list={list} child={monster.name} />
 					</Fragment>
 				))}
 				{!!monster.egg && (
@@ -412,38 +486,33 @@ export const ParentChip = ({
 		return (
 			<span className="parent-lower">
 				<Lower />
-				{!!parent.plus && <PlusBadge plus={parent.plus} />}
 			</span>
 		);
 	}
 
-	// Family parents keep a chip, but the icon already names the family: only the
-	// required rank is spelled out. Without a rank there is nothing left to label.
 	if (parent.family) {
 		const family = translateUI(parent.family);
-		const rank = parent.rank
-			? `${translateUI('Rank')} ${parent.rank.length > 1 ? translateUI(parent.rank) : parent.rank}`
-			: translateUI('Any rank');
+		const rank = parent.rank?.replace(/[+-]$/, '');
+		const hash = parent.family + (rank ? `-${rank}` : '');
 		const content = (
 			<>
 				<Family name={parent.family} />
 				<span className="sr-only">{family}</span>
-				<span className="chip-label">{rank}</span>
 			</>
 		);
 		return linkedGame ? (
 			<Link
-				href={`/game/${linkedGame}#${parent.family}${parent.rank ? `-${parent.rank}` : ''}`}
-				className="parent-chip"
-				title={`${family} · ${rank}`}
+				href={`/game/${linkedGame}#${hash}`}
+				className="parent-chip bare"
+				title={family}
 			>
 				{content}
 			</Link>
 		) : (
 			<AnchorLink
-				hash={`${parent.family}-${parent.rank}`}
-				className="parent-chip"
-				title={`${family} · ${rank}`}
+				hash={hash}
+				className="parent-chip bare"
+				title={family}
 				onNavigate={onNavigate}
 			>
 				{content}
@@ -456,11 +525,6 @@ export const ParentChip = ({
 	const content = (
 		<>
 			<MonsterImg name={name} small title={label} />
-			{!!parent.plus && (
-				<span className="line-point-badges">
-					<PlusBadge plus={parent.plus} />
-				</span>
-			)}
 			<span className="sr-only">{label}</span>
 		</>
 	);
@@ -483,11 +547,5 @@ export const ParentChip = ({
 		</AnchorLink>
 	);
 };
-
-const PlusBadge = ({ plus }: { plus: string }) => (
-	<span className="line-point-plus" title={`+${plus}`}>
-		+{plus}
-	</span>
-);
 
 export default MonsterRow;

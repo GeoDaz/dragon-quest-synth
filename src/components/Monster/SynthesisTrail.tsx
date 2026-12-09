@@ -279,9 +279,7 @@ const SynthesisTrail: React.FC<Props> = ({
 
 	if (!shown) return null;
 
-	const toggleTitle = translateUI(
-		open ? 'Collapse the tree' : 'Expand the tree'
-	);
+	const toggleTitle = translateUI(open ? 'Collapse the tree' : 'Expand the tree');
 
 	return (
 		<aside ref={ref} className={makeClassName('synthesis-trail', open && 'open')}>
@@ -409,7 +407,7 @@ const TrailTile = ({
 			: translateUI('Any rank');
 		return (
 			<AnchorLink
-				hash={`${family}-${node.rank}`}
+				hash={family + (node.rank ? `-${node.rank.replace(/[+-]$/, '')}` : '')}
 				className="trail-step-link family"
 				title={`${translateUI(family)} · ${rank}`}
 			>

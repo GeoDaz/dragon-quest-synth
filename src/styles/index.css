@@ -1885,6 +1885,49 @@ h3,
 	border-radius: 7px 0 0 7px;
 }
 
+.synthesis-table .parent-chip.bare,
+.monster-page .parent-chip.bare {
+	padding: 0;
+}
+
+.synthesis-table .parent-chip.bare img,
+.monster-page .parent-chip.bare img {
+	border-radius: 7px;
+}
+
+.recipe.ruled {
+	width: fit-content;
+	cursor: help;
+}
+
+.recipe-condition {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.recipe-condition.rank-tag {
+	box-sizing: content-box;
+	height: 30px;
+	padding: 0 9px;
+	border: 1px solid var(--dl-border-soft);
+	border-radius: 8px;
+	background-color: var(--dl-panel-soft);
+	color: var(--dl-muted);
+}
+
+.recipe-condition.rank-tag .chip-label {
+	font-size: 1.2em;
+}
+
+.recipe-condition .line-point-plus {
+	min-width: 2rem;
+	height: 1.6rem;
+	padding: 0 0.5em;
+	border-radius: 1.6rem;
+	font-size: 0.95rem;
+}
+
 .synthesis-table a.parent-chip:hover,
 .synthesis-table a.parent-chip:focus,
 .monster-page a.parent-chip:hover,

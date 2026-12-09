@@ -26,6 +26,41 @@ const isCondition = (token: string) => isRankToken(token) || isPlusToken(token);
 
 export const familyOf = (token: string) => token.replace(' Family', '');
 
+export interface RankRule {
+	rank: string;
+	bound: 'exact' | 'max' | 'min';
+	families: string[];
+}
+
+export const rankRule = (recipe: string[]): RankRule | undefined => {
+	const value = recipe.find(isRankToken)?.split(' ').pop();
+	if (!value) return;
+	const families = recipe.filter(isFamilyToken).map(familyOf);
+	const sign = value.slice(-1);
+	if (sign != '+' && sign != '-') return { rank: value, bound: 'exact', families };
+	const known = families.filter(family => family != '???');
+	return {
+		rank: value.slice(0, -1),
+		bound: sign == '+' ? 'min' : 'max',
+		families: known.length ? known : families,
+	};
+};
+
+const rankFits = (
+	rule: RankRule | undefined,
+	rankIndex: RankIndex,
+	monsters: Monsters
+) => {
+	const target = rule ? rankIndex(rule.rank) : -1;
+	return (family: string, name: string) => {
+		if (!rule) return true;
+		const rank = rankIndex(monsters[name]?.rank);
+		if (rule.bound == 'exact') return rank >= target;
+		if (!rule.families.includes(family)) return true;
+		return rule.bound == 'max' ? rank >= target : rank <= target;
+	};
+};
+
 export const toStock = (entries: ReserveEntry[]): ReserveStock =>
 	entries.reduce((stock, entry) => {
 		stock[entry.name] = (stock[entry.name] || 0) + entry.count;
@@ -132,7 +167,7 @@ export const matchRecipe = (
 	left: ReserveStock = { ...stock },
 	avoid: Set<string> = new Set()
 ): string[][] => {
-	const rank = recipe.find(isRankToken)?.split(' ').pop() || '';
+	const rule = rankRule(recipe);
 	const parents = recipe.filter(token => !isCondition(token));
 	if (!parents.length) return [];
 
@@ -159,11 +194,9 @@ export const matchRecipe = (
 				rankIndex(monsters[b]?.rank) - rankIndex(monsters[a]?.rank) ||
 				a.localeCompare(b)
 		);
-	const ceiling = rank ? rankIndex(rank) : -1;
+	const fits = rankFits(rule, rankIndex, monsters);
 	const free = families.map(family =>
-		lowestFirst(index[family]?.['']).filter(
-			name => rankIndex(monsters[name]?.rank) >= ceiling
-		)
+		lowestFirst(index[family]?.['']).filter(name => fits(family, name))
 	);
 
 	const combos: string[][] = [];
@@ -176,11 +209,11 @@ export const matchRecipe = (
 		combos.push(combo);
 	};
 
-	if (!rank || !families.length) {
+	if (rule?.bound != 'exact' || !families.length) {
 		push(fillFamilies(free, left, picked));
 	} else {
 		families.forEach((family, i) => {
-			const anchors = lowestFirst(index[family]?.[rank]);
+			const anchors = lowestFirst(index[family]?.[rule.rank]);
 			if (!anchors.length) return;
 			const slots = [anchors, ...free.filter((_, j) => j !== i)];
 			push(fillFamilies(slots, left, picked));
@@ -292,17 +325,18 @@ export const goalRecipes = (
 		.map(recipe => {
 			const rank = recipe.find(isRankToken)?.split(' ').pop();
 			const plus = recipe.find(isPlusToken)?.split(' ').pop();
-			const ceiling = rank ? rankIndex(rank) : -1;
+			const rule = rankRule(recipe);
+			const fits = rankFits(rule, rankIndex, monsters);
 			const parents = recipe.filter(token => !isCondition(token));
 			const needed: ReserveStock = {};
 			parents.forEach(token => {
 				needed[token] = (needed[token] || 0) + 1;
 			});
 			const anchored =
-				!rank ||
+				rule?.bound != 'exact' ||
 				parents
 					.filter(isFamilyToken)
-					.some(token => !!index[familyOf(token)]?.[rank]?.length);
+					.some(token => !!index[familyOf(token)]?.[rule.rank]?.length);
 			const parts: GoalPart[] = parents.map(token => {
 				if (token == 'Lower') {
 					return {
@@ -313,8 +347,9 @@ export const goalRecipes = (
 					};
 				}
 				if (isFamilyToken(token)) {
-					const owned = lowestFirst(index[familyOf(token)]?.['']).filter(
-						name => rankIndex(monsters[name]?.rank) >= ceiling
+					const family = familyOf(token);
+					const owned = lowestFirst(index[family]?.['']).filter(name =>
+						fits(family, name)
 					);
 					return {
 						token,

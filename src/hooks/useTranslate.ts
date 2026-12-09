@@ -144,6 +144,16 @@ const translatedUI: StringObject = {
 	'1 among the following': '1 parmi les suivants',
 	'{min} among the following': '{min} parmi les suivants',
 	'{min} to {max} among the following': '{min} à {max} parmi les suivants',
+	'One parent must be rank {rank}, the other of rank {rank} or lower.':
+		"Un des parents doit être de rang {rank}, l'autre de rang {rank} ou inférieur.",
+	'The {family} parent must be rank {rank}.':
+		'Le parent de la famille {family} doit être de rang {rank}.',
+	'The {family} parent must be rank {rank} or lower.':
+		'Le parent de la famille {family} doit être de rang {rank} ou inférieur.',
+	'The {family} parent must be rank {rank} or higher.':
+		'Le parent de la famille {family} doit être de rang {rank} ou supérieur.',
+	'The synthesis must reach +{plus}: a single parent at +{plus} is enough.':
+		'La synthèse doit atteindre +{plus} : un seul parent à +{plus} suffit.',
 	'together covering': 'réunissant',
 	and: 'et',
 	SP: 'PC',

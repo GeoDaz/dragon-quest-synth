@@ -7,6 +7,7 @@ import { Monster as MonsterInterface } from '@/types/Monster';
 import Rank from './Rank';
 import { useContext } from 'react';
 import { DetailsContext } from '@/context/details';
+import { parseRecipe } from './MonsterRow';
 
 const MonsterRowLoading = ({
 	monster,
@@ -68,24 +69,14 @@ const MonsterRowLoading = ({
 			)}
 			<td className="cell-synthesis">
 				{monster.synthesis.map((list: string[], i: number) => {
-					// a rank token turns its family tokens into labelled chips,
-					// every other parent is a bare tile
-					const chip = list.some(token => token.includes('Rank'));
+					const { parents, rank, anyRank, plus } = parseRecipe(list);
 					return (
 						<div key={i} className="recipe">
-							{list
-								.filter(
-									token =>
-										!token.includes('Rank') &&
-										!token.startsWith('Plus ')
-								)
-								.map((token, j) => (
-									<Skeleton
-										key={j}
-										size={32}
-										width={chip && token.includes('Family') ? 92 : 32}
-									/>
-								))}
+							{parents.map((_, j) => (
+								<Skeleton key={j} size={32} />
+							))}
+							{(!!rank || anyRank) && <Skeleton size={32} width={92} />}
+							{!!plus && <Skeleton size={24} />}
 						</div>
 					);
 				})}

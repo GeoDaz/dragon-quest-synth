@@ -8,7 +8,7 @@ import Rank from '@/components/Monster/Rank';
 import Egg from '@/components/Monster/Egg';
 import Talent from '@/components/Monster/Talent';
 import MonsterImg from '@/components/Monster/MonsterImg';
-import { ParentChip, SpawnChip, parseRecipe } from '@/components/Monster/MonsterRow';
+import { Recipe, SpawnChip } from '@/components/Monster/MonsterRow';
 import { MonsterDetailsBody } from '@/components/Monster/MonsterDetailsModal';
 import { DetailsContext } from '@/context/details';
 import { ImagesContext } from '@/context/images';
@@ -234,16 +234,7 @@ const MonsterEntry = ({
 										&mdash; {translateUI('Or')} &mdash;
 									</div>
 								)}
-								<div className="recipe">
-									{parseRecipe(list).map((parent, j) => (
-										<ParentChip
-											key={j}
-											parent={parent}
-											child={entry.name}
-											recipe={list}
-										/>
-									))}
-								</div>
+								<Recipe list={list} child={entry.name} />
 							</Fragment>
 						))}
 						{!!entry.egg && (
