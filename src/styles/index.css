@@ -1665,10 +1665,33 @@ h3,
 	min-width: 240px;
 }
 
-.synthesis-table .cell-rank,
 .synthesis-table .cell-family {
 	width: 70px;
 	text-align: center;
+}
+
+.synthesis-table .family-rank {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.synthesis-table .family-rank > .rank-img,
+.synthesis-table .family-rank > .rank-badge {
+	position: relative;
+	z-index: 1;
+	margin-top: -7px;
+}
+
+@media (max-width: 992px) {
+	.synthesis-table .family-rank .family-icons img.family {
+		width: 26px;
+		height: 26px;
+	}
+
+	.synthesis-table .family-rank > .rank-img {
+		width: 40px;
+	}
 }
 
 .described:focus-visible {
@@ -1716,7 +1739,7 @@ h3,
 
 .synthesis-table .cell-skill {
 	width: 130px;
-	font-size: 0.9em;
+	font-size: 1em;
 	color: var(--dl-label);
 }
 
@@ -1733,8 +1756,22 @@ h3,
 	padding: 3px 9px;
 	border: 1px solid var(--dl-border-soft);
 	border-radius: 10px;
-	font-size: 0.8em;
+	font-size: 0.9em;
 	color: var(--dl-label);
+}
+
+.synthesis-table .spawn-chip .chip-label,
+.monster-page .spawn-chip .chip-label {
+	font-size: 1em;
+}
+
+.spawn-list {
+	width: fit-content;
+	cursor: help;
+}
+
+.spawn-more {
+	font-weight: 700;
 }
 
 .spawn-area {
@@ -1978,6 +2015,19 @@ h3,
 	height: calc(var(--dl-tile-size) / 2);
 }
 
+@media (min-width: 769px) {
+	.recipe-condition.rank-tag .chip-label {
+		font-size: 1em;
+	}
+}
+
+@media (min-width: 993px) {
+	.synthesis-table .cell-synthesis,
+	.synthesis-table .cell-rev-synthesis {
+		--dl-tile-size: 40px;
+	}
+}
+
 /* Reverse synthesis */
 
 .synthesis-table .into-tiles {
@@ -2060,7 +2110,7 @@ h3,
 	height: 38px;
 	border: 1px solid var(--dl-border-soft);
 	background-color: var(--dl-panel);
-	font-size: 0.9em;
+	font-size: 1em;
 	transition: all 0.3s;
 }
 
@@ -2122,7 +2172,7 @@ h3,
 	border: 1px dashed var(--dl-border-soft);
 	border-radius: 9px;
 	background: none;
-	font-size: 0.9em;
+	font-size: 1em;
 	font-weight: 600;
 	color: var(--dl-label);
 	transition: all 0.3s;
@@ -3544,6 +3594,18 @@ img.family {
 	gap: 6px;
 }
 
+.synthesis-table .row-actions.labelled {
+	display: inline-grid;
+}
+
+.synthesis-table .row-actions.labelled .details-button {
+	justify-content: flex-start;
+}
+
+.synthesis-table .row-actions.labelled .details-button span {
+	font-size: 1.15em;
+}
+
 .synthesis-table .reserve-button {
 	position: relative;
 }
@@ -3888,6 +3950,7 @@ body:has(.reserve-sidebar.open) .btn-scroll-up {
 a.game-tab {
 	margin-bottom: -1px;
 	padding: 8px 18px;
+	font-size: 1.15em;
 	border: 1px solid transparent;
 	border-radius: 9px 9px 0 0;
 	font-weight: 600;

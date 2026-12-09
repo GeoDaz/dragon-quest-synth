@@ -55,12 +55,12 @@ const MonsterRowLoading = ({
 			</td>
 			<td className="cell-details" />
 			<td className="cell-family">
-				<div className="family-icons">
-					<Skeleton size={30} />
+				<div className="family-rank">
+					<div className="family-icons">
+						<Skeleton size={30} />
+					</div>
+					<Rank name={monster.rank} />
 				</div>
-			</td>
-			<td className="cell-rank">
-				<Rank name={monster.rank} />
 			</td>
 			{hasSkills && (
 				<td className="cell-skill">

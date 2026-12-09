@@ -719,7 +719,6 @@ const FamilySection = ({
 								<th className="cell-monster">{translateUI('Monster')}</th>
 								<th className="cell-details" />
 								<th className="cell-family">{translateUI('Family')}</th>
-								<th className="cell-rank">{translateUI('Rank')}</th>
 								{hasSkills && (
 									<th className="cell-skill">
 										{translateUI('Skill set')}
@@ -799,7 +798,7 @@ const RankSection = ({
 
 	const { translateUI } = useTranslate();
 	const { hasSkills, hasSpawns } = useContext(DetailsContext);
-	const columns = 6 + (hasSkills ? 1 : 0) + (hasSpawns ? 1 : 0);
+	const columns = 5 + (hasSkills ? 1 : 0) + (hasSpawns ? 1 : 0);
 	const hashId = `${family}-${rank}`;
 	return (
 		<tbody ref={ref as any} className="rank-group">

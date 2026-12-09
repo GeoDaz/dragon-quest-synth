@@ -178,6 +178,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 		details[monster.name]?.skills ||
 		(details[monster.name]?.skill ? [details[monster.name].skill as string] : []);
 	const places = spawns[monster.name];
+	const labelled = monster.synthesis.length + (monster.egg ? 1 : 0) > 1;
 	return (
 		<>
 			<td className="cell-monster">
@@ -214,7 +215,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 				</div>
 			</td>
 			<td className="cell-details">
-				<div className="row-actions">
+				<div className={makeClassName('row-actions', labelled && 'labelled')}>
 					{/* {hasDetails && ( */}
 					<Popup
 						trigger={
@@ -229,7 +230,11 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 								<Icon
 									name={hasDetails ? 'text-indent-left' : 'zoom-in'}
 								/>
-								{/*  {translateUI('Details')} */}
+								{labelled && (
+									<span>
+										{translateUI(hasDetails ? 'Details' : 'Image')}
+									</span>
+								)}
 							</button>
 						}
 					>
@@ -253,7 +258,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 									}}
 								>
 									<Icon name="box-seam" />
-									{/*  {translateUI('Reserve')} */}{' '}
+									{labelled && <span>{translateUI('Reserve')}</span>}
 									{/* {active > 1 && (
 										<span className="reserve-times">×{active}</span>
 									)} */}
@@ -281,7 +286,8 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 										if (!isGoal && openReserve) openReserve();
 									}}
 								>
-									<Icon name="bullseye" /> {/* {translateUI('Goal')} */}
+									<Icon name="bullseye" />
+									{labelled && <span>{translateUI('Goal')}</span>}
 								</button>
 							}
 						>
@@ -312,16 +318,16 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 					))}
 			</td>
 			<td className="cell-family">
-				<div className="family-icons">
-					<Family name={monster.family} activable />
-					{!!monster.to && <Family name={monster.to} activable />}
-					{monster.subfamily?.map(name => (
-						<Family key={name} name={name} activable />
-					))}
+				<div className="family-rank">
+					<div className="family-icons">
+						<Family name={monster.family} activable />
+						{!!monster.to && <Family name={monster.to} activable />}
+						{monster.subfamily?.map(name => (
+							<Family key={name} name={name} activable />
+						))}
+					</div>
+					<Rank name={monster.rank} />
 				</div>
-			</td>
-			<td className="cell-rank">
-				<Rank name={monster.rank} />
 			</td>
 			{hasSkills && (
 				<td className="cell-skill">
@@ -390,7 +396,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 			{hasSpawns && (
 				<td className="cell-spawn">
 					{places?.length ? (
-						places.map(place => <SpawnChip key={place.area} spawn={place} />)
+						<SpawnList places={places} />
 					) : (
 						<span className="cell-empty">&mdash;</span>
 					)}
@@ -411,16 +417,60 @@ export const TIME_LABELS: { [time: string]: string } = {
 	night: 'Night',
 };
 
-export const SpawnChip = ({ spawn }: { spawn: Spawn }) => {
+const MAX_SPAWNS = 3;
+
+const useSpawnLabel = () => {
 	const { translateUI, translateArea } = useTranslate();
-	const area = translateArea(areasNames[spawn.area] || spawn.area);
-	const when = [
-		...(spawn.time ? [TIME_LABELS[spawn.time]] : []),
-		...(spawn.seasons || []),
-		...(spawn.weathers || []),
-	].map(value => translateUI(value));
+	return (spawn: Spawn) => {
+		const area = translateArea(areasNames[spawn.area] || spawn.area);
+		const when = [
+			...(spawn.time ? [TIME_LABELS[spawn.time]] : []),
+			...(spawn.seasons || []),
+			...(spawn.weathers || []),
+		].map(value => translateUI(value));
+		return { area, title: [area, ...when].join(' · ') };
+	};
+};
+
+const SpawnList = ({ places }: { places: Spawn[] }) => {
+	const spawnLabel = useSpawnLabel();
+	const hidden = places.slice(MAX_SPAWNS).map(place => spawnLabel(place).title);
+	const chips = places
+		.slice(0, MAX_SPAWNS)
+		.map(place => (
+			<SpawnChip key={place.area} spawn={place} titled={!hidden.length} />
+		));
+	if (!hidden.length) return <>{chips}</>;
 	return (
-		<span className="spawn-chip" title={[area, ...when].join(' · ')}>
+		<Popup
+			trigger={
+				<div className="spawn-list" tabIndex={0}>
+					{chips}
+					<span className="spawn-chip spawn-more" aria-hidden="true">
+						&hellip;
+					</span>
+					<span className="sr-only">{hidden.join(', ')}</span>
+				</div>
+			}
+		>
+			{hidden.map(title => (
+				<div key={title}>{title}</div>
+			))}
+		</Popup>
+	);
+};
+
+export const SpawnChip = ({
+	spawn,
+	titled = true,
+}: {
+	spawn: Spawn;
+	titled?: boolean;
+}) => {
+	const { translateUI } = useTranslate();
+	const { area, title } = useSpawnLabel()(spawn);
+	return (
+		<span className="spawn-chip" title={titled ? title : undefined}>
 			<span className="spawn-area">
 				{!!spawn.time && (
 					<Icon
