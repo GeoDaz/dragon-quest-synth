@@ -9,6 +9,12 @@ import AnchorLink from '@/components/AnchorLink';
 import Icon from '@/components/Icon';
 import ScrollUp from '@/components/ScrollUp';
 import Talent from '@/components/Monster/Talent';
+import LineImage from '@/components/Line/LineImage';
+import Popup from '@/components/Popup';
+import { ImagesContext } from '@/context/images';
+import { Families } from '@/types/Monster';
+import { StringObject } from '@/types/Ui';
+import { pickImages } from '@/functions/images';
 import { DetailsContext, emptyTalents, emptyTerms } from '@/context/details';
 import { FiltersContext } from '@/context/filter';
 import { GameTalent, GameTalents, GameTerms } from '@/types/MonsterDetails';
@@ -21,10 +27,53 @@ import useScrollToAnchor from '@/hooks/useScrollToAnchor';
 import useStickyBar from '@/hooks/useStickyBar';
 import { gameHasAreas } from '@/functions/monsterPage';
 import {
+	gameDetails,
 	gameHasTalentRecipes,
 	gameTalentRecipes,
 	gameTerms,
 } from '@/components/SynthesisPage';
+
+interface Holder {
+	name: string;
+	rank?: string;
+}
+type Holders = { [talent: string]: Holder[] };
+
+const HoldersContext = React.createContext<Holders>({});
+
+const MAX_HOLDERS = 3;
+
+const talentHolders = (gameName: string, ranks: string[], talents: GameTalents) => {
+	const families: Families = require(`../../../json/${gameName}.json`);
+	const rankOf: { [name: string]: string } = {};
+	Object.values(families).forEach(byRank =>
+		Object.entries(byRank).forEach(([rank, monsters]) =>
+			monsters.forEach(monster => {
+				rankOf[monster.name] = monster.rank || rank;
+			})
+		)
+	);
+	const order = (rank?: string) => (rank ? ranks.indexOf(rank) : -1);
+	const holders: Holders = {};
+	Object.entries(gameDetails(gameName)).forEach(([name, detail]) => {
+		const skills = new Set([
+			...(detail.skill ? [detail.skill] : []),
+			...(detail.skills || []),
+			...(detail.randomSkills || []),
+		]);
+		skills.forEach(skill => {
+			if (!talents.talents[skill]) return;
+			(holders[skill] = holders[skill] || []).push({
+				name,
+				...(rankOf[name] ? { rank: rankOf[name] } : {}),
+			});
+		});
+	});
+	Object.values(holders).forEach(list =>
+		list.sort((a, b) => order(b.rank) - order(a.rank) || a.name.localeCompare(b.name))
+	);
+	return holders;
+};
 
 const categoryLabels: { [category: string]: string } = {
 	Evolution: 'Evolved skill sets',
@@ -86,6 +135,8 @@ interface Props {
 	talents: GameTalents;
 	talentGames: string[];
 	hasAreas?: boolean;
+	holders: Holders;
+	images: StringObject;
 }
 
 export const getStaticPaths: GetStaticPaths = async ({ locales = [] }) => {
@@ -101,11 +152,18 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
 	if (!game?.available || !gameHasTalentRecipes(gameName)) {
 		return { notFound: true };
 	}
+	const talents = gameTalentRecipes(gameName);
+	const holders = talentHolders(gameName, game.ranks, talents);
 	return {
 		props: {
 			game,
 			terms: gameTerms(gameName),
-			talents: gameTalentRecipes(gameName),
+			talents,
+			holders,
+			images: pickImages(
+				require('../../../json/monstersImages.json'),
+				Object.values(holders).flatMap(list => list.map(holder => holder.name))
+			),
 			hasAreas: gameHasAreas(gameName),
 			talentGames: Object.values(games)
 				.filter(game => game.available && gameHasTalentRecipes(game.key))
@@ -120,6 +178,8 @@ const TalentsPage: React.FC<Props> = ({
 	talents = emptyTalents,
 	talentGames = [],
 	hasAreas = false,
+	holders = {},
+	images = {},
 }) => {
 	const { translateUI, translateSkill, translateGame, isFr } = useTranslate();
 	const { hash, nav, navigate } = useHash();
@@ -298,57 +358,65 @@ const TalentsPage: React.FC<Props> = ({
 				</span>
 			</div>
 			<FiltersContext.Provider value={{ resetFilters, navigate }}>
-				<DetailsContext.Provider value={detailsValue}>
-					{filtered.length > 0 ? (
-						categories.map(category => {
-							const list = orderRecipes(
-								filtered.filter(
-									([, talent]) =>
-										(talent.category || 'Evolution') == category
-								)
-							);
-							if (!list.length) return null;
-							return (
-								<section
-									key={category}
-									className={makeClassName(
-										'talent-recipes mb-4',
-										category == 'Combination' && 'talent-recipes-wide'
-									)}
-								>
-									<h2 className="talent-recipes-title">
-										{translateUI(categoryLabel(category))}
-										<span className="talent-recipes-count">
-											{list.length}&nbsp;
-											{translateUI(
-												list.length > 1
-													? 'skill sets'
-													: 'skill set'
+				<ImagesContext.Provider value={images}>
+					<HoldersContext.Provider value={holders}>
+						<DetailsContext.Provider value={detailsValue}>
+							{filtered.length > 0 ? (
+								categories.map(category => {
+									const list = orderRecipes(
+										filtered.filter(
+											([, talent]) =>
+												(talent.category || 'Evolution') ==
+												category
+										)
+									);
+									if (!list.length) return null;
+									return (
+										<section
+											key={category}
+											className={makeClassName(
+												'talent-recipes mb-4',
+												category == 'Combination' &&
+													'talent-recipes-wide'
 											)}
-										</span>
-									</h2>
-									{!!categoryDescriptions[category] && (
-										<p className="talent-recipes-intro">
-											{translateUI(categoryDescriptions[category])}
-										</p>
-									)}
-									<div className="talent-recipe-list">
-										{list.map(([name, talent]) => (
-											<TalentRecipe
-												key={name}
-												name={name}
-												from={talent.from}
-												active={hash == name}
-											/>
-										))}
-									</div>
-								</section>
-							);
-						})
-					) : (
-						<p>{translateUI('No skill set found')}.</p>
-					)}
-				</DetailsContext.Provider>
+										>
+											<h2 className="talent-recipes-title">
+												{translateUI(categoryLabel(category))}
+												<span className="talent-recipes-count">
+													{list.length}&nbsp;
+													{translateUI(
+														list.length > 1
+															? 'skill sets'
+															: 'skill set'
+													)}
+												</span>
+											</h2>
+											{!!categoryDescriptions[category] && (
+												<p className="talent-recipes-intro">
+													{translateUI(
+														categoryDescriptions[category]
+													)}
+												</p>
+											)}
+											<div className="talent-recipe-list">
+												{list.map(([name, talent]) => (
+													<TalentRecipe
+														key={name}
+														name={name}
+														from={talent.from}
+														active={hash == name}
+													/>
+												))}
+											</div>
+										</section>
+									);
+								})
+							) : (
+								<p>{translateUI('No skill set found')}.</p>
+							)}
+						</DetailsContext.Provider>
+					</HoldersContext.Provider>
+				</ImagesContext.Provider>
 			</FiltersContext.Provider>
 		</Layout>
 	);
@@ -496,6 +564,7 @@ const TalentRecipe = ({
 		>
 			<div className="talent-recipe-result">
 				<Talent name={name} />
+				<TalentHolders talent={name} />
 			</div>
 			<div className="talent-recipe-sources">
 				<span className="talent-recipe-label">
@@ -596,8 +665,9 @@ const Ingredient = ({ name, points }: { name: string; points?: number }) => {
 			className="talent-recipe-ingredient talent-recipe-link"
 			title={translateUI('Go to this skill set')}
 		>
-			<IngredientContent name={name} sp={sp} minimum={points !== undefined} />
-			<Icon name="link-45deg" />
+			<IngredientContent name={name} sp={sp} minimum={points !== undefined}>
+				<Icon name="link-45deg" />
+			</IngredientContent>
 		</AnchorLink>
 	);
 };
@@ -606,22 +676,67 @@ const IngredientContent = ({
 	name,
 	sp,
 	minimum,
+	children,
 }: {
 	name: string;
 	sp?: number;
 	minimum?: boolean;
+	children?: React.ReactNode;
 }) => {
 	const { translateUI } = useTranslate();
 	return (
 		<>
-			<Talent name={name} />
-			{sp !== undefined && (
-				<span className="talent-recipe-sp">
-					{minimum && '≥ '}
-					{sp}&nbsp;{translateUI('SP')}
-				</span>
-			)}
+			<span className="talent-recipe-head">
+				<Talent name={name} />
+				{sp !== undefined && (
+					<span className="talent-recipe-sp">
+						{minimum && '≥ '}
+						{sp}&nbsp;{translateUI('SP')}
+					</span>
+				)}
+				{children}
+			</span>
+			<TalentHolders talent={name} />
 		</>
+	);
+};
+
+const TalentHolders = ({ talent }: { talent: string }) => {
+	const { translateMonster } = useTranslate();
+	const list = React.useContext(HoldersContext)[talent];
+	if (!list?.length) return null;
+	const names = list.map(holder => translateMonster(holder.name));
+	const shown = list.length > MAX_HOLDERS + 1 ? MAX_HOLDERS : list.length;
+	return (
+		<Popup
+			trigger={
+				<span className="talent-holders" tabIndex={0}>
+					{list.slice(0, shown).map((holder, i) => (
+						<LineImage
+							key={holder.name}
+							name={holder.name}
+							title={names[i]}
+							loadable={false}
+						/>
+					))}
+					{shown < list.length && (
+						<span className="talent-holders-more" aria-hidden="true">
+							&hellip;
+						</span>
+					)}
+					<span className="sr-only">{names.join(', ')}</span>
+				</span>
+			}
+		>
+			{list.map((holder, i) => (
+				<div key={holder.name} className="talent-holder">
+					<span>{names[i]}</span>
+					{!!holder.rank && (
+						<span className="talent-holder-rank">{holder.rank}</span>
+					)}
+				</div>
+			))}
+		</Popup>
 	);
 };
 

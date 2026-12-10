@@ -4022,6 +4022,10 @@ a.game-tab.active {
 }
 
 .talent-recipe-result {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 10px;
 	font-size: 1.1rem;
 	font-weight: 700;
 	color: #e7ecf2;
@@ -4071,6 +4075,68 @@ a.game-tab.active {
 	font-size: 0.75rem;
 	color: var(--dl-muted);
 	white-space: nowrap;
+}
+
+.talent-holders {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	width: fit-content;
+	cursor: help;
+}
+
+.talent-holders img.line-img,
+.talent-holders-more {
+	width: 28px !important;
+	height: 28px !important;
+	border-radius: 6px;
+}
+
+.talent-holders img.line-img {
+	object-fit: contain;
+	background-color: white;
+}
+
+.talent-holders-more {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid var(--dl-border-strong);
+	font-weight: 700;
+	line-height: 1;
+	color: var(--dl-muted);
+}
+
+.talent-recipe-result .talent-holders {
+	flex-basis: 100%;
+	margin-top: 2px;
+}
+
+.talent-recipe-head {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.talent-recipe-ingredient:has(.talent-holders) {
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 7px;
+	padding: 6px 12px 8px;
+	border-radius: 14px;
+}
+
+.talent-holder {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	text-align: left;
+}
+
+.talent-holder-rank {
+	font-family: var(--dl-mono);
+	color: var(--dl-muted);
 }
 
 a.talent-recipe-link,
