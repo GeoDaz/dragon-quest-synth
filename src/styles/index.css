@@ -1766,6 +1766,7 @@ h3,
 }
 
 .spawn-list {
+	position: relative;
 	width: fit-content;
 	cursor: help;
 }
@@ -1933,6 +1934,7 @@ h3,
 }
 
 .recipe.ruled {
+	position: relative;
 	width: fit-content;
 	cursor: help;
 }
