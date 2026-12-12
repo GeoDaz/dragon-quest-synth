@@ -1728,7 +1728,7 @@
 				"name": "Evil Sir Leopold",
 				"rank": "A",
 				"family": "Beast",
-				"synthesis": [["Dark Sabrecat", "Wight King"]]
+				"synthesis": [["Dark Sabrecat", "Wight King (Alt)"]]
 			}
 		],
 		"S": [
@@ -3484,7 +3484,7 @@
 				"name": "Lieutenant Hootingham-Gore",
 				"rank": "A",
 				"family": "Demon",
-				"synthesis": [["Gangleclaw", "Wight King"]]
+				"synthesis": [["Gangleclaw", "Wight King (Alt)"]]
 			},
 			{
 				"name": "Lieutenant Goreham-Hogg",
@@ -4088,7 +4088,7 @@
 				]
 			},
 			{
-				"name": "Wight King",
+				"name": "Wight King (Alt)",
 				"rank": "B",
 				"family": "Undead",
 				"synthesis": [["Wight Prince", "Dread Dragooner"]]
