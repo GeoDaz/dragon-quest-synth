@@ -48,7 +48,7 @@ function writeJson(filePath, body) {
 function capitalize(string, exceptions) {
 	if (!string) return string;
 
-	return string.toLowerCase().replace(/(\b[a-zA-ZÀ-ÿÉé]+)/g, string => {
+	return string.toLowerCase().replace(/\p{L}+/gu, string => {
 		if (exceptions && exceptions.includes(string)) {
 			return string;
 		}
