@@ -327,8 +327,8 @@ const PageHome: React.FC<Props> = ({
 							</h3>
 							<p>
 								{t(
-									'The major bosses of the main Dragon Quest saga, from I to XI.',
-									'Les boss majeurs de la saga principale Dragon Quest, de I à XI.'
+									'The bosses of every Dragon Quest game, main saga and Monsters.',
+									'Les boss de chaque jeu Dragon Quest, saga principale et Monsters.'
 								)}
 							</p>
 						</div>

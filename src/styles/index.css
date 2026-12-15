@@ -3949,7 +3949,7 @@ body:has(.reserve-sidebar.open) .btn-scroll-up {
 	border-bottom: 1px solid var(--dl-border-soft);
 }
 
-a.game-tab {
+.game-tab {
 	margin-bottom: -1px;
 	padding: 8px 18px;
 	font-size: 1.15em;
@@ -3961,18 +3961,22 @@ a.game-tab {
 	transition: all 0.3s;
 }
 
-a.game-tab:hover,
-a.game-tab:focus-visible {
+.game-tab:hover,
+.game-tab:focus-visible {
 	color: #e7ecf2;
 	border-color: var(--dl-border-soft);
 	background-color: var(--bs-body-bg);
 }
 
-a.game-tab.active {
+.game-tab.active {
 	border-color: var(--dl-border-soft);
 	border-bottom-color: var(--bs-body-bg);
 	background-color: var(--bs-body-bg);
 	color: #e7ecf2;
+}
+
+button.game-tab {
+	background-color: transparent;
 }
 
 /* Talent recipes */

@@ -9,7 +9,14 @@
 			{ "name": "Golem", "role": "Boss" },
 			{ "name": "Knight Aberrant", "role": "Boss" },
 			{ "name": "Dragonlord", "role": "Final Boss" },
-			{ "name": "True Dragonlord", "role": "Final Boss" }
+			{ "name": "True Dragonlord", "role": "Final Boss" },
+			{ "name": "Robbin' 'Ood", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Sorcerer", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Knight Errant", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Mirage", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Spiketail", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Goregoyle", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Armageddon", "role": "Boss", "group": "HD-2D Remake" }
 		]
 	},
 	{
@@ -19,16 +26,62 @@
 		"year": 1987,
 		"bosses": [
 			{ "name": "Archbashop", "role": "Boss" },
+			{ "name": "Gremlin", "role": "Boss" },
+			{ "name": "Wrecktor", "role": "Boss" },
+			{ "name": "Grimlin", "role": "Boss" },
 			{ "name": "Atlas", "role": "Boss" },
 			{ "name": "Pazuzu", "role": "Boss" },
 			{ "name": "Belial", "role": "Boss" },
 			{ "name": "Hargon", "role": "Boss" },
 			{ "name": "Malroth (Alt)", "role": "Final Boss" },
-			{ "name": "Xenlon", "role": "Secret Boss", "note": "(HD2D Remake)" },
+			{ "name": "Abra", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Cadabra", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Lumpfather", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Twisted Sister", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Mummy Deerest", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Disco Demon", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Hula Ruler", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Midnight Manguini", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Goyling", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Scytan", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Winoceros", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Togrus Immensus", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Brute Bat", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Nekomancer", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Succubeast", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Striking Sabrecat", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Octopest", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Yellowfink", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Toadalitarian", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Shining Armour", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Osteonaut", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Wild Hog", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Pillager", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Surgical Spirit", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Sinister Minister", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Antlerkazam", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Lunagriff", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "King Of Dirkandor", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Hypermalediction", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Mariella", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Helliphantes", "role": "Secret Boss", "group": "HD-2D Remake" },
+			{ "name": "Abysmerelda", "role": "Secret Boss", "group": "HD-2D Remake" },
+			{ "name": "Octavian", "role": "Secret Boss", "group": "HD-2D Remake" },
+			{ "name": "Xenlon", "role": "Secret Boss", "group": "HD-2D Remake" },
+			{
+				"name": "Dragonlord's Great-Grandson",
+				"role": "Secret Boss",
+				"group": "HD-2D Remake"
+			},
+			{
+				"name": "Dragonlord's Great-Grandson True Form",
+				"role": "Secret Boss",
+				"group": "HD-2D Remake"
+			},
 			{
 				"name": "Malwrath Second Phase",
 				"role": "Secret Boss",
-				"note": "(HD2D Remake)"
+				"group": "HD-2D Remake"
 			}
 		]
 	},
@@ -41,13 +94,18 @@
 			{ "name": "Robbin' 'Ood", "role": "Boss" },
 			{ "name": "Orochi", "role": "Boss" },
 			{ "name": "Boss Troll", "role": "Boss" },
-			{ "name": "King Hydra", "role": "Boss" },
 			{ "name": "Baramos", "role": "Boss" },
+			{ "name": "King Hydra", "role": "Boss" },
 			{ "name": "Soul Of Baramos", "role": "Boss" },
 			{ "name": "Bones Of Baramos", "role": "Boss" },
 			{ "name": "Zoma", "role": "Final Boss" },
 			{ "name": "Xenlon", "role": "Secret Boss" },
-			{ "name": "Grand Dragon", "role": "Secret Boss" }
+			{ "name": "Grand Dragon", "role": "Secret Boss" },
+			{ "name": "Ripper Of The Rift", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Dying Fire", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Chiromancer", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Madvlad", "role": "Boss", "group": "HD-2D Remake" },
+			{ "name": "Garboyle", "role": "Boss", "group": "HD-2D Remake" }
 		]
 	},
 	{
@@ -59,12 +117,17 @@
 		"bosses": [
 			{ "name": "Psaro's Pawn", "role": "Boss" },
 			{ "name": "Master Kung", "role": "Boss" },
+			{ "name": "Attila The Hunk", "role": "Boss" },
+			{ "name": "Quick Draw McGore", "role": "Boss" },
+			{ "name": "Prima Donna", "role": "Boss" },
+			{ "name": "Samson Knight", "role": "Boss" },
 			{ "name": "Abominable Showman", "role": "Boss" },
 			{ "name": "Balzackian", "role": "Boss" },
 			{ "name": "Tricksy", "role": "Boss" },
 			{ "name": "Tigergram", "role": "Boss" },
 			{ "name": "Marquis De Léon", "role": "Boss" },
 			{ "name": "Balzack", "role": "Boss" },
+			{ "name": "Kirk Buzzer", "role": "Boss" },
 			{ "name": "Roseguardin", "role": "Boss" },
 			{ "name": "Estark (Alt)", "role": "Boss" },
 			{ "name": "Rashaverak", "role": "Boss" },
@@ -72,10 +135,26 @@
 			{ "name": "Barbatos", "role": "Boss" },
 			{ "name": "Aamon", "role": "Boss" },
 			{ "name": "Psaro The Manslayer", "role": "Final Boss" },
-			{ "name": "Ashtaroth", "role": "Final Boss", "note": "(Remake)" },
-			{ "name": "Ashtaroth Forme 2", "role": "Final Boss", "note": "(Remake)" },
-			{ "name": "Foo Yung", "role": "Secret Boss" },
-			{ "name": "Chow Mein", "role": "Secret Boss" }
+			{
+				"name": "Ashtaroth",
+				"role": "Final Boss",
+				"group": "PlayStation/DS Remake"
+			},
+			{
+				"name": "Ashtaroth Forme 2",
+				"role": "Final Boss",
+				"group": "PlayStation/DS Remake"
+			},
+			{
+				"name": "Foo Yung",
+				"role": "Secret Boss",
+				"group": "PlayStation/DS Remake"
+			},
+			{
+				"name": "Chow Mein",
+				"role": "Secret Boss",
+				"group": "PlayStation/DS Remake"
+			}
 		]
 	},
 	{
@@ -85,6 +164,15 @@
 		"subtitleFr": "La Fiancée céleste",
 		"year": 1992,
 		"bosses": [
+			{ "name": "Haunted Housekeeper", "role": "Boss" },
+			{ "name": "Dwight", "role": "Boss" },
+			{ "name": "Winter Queen", "role": "Boss" },
+			{ "name": "Slave-Driver", "role": "Boss" },
+			{ "name": "Faux Dowager", "role": "Boss" },
+			{ "name": "Magman", "role": "Boss" },
+			{ "name": "Robbin' 'Ood", "role": "Boss" },
+			{ "name": "Orc Pawn", "role": "Boss" },
+			{ "name": "Chimaera Pawn", "role": "Boss" },
 			{ "name": "Kon The Knight", "role": "Boss" },
 			{ "name": "Bjorn The Behemoose", "role": "Boss" },
 			{ "name": "Slon The Rook", "role": "Boss" },
@@ -103,12 +191,33 @@
 		"subtitleFr": "Le Royaume des songes",
 		"year": 1995,
 		"bosses": [
+			{ "name": "Tower Sentry", "role": "Boss" },
+			{ "name": "Garrett", "role": "Boss" },
+			{ "name": "Corpsickle", "role": "Boss" },
+			{ "name": "Grrrgoyle", "role": "Boss" },
+			{ "name": "Scrimsley Terror", "role": "Boss" },
+			{ "name": "Grim Keeper", "role": "Boss" },
 			{ "name": "Murdaw", "role": "Boss" },
+			{ "name": "Bronson", "role": "Boss" },
+			{ "name": "Brick", "role": "Boss" },
+			{ "name": "Brock", "role": "Boss" },
+			{ "name": "Commander Brutus", "role": "Boss" },
+			{ "name": "Bloodcreeper", "role": "Boss" },
+			{ "name": "Bigg", "role": "Boss" },
+			{ "name": "Liddle", "role": "Boss" },
+			{ "name": "First Test", "role": "Boss" },
+			{ "name": "Second Test", "role": "Boss" },
+			{ "name": "Third Test", "role": "Boss" },
+			{ "name": "Spiegel", "role": "Boss" },
+			{ "name": "Jamirus", "role": "Boss" },
 			{ "name": "Gracos (Alt)", "role": "Boss" },
 			{ "name": "Demon-At-Arms", "role": "Boss" },
 			{ "name": "Stormsgate Citadel", "role": "Boss" },
 			{ "name": "Terry", "role": "Boss" },
 			{ "name": "Dhuran", "role": "Boss" },
+			{ "name": "Zozagel", "role": "Boss" },
+			{ "name": "Dogmus", "role": "Boss" },
+			{ "name": "Gallows Giant", "role": "Boss" },
 			{ "name": "Blackmar", "role": "Boss" },
 			{ "name": "Belleau", "role": "Boss" },
 			{ "name": "Cabot", "role": "Boss" },
@@ -125,10 +234,37 @@
 		"subtitleFr": "La Quête des vestiges du monde",
 		"year": 2000,
 		"bosses": [
+			{ "name": "Crabble-Rouser", "role": "Boss" },
+			{ "name": "Maeve", "role": "Boss" },
+			{ "name": "Glowering Inferno", "role": "Boss" },
+			{ "name": "Hackrobat", "role": "Boss" },
+			{ "name": "Drill Sergeant", "role": "Boss" },
+			{ "name": "Tinpot Dictator", "role": "Boss" },
+			{ "name": "Slaughtomaton", "role": "Boss" },
+			{ "name": "Grody Gumpdrops", "role": "Boss" },
+			{ "name": "Rainiac", "role": "Boss" },
+			{ "name": "Hans", "role": "Boss" },
+			{ "name": "Gobbler", "role": "Boss" },
 			{ "name": "Cardinal Sin", "role": "Boss" },
+			{ "name": "Swagman", "role": "Boss" },
+			{ "name": "Brigand", "role": "Boss" },
+			{ "name": "Rogue", "role": "Boss" },
+			{ "name": "Putric Stinkenheimer", "role": "Boss" },
+			{ "name": "The Mighty Pip", "role": "Boss" },
+			{ "name": "Setesh The Punisher", "role": "Boss" },
+			{ "name": "The Stranger", "role": "Boss" },
+			{ "name": "Fighting Batboon", "role": "Boss" },
 			{ "name": "The Time Being", "role": "Boss" },
+			{ "name": "Gracos", "role": "Boss" },
 			{ "name": "Gracos V", "role": "Boss" },
 			{ "name": "Moostapha", "role": "Boss" },
+			{ "name": "Sulkk", "role": "Boss" },
+			{ "name": "Malign Vine", "role": "Boss" },
+			{ "name": "Envoy", "role": "Boss" },
+			{ "name": "Hybris", "role": "Boss" },
+			{ "name": "Skraw", "role": "Boss" },
+			{ "name": "Vaipur", "role": "Boss" },
+			{ "name": "Cumulus Vex", "role": "Boss" },
 			{ "name": "Gasputin", "role": "Boss" },
 			{ "name": "Mossferatu", "role": "Boss" },
 			{ "name": "Togrus Maximus", "role": "Boss" },
@@ -142,7 +278,23 @@
 			{ "name": "Earth Spirit", "role": "Secret Boss" },
 			{ "name": "Water Spirit", "role": "Secret Boss" },
 			{ "name": "Wind Spirit", "role": "Secret Boss" },
-			{ "name": "Xenlon", "role": "Secret Boss", "note": "(Reimagined)" }
+			{ "name": "Tribulator", "role": "Boss", "group": "Reimagined" },
+			{ "name": "The Automatrist", "role": "Boss", "group": "Reimagined" },
+			{ "name": "Florin", "role": "Boss", "group": "Reimagined" },
+			{ "name": "Skeleton Squire", "role": "Boss", "group": "Reimagined" },
+			{ "name": "Roamer Guardians", "role": "Boss", "group": "Reimagined" },
+			{ "name": "Ethereal Serpent", "role": "Boss", "group": "Reimagined" },
+			{ "name": "Smothers", "role": "Boss", "group": "Reimagined" },
+			{ "name": "Marshal Lourgh", "role": "Boss", "group": "Reimagined" },
+			{ "name": "Dread Dragon", "role": "Secret Boss", "group": "Reimagined" },
+			{ "name": "Atlas", "role": "Secret Boss", "group": "Reimagined" },
+			{ "name": "Franticore", "role": "Secret Boss", "group": "Reimagined" },
+			{ "name": "Seavern", "role": "Secret Boss", "group": "Reimagined" },
+			{ "name": "Xenlon", "role": "Secret Boss", "group": "Reimagined" },
+			{ "name": "The Almighty", "role": "Secret Boss", "group": "Reimagined" },
+			{ "name": "Dragonlord", "role": "Secret Boss", "group": "Reimagined" },
+			{ "name": "Malroth", "role": "Secret Boss", "group": "Reimagined" },
+			{ "name": "Zoma", "role": "Secret Boss", "group": "Reimagined" }
 		]
 	},
 	{
@@ -152,6 +304,7 @@
 		"subtitleFr": "L'Odyssée du roi maudit",
 		"year": 2004,
 		"bosses": [
+			{ "name": "Geyzer", "role": "Boss" },
 			{ "name": "Khalamari", "role": "Boss" },
 			{ "name": "Tortured Soul", "role": "Boss" },
 			{ "name": "Trap Box", "role": "Boss" },
@@ -159,25 +312,122 @@
 			{ "name": "Great Argon Lizard", "role": "Boss" },
 			{ "name": "Dhoulmagus Humanoid", "role": "Final Boss" },
 			{ "name": "Dhoulmagus", "role": "Final Boss" },
+			{ "name": "Evil Jessica", "role": "Boss" },
 			{ "name": "Captain Crow", "role": "Boss" },
 			{ "name": "Empyrea", "role": "Boss" },
 			{ "name": "Gemon", "role": "Boss" },
 			{ "name": "Evil Sir Leopold", "role": "Boss" },
 			{ "name": "Marcello", "role": "Boss" },
+			{ "name": "Boss Troll", "role": "Boss" },
 			{ "name": "Rhapthorne", "role": "Final Boss" },
 			{ "name": "Servant Of Darkness", "role": "Boss" },
 			{ "name": "Ruin", "role": "Boss" },
 			{ "name": "Rhapthorne II", "role": "Final Boss" },
+			{ "name": "Red Horn", "role": "Secret Boss" },
+			{ "name": "Blue Fang", "role": "Secret Boss" },
 			{ "name": "Lord Of The Dragovians Humanoid", "role": "Secret Boss" },
 			{ "name": "Lord Of The Dragovians", "role": "Secret Boss" },
 			{ "name": "Emerald Dragon", "role": "Secret Boss" },
+			{ "name": "Vermillion Dragon", "role": "Secret Boss" },
 			{ "name": "Silver Dragon", "role": "Secret Boss" },
 			{ "name": "Darksteel Dragon", "role": "Secret Boss" },
 			{ "name": "Golden Dragon", "role": "Secret Boss" },
 			{ "name": "Divine Dragon", "role": "Secret Boss" },
 			{ "name": "Ultimate Dragon", "role": "Secret Boss" },
-			{ "name": "Juggerwroth", "role": "Secret Boss" },
-			{ "name": "Estark", "role": "Secret Boss" }
+			{ "name": "Juggerwroth", "role": "Boss", "group": "3DS Remake" },
+			{
+				"name": "Geyzer In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Tortured Soul In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Skeleton In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Walking Corpse In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Trap Box In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Don Mole In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Soul Mole In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Argon Lizard In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Captain Crow In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{ "name": "Gemon In Memoriam", "role": "Secret Boss", "group": "3DS Remake" },
+			{
+				"name": "Darkbird In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Dark Turkey In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Sir Leopold In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Dark Servant In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Dancing Flame In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{ "name": "Ruin In Memoriam", "role": "Secret Boss", "group": "3DS Remake" },
+			{
+				"name": "Evil Jessica In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Shadow In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Marcello In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{
+				"name": "Dhoulmagus In Memoriam",
+				"role": "Secret Boss",
+				"group": "3DS Remake"
+			},
+			{ "name": "Estark", "role": "Secret Boss", "group": "3DS Remake" }
 		]
 	},
 	{
@@ -211,9 +461,33 @@
 			{ "name": "Yore", "role": "Boss" },
 			{ "name": "Rover", "role": "Boss" },
 			{ "name": "King Godfrey", "role": "Boss" },
+			{ "name": "Nodoph", "role": "Boss" },
 			{ "name": "Tyrannosaura Wrecks", "role": "Boss" },
 			{ "name": "Tyrannosaurus Wrecks", "role": "Boss" },
-			{ "name": "Alphyn", "role": "Boss" }
+			{ "name": "Alphyn", "role": "Boss" },
+			{ "name": "Equinox", "role": "Secret Boss" },
+			{ "name": "Nemean", "role": "Secret Boss" },
+			{ "name": "Shogum", "role": "Secret Boss" },
+			{ "name": "Trauminator", "role": "Secret Boss" },
+			{ "name": "Elusid", "role": "Secret Boss" },
+			{ "name": "Sir Sanguinus", "role": "Secret Boss" },
+			{ "name": "Atlas", "role": "Secret Boss" },
+			{ "name": "Hammibal", "role": "Secret Boss" },
+			{ "name": "Fowleye", "role": "Secret Boss" },
+			{ "name": "Excalipurr", "role": "Secret Boss" },
+			{ "name": "Dragonlord", "role": "Secret Boss" },
+			{ "name": "Malroth", "role": "Secret Boss" },
+			{ "name": "Baramos", "role": "Secret Boss" },
+			{ "name": "Zoma", "role": "Secret Boss" },
+			{ "name": "Psaro The Manslayer", "role": "Secret Boss" },
+			{ "name": "Estark", "role": "Secret Boss" },
+			{ "name": "Nimzo", "role": "Secret Boss" },
+			{ "name": "Murdaw", "role": "Secret Boss" },
+			{ "name": "Mortamor", "role": "Secret Boss" },
+			{ "name": "Nokturnus", "role": "Secret Boss" },
+			{ "name": "Orgodemir", "role": "Secret Boss" },
+			{ "name": "Dhoulmagus", "role": "Secret Boss" },
+			{ "name": "Rhapthorne", "role": "Secret Boss" }
 		]
 	},
 	{
@@ -573,14 +847,14 @@
 				"jp": "紫獅鬼バイロゼオ"
 			},
 			{
-				"name": "Antero",
+				"name": "Antero Humanoid",
 				"role": "Boss",
 				"version": "3",
 				"unofficial": true,
 				"jp": "竜将アンテロ"
 			},
 			{
-				"name": "Antero Final Forme",
+				"name": "Antero",
 				"role": "Boss",
 				"version": "3",
 				"unofficial": true,
@@ -1663,14 +1937,24 @@
 		"subtitleFr": "Les Combattants de la destinée",
 		"year": 2017,
 		"bosses": [
+			{ "name": "Smog", "role": "Boss" },
 			{ "name": "Jarvis", "role": "Boss" },
 			{ "name": "Jarvis's Shadow", "role": "Boss" },
 			{ "name": "Slayer Of The Sands", "role": "Boss" },
 			{ "name": "Jasper", "role": "Boss" },
+			{ "name": "Underdigger", "role": "Boss" },
+			{ "name": "Golden Boy", "role": "Boss" },
+			{ "name": "Abominable Showman", "role": "Boss" },
+			{ "name": "Prima Donna", "role": "Boss" },
+			{ "name": "Whambelina", "role": "Boss" },
+			{ "name": "Jade", "role": "Boss" },
+			{ "name": "Rab", "role": "Boss" },
 			{ "name": "Arachtagon", "role": "Boss" },
 			{ "name": "Dora-In-Grey", "role": "Boss" },
 			{ "name": "Jörmun", "role": "Boss" },
+			{ "name": "Tentacular", "role": "Boss" },
 			{ "name": "Krystalinda", "role": "Boss" },
+			{ "name": "Robbin' 'Ood", "role": "Boss" },
 			{ "name": "Boodica", "role": "Boss" },
 			{ "name": "Indignus", "role": "Boss" },
 			{ "name": "Headless Honcho", "role": "Boss" },
@@ -1688,10 +1972,750 @@
 			{ "name": "Mordegon Humanoid", "role": "Final Boss" },
 			{ "name": "Mordegon", "role": "Final Boss" },
 			{ "name": "Mordegon, Lord Of Shadows", "role": "Final Boss" },
+			{ "name": "Tweedledoom And Tweedledeath", "role": "Secret Boss" },
+			{ "name": "Bathysfear", "role": "Secret Boss" },
+			{ "name": "Grand Master Pang", "role": "Secret Boss" },
+			{ "name": "Unfathomable Anger", "role": "Secret Boss" },
+			{ "name": "Blind Hatred", "role": "Secret Boss" },
+			{ "name": "All-Consuming Greed", "role": "Secret Boss" },
+			{ "name": "Sheer Decadence", "role": "Secret Boss" },
+			{ "name": "Abject Terror", "role": "Secret Boss" },
+			{ "name": "Darkest Despair", "role": "Secret Boss" },
+			{ "name": "Overweening Pride", "role": "Secret Boss" },
 			{ "name": "Calasmos", "role": "Secret Boss" },
 			{ "name": "Darkling", "role": "Secret Boss" },
-			{ "name": "Timewyrm", "role": "Secret Boss" },
-			{ "name": "End Of Time", "role": "Secret Boss" }
+			{ "name": "Knight Aberrant", "role": "Boss", "group": "Definitive Edition" },
+			{
+				"name": "Erdrick's Restless Armour",
+				"role": "Boss",
+				"group": "Definitive Edition"
+			},
+			{
+				"name": "Archfiend's Acolyte",
+				"role": "Boss",
+				"group": "Definitive Edition"
+			},
+			{ "name": "Necrogondolier", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Baramos", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Roseguardin", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Dazey", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Great Sabrecat", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Pilferpithecus", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Obstructicus", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Maeve", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Dayle", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Nagasus", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Grampogriff", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Wrongo Bongo", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Revivalist", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Dud Dude", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Boodica", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Indignus", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Shadow Jasper", "role": "Boss", "group": "Definitive Edition" },
+			{ "name": "Jasper Unhinged", "role": "Boss", "group": "Definitive Edition" },
+			{
+				"name": "Lord Dragon",
+				"role": "Secret Boss",
+				"group": "Definitive Edition"
+			},
+			{
+				"name": "Wyrmalroth",
+				"role": "Secret Boss",
+				"group": "Definitive Edition"
+			},
+			{ "name": "Zomaiden", "role": "Secret Boss", "group": "Definitive Edition" },
+			{ "name": "Psaroid", "role": "Secret Boss", "group": "Definitive Edition" },
+			{ "name": "Nimclops", "role": "Secret Boss", "group": "Definitive Edition" },
+			{
+				"name": "Mortamammoth",
+				"role": "Secret Boss",
+				"group": "Definitive Edition"
+			},
+			{
+				"name": "Orgodelotl",
+				"role": "Secret Boss",
+				"group": "Definitive Edition"
+			},
+			{
+				"name": "Hoopthorne",
+				"role": "Secret Boss",
+				"group": "Definitive Edition"
+			},
+			{ "name": "Hunkorvus", "role": "Secret Boss", "group": "Definitive Edition" },
+			{ "name": "Nelgelas", "role": "Secret Boss", "group": "Definitive Edition" },
+			{
+				"name": "End Of Time",
+				"role": "Secret Boss",
+				"group": "Definitive Edition"
+			},
+			{ "name": "Timewyrm", "role": "Secret Boss", "group": "Definitive Edition" },
+			{
+				"name": "King Of Metal King Slimes",
+				"role": "Secret Boss",
+				"group": "Definitive Edition"
+			},
+			{
+				"name": "Doomsday Dragon",
+				"role": "Secret Boss",
+				"group": "Definitive Edition"
+			}
+		]
+	},
+	{
+		"key": "DQM1",
+		"series": "monsters",
+		"title": "Dragon Quest Monsters: Terry's Wonderland",
+		"year": 1998,
+		"bosses": [
+			{ "name": "Healslime", "role": "Boss" },
+			{ "name": "Green Dragon", "role": "Boss" },
+			{ "name": "Golem", "role": "Boss" },
+			{ "name": "Great Sabrecat", "role": "Boss" },
+			{ "name": "Cross Eye", "role": "Boss" },
+			{ "name": "Wild Slime", "role": "Boss" },
+			{ "name": "Treeface", "role": "Boss" },
+			{ "name": "Hacksaurus", "role": "Boss" },
+			{ "name": "Gigantes", "role": "Boss" },
+			{ "name": "Quadrahead", "role": "Boss" },
+			{ "name": "Float-O-Copier", "role": "Boss" },
+			{ "name": "Funky Chicken", "role": "Boss" },
+			{ "name": "Ethereal Serpent", "role": "Boss" },
+			{ "name": "Palooka Prawn", "role": "Boss" },
+			{ "name": "Knight Aberrant", "role": "Boss" },
+			{ "name": "Jamirus", "role": "Boss" },
+			{ "name": "Demon-At-Arms", "role": "Boss" },
+			{ "name": "Blackmar", "role": "Boss" },
+			{ "name": "Terry", "role": "Boss" },
+			{ "name": "Dhuran", "role": "Final Boss" },
+			{ "name": "Damned Ram", "role": "Secret Boss" },
+			{ "name": "Captain Crow", "role": "Secret Boss" },
+			{ "name": "Orochi", "role": "Secret Boss" },
+			{ "name": "Dr Snapped", "role": "Secret Boss" },
+			{ "name": "Pink Sanguini", "role": "Secret Boss" },
+			{ "name": "Malevolynx", "role": "Secret Boss" },
+			{ "name": "Estark", "role": "Secret Boss" },
+			{ "name": "Malzar Beast", "role": "Secret Boss" },
+			{ "name": "Siphon", "role": "Secret Boss" },
+			{ "name": "Hogeira", "role": "Secret Boss" },
+			{ "name": "Argo", "role": "Secret Boss" },
+			{ "name": "Hellsguard Veera", "role": "Secret Boss" },
+			{ "name": "Rugius", "role": "Secret Boss" },
+			{ "name": "King Slime", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Drakulard", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Balhib", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Marquis De Léon", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Mossferatu", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Canzar", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Gripevine", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Flapdragon", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Vurato", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Schwarzman Tank", "role": "Secret Boss", "group": "Golden Land" },
+			{
+				"name": "Realm Of The Mighty",
+				"role": "Secret Boss",
+				"group": "Golden Land"
+			},
+			{ "name": "Slime Gang", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Schleiman Tank", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Shadroth", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "AU-1000", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Diamond Slime", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Dragonlord", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Mortamor", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Nokturnus", "role": "Secret Boss", "group": "Golden Land" },
+			{
+				"name": "Stormsgate Citadel",
+				"role": "Secret Boss",
+				"group": "Golden Land"
+			},
+			{ "name": "Ghost Ship", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Wyrmhole Dragon", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Garuvirus", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Cobrara", "role": "Secret Boss", "group": "Golden Land" },
+			{
+				"name": "Rigor Mortex Evolved Forme",
+				"role": "Secret Boss",
+				"group": "Golden Land"
+			},
+			{ "name": "Fractos", "role": "Secret Boss", "group": "Golden Land" },
+			{ "name": "Malzar", "role": "Secret Boss", "group": "Golden Land" }
+		]
+	},
+	{
+		"key": "DQM2",
+		"series": "monsters",
+		"title": "Dragon Quest Monsters: Cobi and Tara's Marvelous Mysterious Key",
+		"year": 2001,
+		"bosses": [
+			{ "name": "Beavern", "role": "Boss" },
+			{ "name": "Mottle Slime", "role": "Boss" },
+			{ "name": "Malevolantern", "role": "Boss" },
+			{ "name": "HoodSquid", "role": "Boss" },
+			{ "name": "Cross Bones", "role": "Boss" },
+			{
+				"name": "Grim Keeper",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "じごくのもんばん"
+			},
+			{ "name": "Rockbomb", "role": "Boss" },
+			{ "name": "Silvapithecus", "role": "Boss" },
+			{ "name": "Moosifer", "role": "Boss" },
+			{ "name": "Puppetor", "role": "Boss" },
+			{ "name": "Hades Condor", "role": "Boss" },
+			{ "name": "Liquid Metal Slime", "role": "Boss" },
+			{ "name": "Fright Knight", "role": "Boss" },
+			{ "name": "Murdaw", "role": "Boss" },
+			{ "name": "Garudian", "role": "Boss" },
+			{ "name": "Armoured Scorpion", "role": "Boss" },
+			{ "name": "Darck", "role": "Boss" },
+			{
+				"name": "Neo Darck",
+				"role": "Final Boss",
+				"unofficial": true,
+				"jp": "ネオ・ドーク"
+			},
+			{ "name": "Lazamanus", "role": "Secret Boss" },
+			{
+				"name": "Girguish",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "水竜ギルギッシュ"
+			},
+			{ "name": "Exorsus", "role": "Secret Boss" },
+			{
+				"name": "Kapurigon",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "カプリゴン"
+			},
+			{ "name": "Stalagosaur", "role": "Secret Boss" },
+			{ "name": "LordDraco", "role": "Secret Boss" },
+			{ "name": "Azurile", "role": "Secret Boss" },
+			{
+				"name": "Leviathanatos",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "リバイアさま"
+			},
+			{ "name": "Genosidoh", "role": "Secret Boss" },
+			{ "name": "Poseidon", "role": "Secret Boss" },
+			{
+				"name": "Woolly Elefort",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "マンモデウス"
+			},
+			{ "name": "AsuraZoma", "role": "Secret Boss" },
+			{ "name": "Gorago", "role": "Secret Boss" },
+			{
+				"name": "Miraclare",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "聖竜ミラクレア"
+			},
+			{ "name": "PsychoPiz", "role": "Secret Boss" },
+			{ "name": "DarkMate", "role": "Secret Boss" },
+			{
+				"name": "Potentate Of Portals",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "狭間の闇の王"
+			},
+			{
+				"name": "Nameless King Of Darkness",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "名もなき闇の王"
+			},
+			{ "name": "Estark", "role": "Secret Boss" }
+		]
+	},
+	{
+		"key": "DQMCH",
+		"series": "monsters",
+		"title": "Dragon Quest Monsters: Caravan Heart",
+		"year": 2003,
+		"bosses": [
+			{ "name": "Gargoyle", "role": "Boss" },
+			{ "name": "Blamara", "role": "Boss" },
+			{
+				"name": "Merami Star",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "メラミスター"
+			},
+			{ "name": "Thriller Wave", "role": "Boss" },
+			{
+				"name": "Rhone Guard",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "ロンダルキアガード"
+			},
+			{
+				"name": "Rhone Mage",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "ロンダルキアメイジ"
+			},
+			{
+				"name": "Giga Atlas",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "ギガアトラス"
+			},
+			{
+				"name": "Silver Pazuzu",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "シルバーバズズ"
+			},
+			{
+				"name": "Arch Belial",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "アークベリアル"
+			},
+			{
+				"name": "ChaosDrak",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "カオスドレイク"
+			},
+			{
+				"name": "Chain Djinn",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "くさりまじん"
+			},
+			{
+				"name": "Gryphinx",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "グリフィンクス"
+			},
+			{ "name": "Gripevine", "role": "Boss" },
+			{
+				"name": "Magarugi",
+				"role": "Final Boss",
+				"unofficial": true,
+				"jp": "マガルギ"
+			},
+			{
+				"name": "Spirit Of Wind",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "かぜのせいれい"
+			},
+			{
+				"name": "Spirit Of Water",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "みずのせいれい"
+			},
+			{
+				"name": "Spirit Of Earth",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "ちのせいれい"
+			},
+			{
+				"name": "Spirit Of Fire",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "ひのせいれい"
+			},
+			{
+				"name": "Gisvarg",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "ギスヴァーグ"
+			},
+			{
+				"name": "Klashmi",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "カカロン"
+			},
+			{
+				"name": "Kamashki",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "クシャラミ"
+			},
+			{ "name": "Damniuni", "role": "Secret Boss" },
+			{ "name": "Dragonlord", "role": "Secret Boss" },
+			{
+				"name": "Celestial Beast",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "てんかいじゅう"
+			},
+			{ "name": "Zenith Dragon", "role": "Secret Boss" },
+			{
+				"name": "Fluffy",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "わたぼう"
+			},
+			{
+				"name": "Scruffy",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "ワルぼう"
+			}
+		]
+	},
+	{
+		"key": "DQMJ1",
+		"series": "monsters",
+		"title": "Dragon Quest Monsters Joker",
+		"year": 2006,
+		"bosses": [
+			{ "name": "Orc", "role": "Boss" },
+			{ "name": "Golem", "role": "Boss" },
+			{ "name": "Green Dragon", "role": "Boss" },
+			{ "name": "Moosifer", "role": "Boss" },
+			{ "name": "Great Dragon", "role": "Boss" },
+			{ "name": "Boss Troll", "role": "Boss" },
+			{ "name": "Demon-At-Arms", "role": "Boss" },
+			{ "name": "Belial", "role": "Boss" },
+			{ "name": "Ace Of Spades", "role": "Boss" },
+			{ "name": "Black Dragon", "role": "Boss" },
+			{ "name": "Atlas", "role": "Boss" },
+			{ "name": "Buffalogre", "role": "Boss" },
+			{ "name": "Mohawker", "role": "Boss" },
+			{ "name": "Tortured Soul", "role": "Boss" },
+			{ "name": "Dr Snapped", "role": "Final Boss" },
+			{ "name": "Estark", "role": "Secret Boss" },
+			{ "name": "Captain Crow", "role": "Secret Boss" }
+		]
+	},
+	{
+		"key": "DQMJ2",
+		"series": "monsters",
+		"title": "Dragon Quest Monsters Joker 2",
+		"year": 2010,
+		"bosses": [
+			{ "name": "Hyper Heyedra", "role": "Boss" },
+			{ "name": "Maniacal Mole", "role": "Boss" },
+			{ "name": "Hellhound", "role": "Boss", "group": "Professional" },
+			{ "name": "Foo Dog", "role": "Boss", "group": "Professional" },
+			{ "name": "Baby Bjorn", "role": "Boss" },
+			{ "name": "Jamirus", "role": "Boss" },
+			{ "name": "Gemon", "role": "Boss" },
+			{ "name": "Tentickle", "role": "Boss" },
+			{ "name": "Khalamari", "role": "Boss" },
+			{ "name": "Overkilling Machine", "role": "Boss" },
+			{ "name": "Sagittar", "role": "Boss" },
+			{ "name": "Malevolynx", "role": "Final Boss" },
+			{ "name": "Tall Tail", "role": "Secret Boss" },
+			{ "name": "Missing Lynx", "role": "Secret Boss" },
+			{ "name": "Wormonger", "role": "Secret Boss" },
+			{ "name": "Bjorn The Behemoose", "role": "Secret Boss" },
+			{ "name": "Ramia", "role": "Secret Boss" },
+			{ "name": "Leonyx", "role": "Secret Boss" },
+			{ "name": "Rigor Mortex", "role": "Secret Boss" },
+			{ "name": "Estark", "role": "Secret Boss" },
+			{ "name": "Captain Crow", "role": "Secret Boss" },
+			{ "name": "Wulfspade Ace", "role": "Secret Boss" },
+			{ "name": "Hawkhart Ace", "role": "Secret Boss" },
+			{ "name": "Diamagon Ace", "role": "Secret Boss" },
+			{ "name": "Cluboon Ace", "role": "Secret Boss" },
+			{ "name": "Orochi", "role": "Secret Boss", "group": "Professional" },
+			{
+				"name": "Uberkilling Machine",
+				"role": "Secret Boss",
+				"group": "Professional"
+			},
+			{ "name": "Monkey Zombie", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Taurix", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Lleviathan", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Aamon", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Rashaverak", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Ladja", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Kon The Knight", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Slon The Rook", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Pruslas", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "Hihyurude", "role": "Final Boss", "group": "Professional" },
+			{ "name": "Hihyudorado", "role": "Final Boss", "group": "Professional" }
+		]
+	},
+	{
+		"key": "DQMJ3",
+		"series": "monsters",
+		"title": "Dragon Quest Monsters Joker 3",
+		"year": 2016,
+		"bosses": [
+			{
+				"name": "Gourmet King Boshock",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "大食王ボーショック"
+			},
+			{ "name": "Overkilling Machine", "role": "Boss" },
+			{
+				"name": "Bundold, The Thief",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "強奪王ブンドルド"
+			},
+			{
+				"name": "Cunning King Azamook",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "狡猾王アーザムーク"
+			},
+			{
+				"name": "Torture King Itaburu",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "拷問王イッタブル"
+			},
+			{
+				"name": "Deathvyrn",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "デスバーン"
+			},
+			{
+				"name": "Prometheus",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "プロメテウス"
+			},
+			{
+				"name": "Evil Tentacular",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "凶クラーゴン"
+			},
+			{
+				"name": "Evil Archdemon",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "凶アークデーモン"
+			},
+			{
+				"name": "Garuvirus",
+				"role": "Boss",
+				"unofficial": true,
+				"jp": "ガルビルス"
+			},
+			{
+				"name": "Garumazard",
+				"role": "Final Boss",
+				"unofficial": true,
+				"jp": "ガルマザード"
+			},
+			{
+				"name": "Attihocc",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "陸の神ヤチホコ"
+			},
+			{
+				"name": "Wadatsumi",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "海の神ワダツミ"
+			},
+			{
+				"name": "Hoakari",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "空の神ホアカリ"
+			},
+			{
+				"name": "Darth Garma",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "ダースガルマ"
+			},
+			{
+				"name": "Jagarma",
+				"role": "Secret Boss",
+				"unofficial": true,
+				"jp": "ダグジャガルマ"
+			},
+			{
+				"name": "Evil Wiggly",
+				"role": "Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "凶おおみみず"
+			},
+			{ "name": "Gem Slime", "role": "Boss", "group": "Professional" },
+			{ "name": "Night Clubber", "role": "Boss", "group": "Professional" },
+			{
+				"name": "Canzar",
+				"role": "Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "スラキャンサー"
+			},
+			{
+				"name": "Lieutenant Hootingham-Gore",
+				"role": "Boss",
+				"group": "Professional"
+			},
+			{
+				"name": "Lieutenant Goresby-Purrvis",
+				"role": "Boss",
+				"group": "Professional"
+			},
+			{
+				"name": "Lieutenant Goreham-Hogg",
+				"role": "Boss",
+				"group": "Professional"
+			},
+			{
+				"name": "Sagittar",
+				"role": "Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "サージタウス"
+			},
+			{ "name": "Dr Snapped", "role": "Boss", "group": "Professional" },
+			{
+				"name": "Ace Of Spades",
+				"role": "Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "デモンスペーディオ"
+			},
+			{
+				"name": "Void Droid",
+				"role": "Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "ファイナルウェポン"
+			},
+			{
+				"name": "Platinum King Jewel",
+				"role": "Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "プラチナキング"
+			},
+			{
+				"name": "Madyuraja",
+				"role": "Final Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "大魔王マデュラージャ"
+			},
+			{
+				"name": "Dark Robot Slime",
+				"role": "Secret Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "スライダークロボ"
+			},
+			{ "name": "Don Mole", "role": "Secret Boss", "group": "Professional" },
+			{ "name": "King Sanguini", "role": "Secret Boss", "group": "Professional" },
+			{
+				"name": "Madyuraja Ascended",
+				"role": "Secret Boss",
+				"group": "Professional",
+				"unofficial": true,
+				"jp": "魔界神マデュラーシャ"
+			}
+		]
+	},
+	{
+		"key": "DQT",
+		"series": "monsters",
+		"title": "Dragon Quest Treasures",
+		"year": 2022,
+		"bosses": [
+			{ "name": "Heartless Hunter", "role": "Boss" },
+			{ "name": "Golden Goliath", "role": "Boss" },
+			{ "name": "Ultra Marine", "role": "Boss" },
+			{ "name": "Proudmane, Sentinel Of The Cinders", "role": "Boss" },
+			{ "name": "Hornbull, Sentinel Of The Sands", "role": "Boss" },
+			{ "name": "Rimeblood, Sentinel Of The Snows", "role": "Boss" },
+			{ "name": "Long John Silverbones", "role": "Final Boss" }
+		]
+	},
+	{
+		"key": "DQM3",
+		"series": "monsters",
+		"title": "Dragon Quest Monsters: The Dark Prince",
+		"titleFr": "Dragon Quest Monsters : Le Prince des ombres",
+		"year": 2023,
+		"bosses": [
+			{ "name": "Bernie", "role": "Boss" },
+			{ "name": "Raph", "role": "Boss" },
+			{ "name": "Penteractic Guardian", "role": "Boss" },
+			{ "name": "Roseguardin", "role": "Boss" },
+			{ "name": "Foo Dog", "role": "Boss" },
+			{ "name": "Abracadabrador", "role": "Boss" },
+			{ "name": "King Foo Dog", "role": "Boss" },
+			{ "name": "Rhinoceraxe", "role": "Boss" },
+			{ "name": "General Chayne", "role": "Boss" },
+			{ "name": "Darius The Shadethrower", "role": "Boss" },
+			{ "name": "Ash", "role": "Boss" },
+			{ "name": "Boss Troll", "role": "Boss" },
+			{ "name": "The Cane Custodian", "role": "Boss" },
+			{ "name": "Claudio", "role": "Boss" },
+			{ "name": "Petrarch", "role": "Boss" },
+			{ "name": "Ludo", "role": "Boss" },
+			{ "name": "Whitewhorl The Watcher", "role": "Boss" },
+			{ "name": "Succubat", "role": "Boss" },
+			{ "name": "Blaise", "role": "Boss" },
+			{ "name": "The Ifreann Eagle", "role": "Boss" },
+			{ "name": "Massimus", "role": "Boss" },
+			{ "name": "Pruslas", "role": "Boss" },
+			{ "name": "Hacksaurus", "role": "Boss" },
+			{ "name": "Warhog", "role": "Boss" },
+			{ "name": "Escudogre", "role": "Boss" },
+			{ "name": "Metal Dragon", "role": "Boss" },
+			{ "name": "Barbatos", "role": "Boss" },
+			{ "name": "Estark Izmah", "role": "Boss" },
+			{ "name": "Aamon", "role": "Boss" },
+			{ "name": "Sir Goolahad", "role": "Boss" },
+			{ "name": "Lady Vinezzia", "role": "Boss" },
+			{ "name": "Sir Sabrefang", "role": "Boss" },
+			{ "name": "Sir Beefdrake", "role": "Boss" },
+			{ "name": "Dolph", "role": "Boss" },
+			{ "name": "Randolfo The Tyrant", "role": "Final Boss" },
+			{ "name": "Estark Venjah", "role": "Secret Boss" },
+			{ "name": "Wyrmsworth", "role": "Secret Boss" },
+			{ "name": "Azabel", "role": "Secret Boss" }
+		]
+	},
+	{
+		"key": "DQM4",
+		"series": "monsters",
+		"title": "Dragon Quest Monsters: The Withered World",
+		"titleFr": "Dragon Quest Monsters : Le royaume de Boisflétri",
+		"year": 2026,
+		"bosses": [
+			{ "name": "Barbarito", "role": "Boss" },
+			{ "name": "Enorman", "role": "Boss" },
+			{ "name": "Jock Barrow", "role": "Boss" },
+			{ "name": "Katsunari, The Dark Daimyo", "role": "Boss" },
+			{ "name": "Giganglati", "role": "Boss" },
+			{ "name": "Zorvald", "role": "Boss" },
+			{ "name": "Horationa's Follower", "role": "Boss" },
+			{ "name": "Horationa", "role": "Boss" },
+			{ "name": "Thespidor", "role": "Boss" },
+			{ "name": "Thespidor Revival", "role": "Boss" },
+			{ "name": "Normous Enorman", "role": "Boss" },
+			{ "name": "Lord Greyscale", "role": "Boss" },
+			{ "name": "Lord Gooberon", "role": "Boss" },
+			{ "name": "Lord Blackmane", "role": "Boss" },
+			{ "name": "Glaucopteron", "role": "Boss" },
+			{ "name": "Lord Rottkorper", "role": "Boss" },
+			{ "name": "Lucifus, The Fallen Eagle", "role": "Boss" },
+			{ "name": "Lucifus, Eagle Of Death", "role": "Final Boss" },
+			{ "name": "Kon The Knight", "role": "Secret Boss" },
+			{ "name": "Slon The Rook", "role": "Secret Boss" },
+			{ "name": "Bishop Ladja", "role": "Secret Boss" },
+			{ "name": "King Korol", "role": "Secret Boss" },
+			{ "name": "Nimzo", "role": "Secret Boss" },
+			{ "name": "Estark", "role": "Secret Boss" }
 		]
 	}
 ]

@@ -3,14 +3,17 @@ export interface Boss {
 	role: string;
 	note?: string;
 	version?: string;
+	group?: string;
 	unofficial?: boolean;
 	jp?: string;
 }
 
 export interface BossGame {
 	key: string;
+	series?: string;
 	title: string;
-	subtitle: string;
+	titleFr?: string;
+	subtitle?: string;
 	subtitleFr?: string;
 	year: number;
 	bosses: Boss[];
