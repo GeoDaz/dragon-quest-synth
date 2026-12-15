@@ -62,10 +62,16 @@ const useFamilyAccordion = (families: string[]) => {
 	useIsomorphicLayoutEffect(() => {
 		const pivot = pivotRef.current;
 		pivotRef.current = null;
-		if (!pivot) return;
-		const top = headerTop(pivot.family);
-		const delta = top === undefined ? 0 : top - pivot.top;
+		const header = pivot && headersRef.current.get(pivot.family);
+		if (!pivot || !header) return;
+		const opening = open === pivot.family;
+		const anchor = (opening && header.parentElement) || header;
+		const delta = anchor.getBoundingClientRect().top - pivot.top;
 		if (Math.abs(delta) > 1) window.scrollBy(0, delta);
+		if (!opening) return;
+		const stickyTop = parseFloat(getComputedStyle(header).top) || 0;
+		const offset = anchor.getBoundingClientRect().top - stickyTop;
+		if (Math.abs(offset) > 1) window.scrollBy({ top: offset, behavior: 'smooth' });
 	}, [open]);
 
 	const [stuck, setStuck] = useState<string | null>(null);
