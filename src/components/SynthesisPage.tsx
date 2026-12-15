@@ -40,8 +40,6 @@ import { GameContext } from '@/context/game';
 import { familiesImageNames, pickImages } from '@/functions/images';
 import useHash from '@/hooks/useHash';
 import useScrollToAnchor from '@/hooks/useScrollToAnchor';
-import useIsVisible from '@/hooks/useIsVisible';
-import MonsterRowLoading from '@/components/Monster/MonsterRowLoading';
 import SearchBar from '@/components/SearchBar';
 import Icon from '@/components/Icon';
 import { FiltersContext } from '@/context/filter';
@@ -737,7 +735,6 @@ const FamilySection = ({
 								)}
 							</tr>
 						</thead>
-						{/* selectedRank is used here to avoid calling useIsVisible */}
 						{Object.entries(ranks).map(([rank, ranking]) =>
 							selectedRank && selectedRank != rank ? null : (
 								<RankSection
@@ -794,14 +791,12 @@ const RankSection = ({
 	ranking: MonsterInterface[];
 	hash?: string;
 }) => {
-	const [ref, visible] = useIsVisible();
-
 	const { translateUI } = useTranslate();
 	const { hasSkills, hasSpawns } = useContext(DetailsContext);
 	const columns = 5 + (hasSkills ? 1 : 0) + (hasSpawns ? 1 : 0);
 	const hashId = `${family}-${rank}`;
 	return (
-		<tbody ref={ref as any} className="rank-group">
+		<tbody className="rank-group">
 			<tr>
 				<th colSpan={columns} className="group-cell pe-0">
 					<h3 id={hashId} className="rank-heading">
@@ -822,11 +817,7 @@ const RankSection = ({
 					ranking.findIndex(m => m.name === monster.name) === i
 						? monster.name
 						: `${monster.name}-${monster.version}`;
-				return visible ? (
-					<MonsterRow key={id} id={id} monster={monster} hash={hash} />
-				) : (
-					<MonsterRowLoading key={id} id={id} monster={monster} hash={hash} />
-				);
+				return <MonsterRow key={id} id={id} monster={monster} hash={hash} />;
 			})}
 		</tbody>
 	);
