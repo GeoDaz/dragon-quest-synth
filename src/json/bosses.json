@@ -2170,7 +2170,7 @@
 			{ "name": "Armoured Scorpion", "role": "Boss" },
 			{ "name": "Darck", "role": "Boss" },
 			{
-				"name": "Neo Darck",
+				"name": "Mega Darck",
 				"role": "Final Boss",
 				"unofficial": true,
 				"jp": "ネオ・ドーク"
@@ -2473,13 +2473,13 @@
 				"jp": "拷問王イッタブル"
 			},
 			{
-				"name": "Deathvyrn",
+				"name": "Evil Mechan-O'-Wyrm",
 				"role": "Boss",
 				"unofficial": true,
 				"jp": "デスバーン"
 			},
 			{
-				"name": "Prometheus",
+				"name": "Evil Gigantes",
 				"role": "Boss",
 				"unofficial": true,
 				"jp": "プロメテウス"
@@ -2706,7 +2706,7 @@
 			{ "name": "Lord Greyscale", "role": "Boss" },
 			{ "name": "Lord Gooberon", "role": "Boss" },
 			{ "name": "Lord Blackmane", "role": "Boss" },
-			{ "name": "Glaucopteron", "role": "Boss" },
+			{ "name": "Lord Glaucopteron", "role": "Boss" },
 			{ "name": "Lord Rottkorper", "role": "Boss" },
 			{ "name": "Lucifus, The Fallen Eagle", "role": "Boss" },
 			{ "name": "Lucifus, Eagle Of Death", "role": "Final Boss" },

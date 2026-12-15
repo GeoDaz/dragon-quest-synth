@@ -47,7 +47,7 @@ const supp = {
 	Maizarcane: 'Malzar Beast',
 	Maizarugius: 'Zumergias',
 	// DQ7 summoned-spirit romanisations
-	Kakaron: 'Placeholder',
+	Kakaron: 'Kamashki',
 	Kasharami: 'Klashmi',
 	Barubaru: 'Blamara',
 	Domedi: 'Damniuni',
