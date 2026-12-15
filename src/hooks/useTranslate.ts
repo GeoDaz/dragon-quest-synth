@@ -50,6 +50,7 @@ const translatedUI: StringObject = {
 	Boss: 'Boss',
 	'Final Boss': 'Boss final',
 	'Secret Boss': 'Boss secret',
+	'(HD2D Remake)': '(Remake HD-2D)',
 	Subfamily: 'Sous-famille',
 	Slime: 'Gluant',
 	Dragon: 'Dragon',

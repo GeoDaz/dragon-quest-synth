@@ -16,24 +16,27 @@ const badgeColor = (role: string): string => {
 };
 
 const Boss = ({ boss }: { boss: BossInterface }) => {
-	const { translateUI } = useTranslate();
+	const { translateUI, translateMonster } = useTranslate();
+	const label = translateMonster(boss.name);
 	const isFinal = boss.role === 'Final Boss';
 
 	return (
 		<div className="text-center">
 			<div className="d-inline-block position-relative line-point pictured">
-				<MonsterImg name={boss.name} title={boss.name} expandable />
+				<MonsterImg name={boss.name} title={label} expandable />
 			</div>
 			<div
 				className={makeClassName('small text-truncate', isFinal && 'fw-bold')}
-				title={boss.name}
+				title={label}
 			>
-				{boss.name}
+				{label}
 			</div>
 			<span className={makeClassName('badge', badgeColor(boss.role))}>
 				{translateUI(boss.role)}
 			</span>
-			{!!boss.note && <div className="small text-muted mt-1">{boss.note}</div>}
+			{!!boss.note && (
+				<div className="small text-muted mt-1">{translateUI(boss.note)}</div>
+			)}
 		</div>
 	);
 };

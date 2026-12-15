@@ -41,7 +41,11 @@ const PageBosses: React.FC<Props> = ({ games, images }) => {
 								&mdash; {game.title}
 							</h2>
 							<small className="text-muted">
-								{game.subtitle} ({game.year})
+								{isFr
+									? game.subtitleFr
+										? `${game.subtitleFr} (${game.year})`
+										: game.year
+									: `${game.subtitle} (${game.year})`}
 							</small>
 						</div>
 						<div className="card-body">

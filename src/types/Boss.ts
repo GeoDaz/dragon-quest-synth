@@ -8,6 +8,7 @@ export interface BossGame {
 	key: string;
 	title: string;
 	subtitle: string;
+	subtitleFr?: string;
 	year: number;
 	bosses: Boss[];
 }

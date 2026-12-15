@@ -54,6 +54,7 @@
 		"key": "IV",
 		"title": "Dragon Quest IV",
 		"subtitle": "Chapters of the Chosen",
+		"subtitleFr": "L'épopée des Élus",
 		"year": 1990,
 		"bosses": [
 			{ "name": "Psaro's Pawn", "role": "Boss" },
@@ -81,6 +82,7 @@
 		"key": "V",
 		"title": "Dragon Quest V",
 		"subtitle": "Hand of the Heavenly Bride",
+		"subtitleFr": "La Fiancée céleste",
 		"year": 1992,
 		"bosses": [
 			{ "name": "Kon The Knight", "role": "Boss" },
@@ -98,6 +100,7 @@
 		"key": "VI",
 		"title": "Dragon Quest VI",
 		"subtitle": "Realms of Revelation",
+		"subtitleFr": "Le Royaume des songes",
 		"year": 1995,
 		"bosses": [
 			{ "name": "Murdaw", "role": "Boss" },
@@ -119,6 +122,7 @@
 		"key": "VII",
 		"title": "Dragon Quest VII",
 		"subtitle": "Fragments of the Forgotten Past",
+		"subtitleFr": "La Quête des vestiges du monde",
 		"year": 2000,
 		"bosses": [
 			{ "name": "Cardinal Sin", "role": "Boss" },
@@ -145,6 +149,7 @@
 		"key": "VIII",
 		"title": "Dragon Quest VIII",
 		"subtitle": "Journey of the Cursed King",
+		"subtitleFr": "L'Odyssée du roi maudit",
 		"year": 2004,
 		"bosses": [
 			{ "name": "Khalamari", "role": "Boss" },
@@ -179,6 +184,7 @@
 		"key": "IX",
 		"title": "Dragon Quest IX",
 		"subtitle": "Sentinels of the Starry Skies",
+		"subtitleFr": "Les sentinelles du firmament",
 		"year": 2009,
 		"bosses": [
 			{ "name": "Hexagoon", "role": "Boss" },
@@ -224,6 +230,7 @@
 		"key": "XI",
 		"title": "Dragon Quest XI",
 		"subtitle": "Echoes of an Elusive Age",
+		"subtitleFr": "Les Combattants de la destinée",
 		"year": 2017,
 		"bosses": [
 			{ "name": "Jarvis", "role": "Boss" },
