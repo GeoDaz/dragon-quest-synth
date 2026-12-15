@@ -21,12 +21,12 @@ const Boss = ({ boss }: { boss: BossInterface }) => {
 	const isFinal = boss.role === 'Final Boss';
 
 	return (
-		<div className="text-center">
+		<div className="boss-item text-center">
 			<div className="d-inline-block position-relative line-point pictured">
 				<MonsterImg name={boss.name} title={label} expandable />
 			</div>
 			<div
-				className={makeClassName('small text-truncate', isFinal && 'fw-bold')}
+				className={makeClassName('boss-name small', isFinal && 'fw-bold')}
 				title={label}
 			>
 				{label}

@@ -13,6 +13,15 @@ interface Props {
 	images: StringObject;
 }
 
+const groupByVersion = (bosses: BossInterface[]): [string, BossInterface[]][] => {
+	const groups = new Map<string, BossInterface[]>();
+	bosses.forEach(boss => {
+		const version = boss.version || '';
+		groups.set(version, [...(groups.get(version) || []), boss]);
+	});
+	return Array.from(groups.entries());
+};
+
 const PageBosses: React.FC<Props> = ({ games, images }) => {
 	const { isFr, translateUI } = useTranslate();
 
@@ -49,11 +58,23 @@ const PageBosses: React.FC<Props> = ({ games, images }) => {
 							</small>
 						</div>
 						<div className="card-body">
-							<div className="d-flex flex-wrap gap-3">
-								{game.bosses.map((boss: BossInterface) => (
-									<Boss key={boss.name} boss={boss} />
-								))}
-							</div>
+							{groupByVersion(game.bosses).map(([version, bosses]) => (
+								<div
+									key={version || 'all'}
+									className={version ? 'mb-3' : undefined}
+								>
+									{!!version && (
+										<h3 className="h6 text-muted">
+											{translateUI('Version')} {version}
+										</h3>
+									)}
+									<div className="d-flex flex-wrap gap-3">
+										{bosses.map((boss: BossInterface) => (
+											<Boss key={boss.name} boss={boss} />
+										))}
+									</div>
+								</div>
+							))}
 						</div>
 					</div>
 				))}

@@ -222,8 +222,1438 @@
 		"subtitle": "Rise of the Five Tribes Online",
 		"year": 2012,
 		"bosses": [
-			{ "name": "Nelgel The Netherfiend", "role": "Final Boss" },
-			{ "name": "Jagonuba", "role": "Boss" }
+			{
+				"name": "Bedora",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "魔導鬼ベドラー"
+			},
+			{
+				"name": "Jiganf",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "狂鬼ジーガンフ"
+			},
+			{
+				"name": "Viper Lickspittle",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "やみわらし"
+			},
+			{ "name": "Leaf Spirit", "role": "Boss", "version": "1" },
+			{
+				"name": "Black Groom",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "黒き花婿"
+			},
+			{ "name": "Sludgeball", "role": "Boss", "version": "1" },
+			{
+				"name": "Oren Wraithblade",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "妖剣士オーレン"
+			},
+			{
+				"name": "Girguish",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "水竜ギルギッシュ"
+			},
+			{
+				"name": "Duke Sigras",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "悪魔ザイガス"
+			},
+			{ "name": "Pusgon", "role": "Boss", "version": "1" },
+			{ "name": "Purrgatroyd", "role": "Boss", "version": "1" },
+			{ "name": "Urubea Genie Soldier", "role": "Boss", "version": "1" },
+			{ "name": "Razerburn", "role": "Boss", "version": "1" },
+			{ "name": "Mystical Juliante", "role": "Boss", "version": "1" },
+			{
+				"name": "Monsterous Marine",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "呪術師マリーン"
+			},
+			{
+				"name": "Magic Solider Hypnos",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "魔兵ヒプノス"
+			},
+			{
+				"name": "Magic Solider Tanato",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "魔兵タナト"
+			},
+			{
+				"name": "Id",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "魔軍師イッド"
+			},
+			{ "name": "Guardian Of The Dark Tree", "role": "Boss", "version": "1" },
+			{ "name": "Aragune", "role": "Boss", "version": "1" },
+			{
+				"name": "Elegiac Crablet",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "詩歌の守り手"
+			},
+			{
+				"name": "Tyrant Basagrande",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "暴君バサグランデ"
+			},
+			{ "name": "Mashouu", "role": "Boss", "version": "1" },
+			{
+				"name": "Kukulkannibal",
+				"role": "Boss",
+				"version": "1",
+				"unofficial": true,
+				"jp": "天魔クァバルナ"
+			},
+			{ "name": "Nelgel Humanoid", "role": "Final Boss", "version": "1" },
+			{ "name": "Nelgel The Netherfiend", "role": "Final Boss", "version": "1" },
+			{
+				"name": "Nightmare's Right Hand",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "悪夢の右手"
+			},
+			{
+				"name": "Big Sanguini",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "ビッグモーモン"
+			},
+			{
+				"name": "Devil Enraja",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "魔人エンラージャ"
+			},
+			{
+				"name": "Muccino",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "ムッチーノ"
+			},
+			{
+				"name": "Ferne The Hunter",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "密林の狩人"
+			},
+			{
+				"name": "Forest Guardian",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "密林の守人"
+			},
+			{ "name": "Broken King Bermud", "role": "Boss", "version": "2" },
+			{ "name": "Glacial Golem", "role": "Boss", "version": "2" },
+			{ "name": "Abyssal Soldier", "role": "Boss", "version": "2" },
+			{
+				"name": "Colossus Of Despair",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "絶望の巨像"
+			},
+			{
+				"name": "Gezora",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "魔創兵ゲゾラ"
+			},
+			{
+				"name": "Grimos",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "魔創兵グリモス"
+			},
+			{
+				"name": "Basura",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "魔創兵長バスラー"
+			},
+			{ "name": "Anlucia The Maluminary", "role": "Boss", "version": "2" },
+			{ "name": "Dark Hare", "role": "Boss", "version": "2" },
+			{
+				"name": "Bad Camry",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "いたずらジャーミィ"
+			},
+			{
+				"name": "Heart Boiled",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "ハートボイルド"
+			},
+			{
+				"name": "Decaneedle",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "どデカニードル"
+			},
+			{
+				"name": "Guru Sudok",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "邪教祖サダク"
+			},
+			{ "name": "Buffalogre", "role": "Boss", "version": "2" },
+			{ "name": "Mohawker", "role": "Boss", "version": "2" },
+			{ "name": "Sweet Troll", "role": "Boss", "version": "2" },
+			{ "name": "Sea Breeze Diva", "role": "Boss", "version": "2" },
+			{
+				"name": "Grave Digger",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "グレイブディガー"
+			},
+			{ "name": "Gullray Beast", "role": "Boss", "version": "2" },
+			{ "name": "Abominable Showman", "role": "Boss", "version": "2" },
+			{
+				"name": "Grudge Sludge",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "どくどくバルーン"
+			},
+			{
+				"name": "Lamentation Of Magic",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "なげきの魔像"
+			},
+			{
+				"name": "Gejura",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "妖魔将ゲジュラ"
+			},
+			{
+				"name": "Belinda",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "豪魔将ベリンダ"
+			},
+			{
+				"name": "Brenda",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "豪魔将ブレンダ"
+			},
+			{
+				"name": "Phantom General Fuzzma",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "幻魔将ファズマ"
+			},
+			{
+				"name": "Embodiment Of Fear",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "恐怖の化身"
+			},
+			{
+				"name": "Zedragon",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "ゼドラゴン"
+			},
+			{ "name": "Killing Machine", "role": "Boss", "version": "2" },
+			{
+				"name": "Bezebu",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "魔導鬼ベゼブー"
+			},
+			{
+				"name": "Evil Cubism",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "エビルキュビズム"
+			},
+			{
+				"name": "Wild Fobism",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "ワイルドフォビズム"
+			},
+			{
+				"name": "Dark Realism",
+				"role": "Boss",
+				"version": "2",
+				"unofficial": true,
+				"jp": "ダークレアリズム"
+			},
+			{ "name": "Demon Marshal Zerudorado", "role": "Boss", "version": "2" },
+			{ "name": "Tomas", "role": "Boss", "version": "2" },
+			{ "name": "Maldragora", "role": "Final Boss", "version": "2" },
+			{ "name": "Maldragora Final Forme", "role": "Final Boss", "version": "2" },
+			{
+				"name": "Gurubareida",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "青狼鬼グルバレイダ"
+			},
+			{
+				"name": "Cherryfly",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "桜蝶鬼メイガ"
+			},
+			{
+				"name": "Tauradain",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "黄牛鬼タウラダイン"
+			},
+			{
+				"name": "Green Winged Demon",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "緑風鬼フー"
+			},
+			{
+				"name": "Bairozeo",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "紫獅鬼バイロゼオ"
+			},
+			{
+				"name": "Antero",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "竜将アンテロ"
+			},
+			{
+				"name": "Antero Final Forme",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "禍乱の竜"
+			},
+			{
+				"name": "Sacred Bird",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "魔炎鳥"
+			},
+			{
+				"name": "Rhino Sister",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "ライノス・ルージュ"
+			},
+			{
+				"name": "Guren's Hive Queen",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "紅蓮のクイーン・ビー"
+			},
+			{
+				"name": "Cast Iron Statue",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "赤熱の魔神像"
+			},
+			{
+				"name": "Agnis",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "炎魔アグニース"
+			},
+			{
+				"name": "Slush Wiz",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "フロスティ"
+			},
+			{
+				"name": "Mushy Cyclops",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "青の巨人"
+			},
+			{
+				"name": "Atlas' Stool",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "赤の巨人"
+			},
+			{
+				"name": "Gigantifungi",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "緑の巨人"
+			},
+			{
+				"name": "Filglare",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "氷魔フィルグレア"
+			},
+			{
+				"name": "Kurayami Hiten",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "くらやみ飛天"
+			},
+			{
+				"name": "Sulphubal",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "魔獣サルファバル"
+			},
+			{
+				"name": "Management Terminal Q484",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "管理端末Q484"
+			},
+			{
+				"name": "Titos",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "闇魔ティトス"
+			},
+			{
+				"name": "Pachatica",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "神獣パチャティカ"
+			},
+			{
+				"name": "Abyss Fish Cyrus",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "深淵魚キュラス"
+			},
+			{
+				"name": "Evil Bacteria Feralball",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "邪菌ピロリアン"
+			},
+			{
+				"name": "Vertel",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "水魔ヴァーテル"
+			},
+			{
+				"name": "Mono-Pod",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "神獣カシャル"
+			},
+			{
+				"name": "Morara Beast",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "森羅蛮獣"
+			},
+			{
+				"name": "Tatsunogi",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "巨竜樹タツノギ"
+			},
+			{ "name": "Estelle", "role": "Boss", "version": "3" },
+			{
+				"name": "Wenril",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "嵐魔ウェンリル"
+			},
+			{
+				"name": "Akragarena",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "アクラガレナ"
+			},
+			{
+				"name": "Hell Agnis",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "獄炎鬼アグニース"
+			},
+			{
+				"name": "Hell Filglare",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "獄氷鬼フィルグレア"
+			},
+			{
+				"name": "Hell Titos",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "獄闇鬼ティトス"
+			},
+			{
+				"name": "Hell Vertel",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "獄水鬼ヴァーテル"
+			},
+			{
+				"name": "Hell Wenril",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "獄嵐鬼ウェンリル"
+			},
+			{
+				"name": "Principal Nadia",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "逆乱の竜"
+			},
+			{
+				"name": "Patriarch Orstov",
+				"role": "Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "邪竜教祖"
+			},
+			{
+				"name": "Nadraga",
+				"role": "Final Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "虚空の神"
+			},
+			{
+				"name": "Nadraga Final Forme",
+				"role": "Final Boss",
+				"version": "3",
+				"unofficial": true,
+				"jp": "邪竜神ナドラガ"
+			},
+			{
+				"name": "Energon Slime",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "スライムエネルゴン"
+			},
+			{
+				"name": "Variant Beast",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "異形獣"
+			},
+			{
+				"name": "Floral Dandy",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "フローラルダンディ"
+			},
+			{
+				"name": "Enhanced Variant Beast",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "強化異形獣・狂"
+			},
+			{
+				"name": "Sparky",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "スパーキー"
+			},
+			{
+				"name": "Remilia Kagema",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "影魔レイミリア"
+			},
+			{
+				"name": "Relentless Helgegogue",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "ヘルゲゴーグ・烈"
+			},
+			{ "name": "King Dominus", "role": "Boss", "version": "4" },
+			{ "name": "King Dominus Final Forme", "role": "Boss", "version": "4" },
+			{
+				"name": "Devil Beast Nerosgogue",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "魔獣ネロスゴーグ"
+			},
+			{
+				"name": "General Giga Clubber",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "猛将ギーグハンマー"
+			},
+			{ "name": "General Jamirus", "role": "Boss", "version": "4" },
+			{
+				"name": "General Gladiator Troll",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "邪将トロルバッコス"
+			},
+			{
+				"name": "Nerodus",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "不死の魔王ネロドス"
+			},
+			{
+				"name": "Infinite Beast Nerosgogue",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "無限獣ネロスゴーグ"
+			},
+			{
+				"name": "Demonogre",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "鬼人兵"
+			},
+			{
+				"name": "Kyoki Prince Dorando",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "狂鬼ドランド公"
+			},
+			{
+				"name": "Original Beast Pregogue",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "原獣プレゴーグ"
+			},
+			{
+				"name": "Demon Zongaron",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "悪鬼ゾンガロン"
+			},
+			{
+				"name": "Mourning Beast Zontedor",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "喪心獣ゾンテドール"
+			},
+			{
+				"name": "Ancient Urubea Genie Soldier",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "古代ウルベア魔神兵"
+			},
+			{
+				"name": "Zade Genie",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "魔神兵ゼェード"
+			},
+			{
+				"name": "Urubea Grand Genie",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "ウルベア大魔神"
+			},
+			{
+				"name": "Padre",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "黒衣の剣士"
+			},
+			{
+				"name": "Pecoria Alpha",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "ペコリアアルファ"
+			},
+			{
+				"name": "Pecoria Omega",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "ペコリアオメガ"
+			},
+			{
+				"name": "Palmio II",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "パルミオ2世"
+			},
+			{
+				"name": "Breeding Beast Byrogogue",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "増殖獣バイロゴーグ"
+			},
+			{ "name": "Time Parabox", "role": "Boss", "version": "4" },
+			{
+				"name": "Megarodyne",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "メガロダイン"
+			},
+			{
+				"name": "Golden Beast Almgogue",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "黄金獣アルムゴーグ"
+			},
+			{
+				"name": "Silver Beast Romudogogue",
+				"role": "Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "白銀獣ロムドゴーグ"
+			},
+			{
+				"name": "Kyronos",
+				"role": "Final Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "時獄獣キュロノス"
+			},
+			{
+				"name": "Kyronos Final Forme",
+				"role": "Final Boss",
+				"version": "4",
+				"unofficial": true,
+				"jp": "時元神キュロノス"
+			},
+			{
+				"name": "Borgelg",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "湖の魔獣ボルゲルグ"
+			},
+			{
+				"name": "Rigibalus",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "激昂の巨人レイジバルス"
+			},
+			{
+				"name": "Wheel Killer",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "キラーホイール"
+			},
+			{
+				"name": "Jair",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "狂信者ヤイル"
+			},
+			{
+				"name": "Grevos",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "殺りくのグレボス"
+			},
+			{
+				"name": "Shish Kebab",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "呪われたシシカバブ"
+			},
+			{
+				"name": "Demonsgate",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "デモンズゲイト"
+			},
+			{ "name": "Archfiend Shaka", "role": "Boss", "version": "5" },
+			{
+				"name": "Phantom Of The Great Darkness",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "闇の根源の幻影"
+			},
+			{
+				"name": "Gannon The Younger",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "ギャノン弟"
+			},
+			{
+				"name": "Talisman Guardian",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "タリスマンの守護者"
+			},
+			{
+				"name": "Ojaros",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "魔瘴魂オジャロス"
+			},
+			{
+				"name": "Archfiend Valeria",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "魔王ヴァレリア"
+			},
+			{
+				"name": "Demon Soul Gwinero",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "魔瘴魂グウィネーロ"
+			},
+			{
+				"name": "Soul Sphere",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "巨大魔瘴魂"
+			},
+			{ "name": "Daviyaga The Dark Deity", "role": "Boss", "version": "5" },
+			{
+				"name": "Guardian Of The Earth Shrine",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "土の祠の守護者"
+			},
+			{
+				"name": "Guardian Of The Flower Shrine",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "花の祠の守護者"
+			},
+			{
+				"name": "Guardian Of The Water Shrine",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "水の祠の守護者"
+			},
+			{
+				"name": "Guardian Of The Wind Shrine",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "風の祠の守護者"
+			},
+			{
+				"name": "Yafagil",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "邪神ヤファギル"
+			},
+			{
+				"name": "Pujyu",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "邪神ピュージュ"
+			},
+			{
+				"name": "Vanitatos",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "邪神ヴァニタトス"
+			},
+			{
+				"name": "Zeno Dragon",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "魔瘴魂ゼノドラゴン"
+			},
+			{
+				"name": "Curse Of The Great Darkness",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "根源の呪縛"
+			},
+			{
+				"name": "Galdodon",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "起源獣ガルドドン"
+			},
+			{
+				"name": "Gelzark",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "起源将ジェルザーク"
+			},
+			{
+				"name": "Scorpider",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "起源魔スコルパイド"
+			},
+			{
+				"name": "Delmeze",
+				"role": "Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "起源鎧デルメゼ"
+			},
+			{ "name": "Great Demon King Shaka", "role": "Boss", "version": "5" },
+			{
+				"name": "Jagonuba",
+				"role": "Final Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "異界滅神ジャゴヌバ"
+			},
+			{
+				"name": "Jagonuba Final Forme",
+				"role": "Final Boss",
+				"version": "5",
+				"unofficial": true,
+				"jp": "絶対滅神ジャゴヌバ"
+			},
+			{
+				"name": "Ritual Rater",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "儀礼の評定者"
+			},
+			{
+				"name": "Povadius",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "厄魔ポヴァディウス"
+			},
+			{
+				"name": "Kourin",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "暴走したコウリン"
+			},
+			{
+				"name": "Hungry Hunter",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ハングリーハンター"
+			},
+			{
+				"name": "Heavenly King Slime",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ホーリーキング"
+			},
+			{
+				"name": "Source Of Pollution Hedronuba",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "汚染源へドロヌーバ"
+			},
+			{
+				"name": "Lada Ghat",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "悪神ラダ・ガート"
+			},
+			{
+				"name": "3 Godevil",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "悪神 三闘士"
+			},
+			{
+				"name": "Fake Haku",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ハクオウ"
+			},
+			{
+				"name": "Phantom King Of Calamity",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "災厄の王の幻影"
+			},
+			{
+				"name": "Hot Ruler",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "熱空の支配者"
+			},
+			{
+				"name": "Linache",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "悪神リナーシェ"
+			},
+			{
+				"name": "Helvel",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "呪炎の傀儡"
+			},
+			{
+				"name": "Ashlay",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "勇者アシュレイ"
+			},
+			{
+				"name": "Evil God Ashlay",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "悪神アシュレイ"
+			},
+			{
+				"name": "Evil God's Right Hand",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "悪神の右手"
+			},
+			{
+				"name": "Jia Lumina",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ジア・ルミナ"
+			},
+			{
+				"name": "Stonegelic Golem",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "パワーストーンマン"
+			},
+			{
+				"name": "Leone",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ジア・レオーネ"
+			},
+			{
+				"name": "Jia Rube",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ジア・ルーベ"
+			},
+			{
+				"name": "Jia Saphir",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ジア・サフィル"
+			},
+			{
+				"name": "Magatsukaze",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "邪精霊マガツカゼ"
+			},
+			{
+				"name": "Ranvirisma",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "暁天竜ランビリズマ"
+			},
+			{
+				"name": "Jia Kuruvida",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ジア・クルヴィダ"
+			},
+			{
+				"name": "Psychic Giant",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "念晶巨人"
+			},
+			{
+				"name": "Ancient Waste",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "いにしえの廃棄物"
+			},
+			{
+				"name": "Jia Nebula",
+				"role": "Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ジア・ネブラ"
+			},
+			{
+				"name": "Jia Red Genos",
+				"role": "Final Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ジア・レド・ゲノス"
+			},
+			{
+				"name": "Jia Meld Genos",
+				"role": "Final Boss",
+				"version": "6",
+				"unofficial": true,
+				"jp": "ジア・メルド・ゲノス"
+			},
+			{
+				"name": "Robert The Griever",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "嘆きのロベール"
+			},
+			{
+				"name": "Ilseem",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "なぞの黒騎士"
+			},
+			{
+				"name": "Motley Foozler",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "フーラズーラ"
+			},
+			{
+				"name": "Albino Fluzula",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "アズ・フーラズーラ"
+			},
+			{
+				"name": "Sleepowl",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "眠りのフクロウ"
+			},
+			{
+				"name": "Demowl",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "永眠のフクロウ魔人"
+			},
+			{
+				"name": "Birdcage Guardian",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "鳥籠の番人"
+			},
+			{
+				"name": "Raki",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "ラキ"
+			},
+			{
+				"name": "Mysterious Wolf",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "なぞの魔狼"
+			},
+			{
+				"name": "Cool Horn",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "クールホーン"
+			},
+			{
+				"name": "Jia Garnet",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "ジア・ガルネ"
+			},
+			{
+				"name": "Demon Napir",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "あくむにゅうどう"
+			},
+			{
+				"name": "Menet's Nightmare",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "メネトの悪夢"
+			},
+			{
+				"name": "Angel Doll Rumiria",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "天使人形ルーミリア"
+			},
+			{
+				"name": "Zenus",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "呪われしグランゼニス"
+			},
+			{
+				"name": "Unknogre",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "未知なる襲撃者"
+			},
+			{
+				"name": "Gangabra",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "執行者ガンガブラ"
+			},
+			{
+				"name": "Hatred Dragon",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "怨念の邪竜"
+			},
+			{
+				"name": "Gangabra Final Forme",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "処刑獣ガンガブラ"
+			},
+			{
+				"name": "Yona",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "代行者ヨナ"
+			},
+			{
+				"name": "Rigibalus (Alt)",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "悲嘆のレイジバルス"
+			},
+			{
+				"name": "Jibuajib",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "執行獣ジブアジブ"
+			},
+			{
+				"name": "Ninielsa",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "執行獣ニニエルザ"
+			},
+			{
+				"name": "Lord Of Loss",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "創失を招くもの"
+			},
+			{
+				"name": "Starving Sea Eagle",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "あくじきオオワシ"
+			},
+			{
+				"name": "Kyuron Eater",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "キュロンイーター"
+			},
+			{
+				"name": "Goddess Zenesia",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "女神ゼネシア"
+			},
+			{ "name": "Goreham-Hogg", "role": "Boss", "version": "7" },
+			{ "name": "Hootingham-Gore", "role": "Boss", "version": "7" },
+			{ "name": "Goresby-Purrvis", "role": "Boss", "version": "7" },
+			{
+				"name": "Goddess Zenesia Final Forme",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "創失の女神ゼネシア"
+			},
+			{
+				"name": "Ringjara Demon",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "魔人リンジャ―ラ"
+			},
+			{
+				"name": "Zaji Zadiri",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "執行獣ザジザディリ"
+			},
+			{
+				"name": "Lady Of Creation",
+				"role": "Boss",
+				"version": "7",
+				"unofficial": true,
+				"jp": "創絶を招くもの"
+			}
 		]
 	},
 	{

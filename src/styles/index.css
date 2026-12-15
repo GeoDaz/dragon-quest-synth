@@ -5285,3 +5285,13 @@ a.talent-recipe-link:focus-visible {
 .reserve-search .clear-input {
 	right: 0.25em;
 }
+
+.boss-item {
+	width: calc(var(--dl-img-size) + 0.5rem);
+	padding: 0 0.25rem;
+}
+
+.boss-name {
+	overflow-wrap: anywhere;
+	text-wrap: balance;
+}
