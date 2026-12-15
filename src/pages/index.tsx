@@ -13,7 +13,7 @@ import { ImagesContext } from '@/context/images';
 import { Game } from '@/types/Game';
 import { Families } from '@/types/Monster';
 import { StringObject } from '@/types/Ui';
-import { games } from '@/functions/games';
+import { games, listedGames } from '@/functions/games';
 import { pickImages } from '@/functions/images';
 import useTranslate from '@/hooks/useTranslate';
 import { DISCORD_URL, SITE_URL } from '@/consts/env';
@@ -130,11 +130,8 @@ const PageHome: React.FC<Props> = ({
 									{formatSeries(seriesTitle)}
 								</h3>
 								<div className="row">
-									{Object.values(games)
-										.filter(
-											game =>
-												game.available && game.series == series
-										)
+									{listedGames()
+										.filter(game => game.series == series)
 										.reverse()
 										.map((game: Game) => (
 											<div
@@ -376,9 +373,7 @@ const PageHome: React.FC<Props> = ({
 };
 
 export const getStaticProps: GetStaticProps = async () => {
-	const available = Object.values(games).filter(
-		game => game.available && game.key != 'Custom'
-	);
+	const available = listedGames();
 	const stats: Stats = { games: available.length, monsters: 0, recipes: 0 };
 	available.forEach(game => {
 		const families: Families = require(`../json/${game.key}.json`);

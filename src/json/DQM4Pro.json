@@ -1,0 +1,5305 @@
+{
+	"Slime": {
+		"G": [
+			{
+				"name": "Slime",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": []
+			},
+			{
+				"name": "Goonache Goodie",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Shell Slime", "Fromage Fray"]]
+			},
+			{
+				"name": "Slime Stack",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Beast Family", "Rank G"]]
+			},
+			{
+				"name": "Shell Slime",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Scallop Slime", "Mad Mollusk"]]
+			},
+			{
+				"name": "Buddy Slime",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Nature Family", "Rank G"]]
+			},
+			{
+				"name": "Bad Egg",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Dragon Family", "Rank G"]]
+			},
+			{
+				"name": "Scallop Slime",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Material Family", "Rank G"]]
+			},
+			{
+				"name": "Wing Slime",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Healslime", "Bludgerigar"]]
+			},
+			{
+				"name": "Bubble Slime",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Undead Family", "Rank G"]]
+			},
+			{
+				"name": "Healslime",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Demon Family", "Rank G"]]
+			},
+			{
+				"name": "Fright Bulb",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Buddy Slime", "Woebergine"]]
+			},
+			{
+				"name": "Slimeshroom",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Undead Family", "Rank G"]]
+			},
+			{
+				"name": "Triple Splatty",
+				"rank": "G",
+				"family": "Slime",
+				"synthesis": []
+			}
+		],
+		"F": [
+			{
+				"name": "Marislime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [["Scallop Slime", "Toady"]]
+			},
+			{
+				"name": "Feral Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [["Fright Bulb", "Dragonthorn"]]
+			},
+			{
+				"name": "Snowmangler",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Undead Family", "Rank F"]]
+			},
+			{
+				"name": "Snail Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Material Family", "Rank F"],
+					["Shell Slime", "Drohl Drone"]
+				]
+			},
+			{
+				"name": "Slime Knight",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Demon Family", "Rank F"],
+					["Slime Stack", "Gloomy Grublin"]
+				]
+			},
+			{
+				"name": "She-Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [["Slime", "Firespirit"]]
+			},
+			{
+				"name": "Onion Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Nature Family", "Rank F"],
+					["Buddy Slime", "Nature Family"]
+				]
+			},
+			{
+				"name": "Drake Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [
+					["Wing Slime", "Small Fry"],
+					["Slime", "Dragon Family"],
+					["Slime Family", "Dragon Family", "Rank F"]
+				]
+			},
+			{
+				"name": "Coconut Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [["Buddy Slime", "Piña Marauder"]]
+			},
+			{
+				"name": "Mottle Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Beast Family", "Rank F"],
+					["Slime", "Beast Family"]
+				]
+			},
+			{
+				"name": "Box Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [["Bubble Slime", "She-Slime"]]
+			},
+			{
+				"name": "Molten Slime",
+				"rank": "F",
+				"family": "Slime",
+				"synthesis": [
+					["Bubble Slime", "Firespirit"],
+					["Bubble Slime", "Dragon Family"]
+				]
+			}
+		],
+		"E": [
+			{
+				"name": "Angel Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [
+					["Healslime", "Mitey Oak"],
+					["Marislime", "Nature Family"]
+				]
+			},
+			{
+				"name": "Slime Balls",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [["Slime Stack", "Boppin' Badger"]]
+			},
+			{
+				"name": "Sugarstar Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [["Drake Slime", "Scarfish"]]
+			},
+			{
+				"name": "Man O' War",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Undead Family", "Rank E"],
+					["Healslime", "See Urchin"]
+				]
+			},
+			{
+				"name": "Rubble Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Dragon Family", "Rank E"],
+					["Onion Slime", "Muddy Hand"]
+				]
+			},
+			{
+				"name": "Spiny Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Material Family", "Rank E"],
+					["Box Slime", "Cactiball"]
+				]
+			},
+			{
+				"name": "Slick Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [["Bubble Slime", "Molten Slime"]]
+			},
+			{
+				"name": "Dark Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Demon Family", "Rank E"],
+					["Drake Slime", "Succubat"]
+				]
+			},
+			{
+				"name": "Bite Bulb",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Nature Family", "Rank E"],
+					["Fright Bulb", "Leafy Larrikin"]
+				]
+			},
+			{
+				"name": "Metal Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": []
+			},
+			{
+				"name": "Behemoth Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Beast Family", "Rank E"],
+					["Slime", "Jargon"],
+					["Slime", "Slime", "Plus 3"]
+				]
+			},
+			{
+				"name": "Family Knight",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": []
+			},
+			{
+				"name": "King Guzzle Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": []
+			},
+			{
+				"name": "Sprite Bulb",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [["Fright Bulb", "Luminous Lampling"]]
+			},
+			{
+				"name": "Mouldy Slime",
+				"rank": "E",
+				"family": "Slime",
+				"synthesis": [
+					["Slimeshroom", "Muddy Hand"],
+					["Slime Family", "Undead Family", "Rank E"]
+				]
+			}
+		],
+		"D": [
+			{
+				"name": "King Slime",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["Behemoth Slime", "Gold Golem"],
+					["Behemoth Slime", "Behemoth Slime"],
+					["V. Great Drackyma", "Behemoth Slime"]
+				]
+			},
+			{
+				"name": "Wild Slime",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [["Feral Slime", "Jailcat"]]
+			},
+			{
+				"name": "Dragon Slime",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Dragon Family", "Rank D"],
+					["Drake Slime", "Grinferno"]
+				]
+			},
+			{
+				"name": "Cyber Slime",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Material Family", "Rank D"],
+					["Rubble Slime", "Clockwork Cuckoo"]
+				]
+			},
+			{
+				"name": "Bunny Slime",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Beast Family", "Rank D"],
+					["Buddy Slime", "Spiked Hare"]
+				]
+			},
+			{
+				"name": "Scuttle Slime",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Nature Family", "Rank D"],
+					["Snail Slime", "Hell Niño"]
+				]
+			},
+			{
+				"name": "Slimecicle",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [["Snail Slime", "Freezing Fog"]]
+			},
+			{
+				"name": "Jolly Slime",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Undead Family", "Rank D"],
+					["Dark Slime", "Jinkster"],
+					["Rubble Slime", "Demon Family"]
+				]
+			},
+			{
+				"name": "Metal Slime Knight",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Demon Family", "Rank D"],
+					["Slime Knight", "Metal Slime"]
+				]
+			},
+			{
+				"name": "Beshemoth Slime",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["She-Slime", "Behemoth Slime"],
+					["She-Slime", "She-Slime", "Plus 5"]
+				]
+			},
+			{
+				"name": "Cococoa Blobelisk",
+				"rank": "D",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Stack", "Chocolate Whisp"],
+					["Slime Family", "Material Family", "Rank D"]
+				]
+			}
+		],
+		"C": [
+			{
+				"name": "Pasty Pastry",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Goonache Goodie", "Shivery Shrubbery"],
+					["Goonache Goodie", "Slimecicle"]
+				]
+			},
+			{
+				"name": "Jester Slime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Material Family", "Rank C"],
+					["Dark Slime", "Funky Chicken"]
+				]
+			},
+			{
+				"name": "Flutter Slime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Dragon Family", "Rank C"],
+					["Wing Slime", "Zaptile"],
+					["Wing Slime", "Bag O' Tricks"]
+				]
+			},
+			{
+				"name": "Dark King Slime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Demon Family", "Rank C"],
+					["Dark Slime", "King Slime"]
+				]
+			},
+			{
+				"name": "Fancy Slime Balls",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [["Slime Balls", "Funky Chicken"]]
+			},
+			{
+				"name": "Liquid Metal Slime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [["Metal Slime", "Metal Slime"]]
+			},
+			{
+				"name": "King Bubble Slime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Undead Family", "Rank C"],
+					["Bubble Slime", "King Slime"]
+				]
+			},
+			{
+				"name": "Mottle King Slime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [["Mottle Slime", "King Slime"]]
+			},
+			{
+				"name": "Mottle She-Slime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Beast Family", "Rank C"],
+					["Mottle Slime", "Beshemoth Slime"]
+				]
+			},
+			{
+				"name": "Cureslime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Nature Family", "Rank C"],
+					["Man O' War", "Ewwnicorn"]
+				]
+			},
+			{
+				"name": "Shadow Slime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [
+					["Slime", "Hypothermion"],
+					["Slime Family", "Dragon Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Crème Caraslime",
+				"rank": "C",
+				"family": "Slime",
+				"synthesis": [["King Slime", "Pasty Pastry"]]
+			}
+		],
+		"B": [
+			{
+				"name": "King Jester Slime",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Undead Family", "Rank B"],
+					["Dark King Slime", "Jester Slime"]
+				]
+			},
+			{
+				"name": "Diamond Slime",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [
+					["Metal King Slime", "Goodybag"],
+					["Metal King Slime", "Scallop Slime"]
+				]
+			},
+			{
+				"name": "Cosmic Candislime",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [["Sugarstar Slime", "Admirer"]]
+			},
+			{
+				"name": "Shogum",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Dragon Family", "Rank B"],
+					["Metal Slime Knight", "Fright Knight"]
+				]
+			},
+			{
+				"name": "King Cureslime",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Beast Family", "Rank B"],
+					["Cureslime", "King Slime"]
+				]
+			},
+			{
+				"name": "King Slick Slime",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Material Family", "Rank B"],
+					["King Bubble Slime", "Slick Slime"]
+				]
+			},
+			{
+				"name": "Slime Snack",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [
+					["Slime Family", "Nature Family", "Rank B"],
+					["Slime Stack", "Pasty Pastry"]
+				]
+			},
+			{
+				"name": "Goomulonimbus",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [["Slime Family", "Demon Family", "Rank B"]]
+			},
+			{
+				"name": "Metal King Slime",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [["Liquid Metal Slime", "Liquid Metal Slime"]]
+			},
+			{
+				"name": "Queen Slime",
+				"rank": "B",
+				"family": "Slime",
+				"synthesis": [["King Cureslime", "Angel Slime"]]
+			}
+		],
+		"A": [
+			{
+				"name": "Gem Slime",
+				"rank": "A",
+				"family": "Slime",
+				"synthesis": [["Metal King Slime", "Balhib"]]
+			},
+			{
+				"name": "Slionheart",
+				"rank": "A",
+				"family": "Slime",
+				"synthesis": [
+					["Shogum", "Great Keeper"],
+					["Shogum", "Superior Slime"]
+				]
+			},
+			{
+				"name": "Emperor Slime",
+				"rank": "A",
+				"family": "Slime",
+				"synthesis": [["Diamond Slime", "King Jester Slime"]]
+			},
+			{
+				"name": "Superior Slime",
+				"rank": "A",
+				"family": "Slime",
+				"synthesis": [["Wild Slime", "Great Dragon"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Grandpa Slime",
+				"rank": "S",
+				"family": "Slime",
+				"synthesis": [["Gem Slime", "Emperor Slime"]]
+			}
+		]
+	},
+	"Dragon": {
+		"G": [
+			{
+				"name": "Nardragon",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Dragon Family", "Material Family", "Rank G"]]
+			},
+			{
+				"name": "Dragonthorn",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Pteranodon", "Burr Baby"]]
+			},
+			{
+				"name": "Komodo",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Dragon Family", "Beast Family", "Rank G"]]
+			},
+			{
+				"name": "Crested Viper",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Dragon Family", "Undead Family", "Rank G"]]
+			},
+			{
+				"name": "Small Fry",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Dragon Family", "Slime Family", "Rank G"]]
+			},
+			{
+				"name": "Vegandragora",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Dragon Family", "Nature Family", "Rank G"]]
+			},
+			{
+				"name": "Icy Dragling",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Small Fry", "Healslime"]]
+			},
+			{
+				"name": "Damselfly",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Vegandragora", "Wing Slime"]]
+			},
+			{
+				"name": "Pteranodon",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Dragon Family", "Demon Family", "Rank G"]]
+			},
+			{
+				"name": "Killer Gila",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Komodo", "Bubble Slime"]]
+			},
+			{
+				"name": "Airbagon",
+				"rank": "G",
+				"family": "Dragon",
+				"synthesis": [["Killer Gila", "Toady"]]
+			}
+		],
+		"F": [
+			{
+				"name": "Armoured Wartoise",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [["Dragon Family", "Material Family", "Rank F"]]
+			},
+			{
+				"name": "Flython",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Demon Family", "Rank F"],
+					["Crested Viper", "Gremlin"]
+				]
+			},
+			{
+				"name": "Seasaur",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [["Dragon Family", "Nature Family", "Rank F"]]
+			},
+			{
+				"name": "Croc-A-Bugle-Doo",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [["Vegandragora", "Bongo Drongo"]]
+			},
+			{
+				"name": "Ethereal Serpent",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [["Flython", "Cumaulus"]]
+			},
+			{
+				"name": "Raptile",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Slime Family", "Rank F"],
+					["Damselfly", "Skipper"],
+					["Small Fry", "Nature Family"]
+				]
+			},
+			{
+				"name": "Drag Racer",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Beast Family", "Rank F"],
+					["Nardragon", "Antguzzler"]
+				]
+			},
+			{
+				"name": "Jargon",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [
+					["Komodo", "Gasbagon"],
+					["Komodo", "Material Family"]
+				]
+			},
+			{
+				"name": "Cauldragon",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Undead Family", "Rank F"],
+					["Killer Gila", "Undead Family"]
+				]
+			},
+			{
+				"name": "Gasbagon",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [
+					["Killer Gila", "Swarmtroop (Alt)"],
+					["Vegandragora", "Slime Family"]
+				]
+			},
+			{
+				"name": "Briny Bronco",
+				"rank": "F",
+				"family": "Dragon",
+				"synthesis": [
+					["Small Fry", "Toady"],
+					["Dragon Family", "Nature Family", "Rank F"]
+				]
+			}
+		],
+		"E": [
+			{
+				"name": "Chillanodon",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [["Pteranodon", "Snowmangler"]]
+			},
+			{
+				"name": "Wyrtle",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Nature Family", "Rank E"],
+					["Armoured Wartoise", "Suckling Ocker"]
+				]
+			},
+			{
+				"name": "Drakularge",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [["Jargon", "Goodybag"]]
+			},
+			{
+				"name": "Stabosaur",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Material Family", "Rank E"],
+					["Nardragon", "Erazor Blade"]
+				]
+			},
+			{
+				"name": "Tortoceratops",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Beast Family", "Rank E"],
+					["Armoured Wartoise", "Drag Racer"]
+				]
+			},
+			{
+				"name": "Green Dragon",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [
+					["Small Fry", "Ursa Major"],
+					["Small Fry", "Small Fry", "Plus 5"]
+				]
+			},
+			{
+				"name": "Drag-Goof",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Undead Family", "Rank E"],
+					["Seasaur", "Guaardvark"],
+					["Croc-A-Bugle-Doo", "Undead Family"]
+				]
+			},
+			{
+				"name": "Sizzard",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Slime Family", "Rank E"],
+					["Small Fry", "Marislime"]
+				]
+			},
+			{
+				"name": "Mandrake Major",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Demon Family", "Rank E"],
+					["Raptile", "Warhog"]
+				]
+			},
+			{
+				"name": "Smirking Serpent",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": []
+			},
+			{
+				"name": "Lumbering Lizard",
+				"rank": "E",
+				"family": "Dragon",
+				"synthesis": [
+					["Drag Racer", "Dragonthorn"],
+					["Dragon Family", "Nature Family", "Rank E"]
+				]
+			}
+		],
+		"D": [
+			{
+				"name": "Axesaurus",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Beast Family", "Rank D"],
+					["Stabosaur", "Brownie"]
+				]
+			},
+			{
+				"name": "Drygon (Alt)",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Undead Family", "Rank D"],
+					["Vegandragora", "Dark Sabrecub"]
+				]
+			},
+			{
+				"name": "Thaumatosaurus",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [["Seasaur", "Spinchilla"]]
+			},
+			{
+				"name": "Boreal Serpent",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [["Ethereal Serpent", "Chillanodon"]]
+			},
+			{
+				"name": "Tundragster",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [["Drag Racer", "Shivery Shrubbery"]]
+			},
+			{
+				"name": "Dragon Rider",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Demon Family", "Rank D"],
+					["Sizzard", "Midnight Horknight"],
+					["Family Knight", "Icy Dragling"]
+				]
+			},
+			{
+				"name": "Noble Gasbagon",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Slime Family", "Rank D"],
+					["Gasbagon", "Ham Shamwitch"]
+				]
+			},
+			{
+				"name": "Abyss Diver",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Nature Family", "Rank D"],
+					["Seasaur", "Rottenweiler"]
+				]
+			},
+			{
+				"name": "Metal Dragon",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Material Family", "Rank D"],
+					["Green Dragon", "Metal Slime"]
+				]
+			},
+			{
+				"name": "Spitzfire",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [["Ethereal Serpent", "Sea Dog"]]
+			},
+			{
+				"name": "Saltwater Stallion",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [
+					["Briny Bronco", "Octopot"],
+					["Dragon Family", "Slime Family", "Rank D"]
+				]
+			},
+			{
+				"name": "Wyvern",
+				"rank": "D",
+				"family": "Dragon",
+				"synthesis": [
+					["Pteranodon", "Drakularge"],
+					["Dragon Family", "Beast Family", "Rank D"]
+				]
+			}
+		],
+		"C": [
+			{
+				"name": "Great Argon Lizard",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Slime Family", "Rank C"],
+					["Axesaurus", "Greater Dracky"],
+					["Axesaurus", "Boss Troll"]
+				]
+			},
+			{
+				"name": "Wyrtoise",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [["Wyrtle", "Overtoad"]]
+			},
+			{
+				"name": "Liege Lizard",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Demon Family", "Rank C"],
+					["Mandrake Major", "Kriller Killer"]
+				]
+			},
+			{
+				"name": "Flapdragon",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Undead Family", "Rank C"],
+					["Flython", "Gryphon"]
+				]
+			},
+			{
+				"name": "Cactolotl",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Nature Family", "Rank C"],
+					["Drakularge", "Tumbledweeb"]
+				]
+			},
+			{
+				"name": "Crowgre",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [["Liege Lizard", "Gryphon"]]
+			},
+			{
+				"name": "Tyrannoceratops",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [["Tortoceratops", "Magmalice"]]
+			},
+			{
+				"name": "Drag-goon",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Beast Family", "Rank C"],
+					["Drag-Goof", "Rotten Apple"]
+				]
+			},
+			{
+				"name": "Bobonga",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Material Family", "Rank C"],
+					["Jargon", "Jolly Slime"]
+				]
+			},
+			{
+				"name": "Professaurus",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [["Drag-Goof", "Wight Prince"]]
+			},
+			{
+				"name": "Heligator",
+				"rank": "C",
+				"family": "Dragon",
+				"synthesis": [
+					["Croc-A-Bugle-Doo", "Tuskateer"],
+					["Dragon Family", "Nature Family", "Rank C"]
+				]
+			}
+		],
+		"B": [
+			{
+				"name": "Chihuawyrm",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Beast Family", "Rank B"],
+					["Spitzfire", "Bongo Fandango"]
+				]
+			},
+			{
+				"name": "Riptide",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Nature Family", "Rank B"],
+					["See Slug", "Nail Blighter"]
+				]
+			},
+			{
+				"name": "Drakulard",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Slime Family", "Rank B"],
+					["Drakularge", "Jowler"]
+				]
+			},
+			{
+				"name": "Great Dragon",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Great Argon Lizard", "Hyperanemon"],
+					["Liege Lizard", "Gangleclaw"]
+				]
+			},
+			{
+				"name": "Mandrake Marshal",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Demon Family", "Rank B"],
+					["Mandrake Major", "Notso Macho"]
+				]
+			},
+			{
+				"name": "Dread Dragooner",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Undead Family", "Rank B"],
+					["Dragon Rider", "Corpse Corporal"]
+				]
+			},
+			{
+				"name": "Hacksaurus",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Dragon Family", "Material Family", "Rank B"],
+					["Axesaurus", "Exterminape"]
+				]
+			},
+			{
+				"name": "Black Dragon",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Great Argon Lizard", "Bone Baron"],
+					["Liege Lizard", "Ne'er-Do-Well"]
+				]
+			},
+			{
+				"name": "Orochi",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [["Wyrtoise", "Infanticore"]]
+			},
+			{
+				"name": "Avarith",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [["Chihuawyrm", "Hooper Trooper"]]
+			},
+			{
+				"name": "Iron Tortoise",
+				"rank": "B",
+				"family": "Dragon",
+				"synthesis": [
+					["Armoured Wartoise", "Armoured Scorpion"],
+					["Dragon Family", "Material Family", "Rank B"]
+				]
+			}
+		],
+		"A": [
+			{
+				"name": "Rashaverak",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Drakulard", "Hellspawn"]]
+			},
+			{
+				"name": "Elysian Dragling",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Icy Dragling", "Phoenix"]]
+			},
+			{
+				"name": "King Hydra",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Orochi", "Tentacular"]]
+			},
+			{
+				"name": "Indignus",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Gize The Red", "Dread Dragooner"]]
+			},
+			{
+				"name": "Dread Dragon",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Green Dragon", "Golem"]]
+			},
+			{
+				"name": "Alizarin",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Cactolotl", "Fouler Jowler"]]
+			},
+			{
+				"name": "Alabast Dragon",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Great Dragon", "Emperor Slime"]]
+			},
+			{
+				"name": "Gize The Red",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Hyperanemon", "Mandrake Marshal"]]
+			},
+			{
+				"name": "Mechan-O'-Wyrm",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Metal Dragon", "Balhib"]]
+			},
+			{
+				"name": "Dragonlord",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [
+					["Cosmic Chimaera", "Knight Abhorrent"],
+					["Demon-At-Arms", "Great Dragon"]
+				]
+			},
+			{
+				"name": "Royal Reptile",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Liege Lizard", "Great Dragon"]]
+			},
+			{
+				"name": "Clawvus",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Crowgre", "Gangleclaw"]]
+			},
+			{
+				"name": "Infernal Serpent",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Boreal Serpent", "Tantamount"]]
+			},
+			{
+				"name": "Silver Serpent",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Flapdragon", "Metal Scorpion"]]
+			},
+			{
+				"name": "Serpent Of The Scales",
+				"rank": "A",
+				"family": "Dragon",
+				"synthesis": [["Green Dragon", "Goomulonimbus"]]
+			}
+		],
+		"S": [
+			{
+				"name": "King Korol",
+				"rank": "S",
+				"family": "Dragon",
+				"synthesis": [["Hargon", "Rashaverak"]]
+			},
+			{
+				"name": "Greygnarl",
+				"rank": "S",
+				"family": "Dragon",
+				"synthesis": [["Alabast Dragon", "Slionheart"]]
+			},
+			{
+				"name": "Wyrmhole Dragon",
+				"rank": "S",
+				"family": "Dragon",
+				"synthesis": [["Barbarus", "Fuzzy"]]
+			},
+			{
+				"name": "Barbarus",
+				"rank": "S",
+				"family": "Dragon",
+				"synthesis": [["Greygnarl", "Equinox"]]
+			},
+			{
+				"name": "True Dragonlord",
+				"rank": "S",
+				"family": "Dragon",
+				"synthesis": [["Dragonlord", "Dread Dragon"]]
+			},
+			{
+				"name": "Abyssal Dragon",
+				"rank": "S",
+				"family": "Dragon",
+				"synthesis": [["Wyrmhole Dragon", "Barbarus"]]
+			}
+		],
+		"X": [
+			{
+				"name": "Lord Of The Dragovians",
+				"rank": "X",
+				"family": "Dragon",
+				"synthesis": [
+					["True Dragonlord", "Alabast Dragon", "Rhapthorne II", "The Almighty"]
+				]
+			},
+			{
+				"name": "Xenlon",
+				"rank": "X",
+				"family": "Dragon",
+				"synthesis": [
+					["Lord Of The Dragovians", "Greygnarl", "Phoenix", "Boreal Serpent"]
+				]
+			}
+		]
+	},
+	"Beast": {
+		"G": [
+			{
+				"name": "Antguzzler",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Fat Rat", "Toady"]]
+			},
+			{
+				"name": "Mischievous Mole",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Material Family", "Rank G"]]
+			},
+			{
+				"name": "Bunicorn",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Fat Rat", "Nardragon"]]
+			},
+			{
+				"name": "Hammerhood",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Mischievous Mole", "Stump Chump"]]
+			},
+			{
+				"name": "Fat Rat",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Undead Family", "Rank G"]]
+			},
+			{
+				"name": "Funky Ferret",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Dragon Family", "Rank G"]]
+			},
+			{
+				"name": "Candy Cat",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Great Sabrecub", "Teeny Sanguini"]]
+			},
+			{
+				"name": "Sham Hatwitch",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Candy Cat", "Ghost"]]
+			},
+			{
+				"name": "Feralball",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Nature Family", "Rank G"]]
+			},
+			{
+				"name": "Great Sabrecub",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Slime Family", "Rank G"]]
+			},
+			{
+				"name": "Gloomy Grublin",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Demon Family", "Rank G"]]
+			},
+			{
+				"name": "Platypunk",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Feralball", "Bludgerigar"]]
+			},
+			{
+				"name": "Platypup",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Platypunk", "Putrefido"]]
+			},
+			{
+				"name": "Pan Piper",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Demon Family", "Rank G"]]
+			},
+			{
+				"name": "Mouseflap",
+				"rank": "G",
+				"family": "Beast",
+				"synthesis": [["Fat Rat", "Wing Slime"]]
+			}
+		],
+		"F": [
+			{
+				"name": "Dread Squirrel",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Nature Family", "Rank F"],
+					["Funky Ferret", "Nature Family"]
+				]
+			},
+			{
+				"name": "Powie Yowie",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Teeny Sanguini", "Snowmangler"],
+					["Platypunk", "Demon Family"]
+				]
+			},
+			{
+				"name": "Orc",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Sham Hatwitch", "Cruelcumber"],
+					["Sham Hatwitch", "Demon Family"]
+				]
+			},
+			{
+				"name": "Vampire Cat",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Dragon Family", "Rank F"],
+					["Candy Cat", "Dragon Family"]
+				]
+			},
+			{
+				"name": "Ruff Ruffian",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Material Family", "Rank F"],
+					["Mischievous Mole", "Putrefido"]
+				]
+			},
+			{
+				"name": "Guaardvark",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Undead Family", "Rank F"],
+					["Funky Ferret", "Stark Raven"],
+					["Skeleton", "Beast Family"]
+				]
+			},
+			{
+				"name": "Warhog",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [["Gloomy Grublin", "Foo Dog"]]
+			},
+			{
+				"name": "Tongue Fu Fighter",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [["Antguzzler", "Lips"]]
+			},
+			{
+				"name": "Weartiger",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [["Great Sabrecub", "Mummy Boy"]]
+			},
+			{
+				"name": "Robber Rabbit",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Demon Family", "Rank F"],
+					["Bunicorn", "Mischievous Mole"],
+					["Bunicorn", "Demon Family"]
+				]
+			},
+			{
+				"name": "Boppin' Badger",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Slime Family", "Rank F"],
+					["Feralball", "Fright Bulb"]
+				]
+			},
+			{
+				"name": "Napir",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [["Tongue Fu Fighter", "Will-O'-The-Whips"]]
+			},
+			{
+				"name": "Fizzy Fuzzball",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": []
+			},
+			{
+				"name": "Sunset Sultan",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [["Vampire Cat", "Spitnik"]]
+			},
+			{
+				"name": "Hawk Man",
+				"rank": "F",
+				"family": "Beast",
+				"synthesis": [
+					["Stark Raven", "Beast Family"],
+					["Beast Family", "Demon Family", "Rank F"]
+				]
+			}
+		],
+		"E": [
+			{
+				"name": "Spiked Hare",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [["Bunicorn", "Little Devil"]]
+			},
+			{
+				"name": "Grublin",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [["Gloomy Grublin", "Feral Slime"]]
+			},
+			{
+				"name": "Jumping Jackal",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Material Family", "Rank E"],
+					["Weartiger", "Erazor Blade"]
+				]
+			},
+			{
+				"name": "Ursa Major",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Nature Family", "Rank E"],
+					["Weartiger", "Bullfinch"],
+					["Fizzy Fuzzball", "Dessert Demon"]
+				]
+			},
+			{
+				"name": "Dark Sabrecub",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Undead Family", "Rank E"],
+					["Great Sabrecub", "Shadow"]
+				]
+			},
+			{
+				"name": "Splatypunk",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Dragon Family", "Rank E"],
+					["Platypunk", "Guaardvark"]
+				]
+			},
+			{
+				"name": "Ham Shamwitch",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [["Sham Hatwitch", "Drake Slime"]]
+			},
+			{
+				"name": "Meowgician",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Demon Family", "Rank E"],
+					["Vampire Cat", "Lump Wizard"]
+				]
+			},
+			{
+				"name": "Cross Eye",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [
+					["Powie Yowie", "Winky"],
+					["See Urchin", "Beast Family"]
+				]
+			},
+			{
+				"name": "Brownie",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [["Hammerhood", "Splatypunk"]]
+			},
+			{
+				"name": "Jailcat",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Slime Family", "Rank E"],
+					["Candy Cat", "Cannonbrawler"]
+				]
+			},
+			{
+				"name": "Rotten Cotton",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [["Feralball", "Powie Yowie"]]
+			},
+			{
+				"name": "Ratatattack",
+				"rank": "E",
+				"family": "Beast",
+				"synthesis": [["Mouseflap", "Guaardvark"]]
+			}
+		],
+		"D": [
+			{
+				"name": "Ripped Rabbit",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [["Robber Rabbit", "Wild Slime"]]
+			},
+			{
+				"name": "Missing Lynx",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [["Great Sabrecat", "Garuda"]]
+			},
+			{
+				"name": "Gargoyle",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Demon Family", "Rank D"],
+					["Grublin", "Quack Up"]
+				]
+			},
+			{
+				"name": "Flatulent Ferret",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Undead Family", "Rank D"],
+					["Funky Ferret", "Fromage Fey"]
+				]
+			},
+			{
+				"name": "Great Sabrecat",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Nature Family", "Rank D"],
+					["Great Sabrecub", "Nail Blighter"]
+				]
+			},
+			{
+				"name": "Thwarthog",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Material Family", "Rank D"],
+					["Warhog", "Mandrake Major"]
+				]
+			},
+			{
+				"name": "Revaulting Horse",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [["Jumping Jackal", "Tortoceratops"]]
+			},
+			{
+				"name": "Sea Dog",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [["Ruff Ruffian", "Wooper Trooper"]]
+			},
+			{
+				"name": "Panda Pilgrim",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [["Ursa Major", "Bamboo Badboy"]]
+			},
+			{
+				"name": "Screwy Squirrel",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Slime Family", "Rank D"],
+					["Dread Squirrel", "Ticking Timeburrm"]
+				]
+			},
+			{
+				"name": "Ewwnicorn",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Spiked Hare", "Icy Dragling"],
+					["Angel Slime", "Beast Family"]
+				]
+			},
+			{
+				"name": "Night Emperor",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Dragon Family", "Rank D"],
+					["Vampire Cat", "Dark Slime"]
+				]
+			},
+			{
+				"name": "Giruffian",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Nature Family", "Rank D"]]
+			},
+			{
+				"name": "Sweaty Yeti",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Powie Yowie", "Parched Peckerel"],
+					["Beast Family", "Undead Family", "Rank D"]
+				]
+			},
+			{
+				"name": "Calypso King",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Material Family", "Rank D"]]
+			},
+			{
+				"name": "Cheater Cheetah",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Weartiger", "Ursa Major"],
+					["Beast Family", "Slime Family", "Rank D"]
+				]
+			},
+			{
+				"name": "Rhinoceraxe",
+				"rank": "D",
+				"family": "Beast",
+				"synthesis": [
+					["Ursa Major", "Material Family"],
+					["Ursa Major", "Axesaurus"]
+				]
+			}
+		],
+		"C": [
+			{
+				"name": "Hellion",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Infanticore", "Skeleton Swordsman"]]
+			},
+			{
+				"name": "Orc King",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Slime Family", "Rank C"],
+					["Orc", "Spinchilla"]
+				]
+			},
+			{
+				"name": "Hammerhood Honcho",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Hammerhood", "Greater Platypunk"]]
+			},
+			{
+				"name": "Exterminape",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Ursa Major", "Silvapithecus"]]
+			},
+			{
+				"name": "Maniacal Mole",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Mischievous Mole", "Stainless Scrapper"]]
+			},
+			{
+				"name": "Platygoth",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Splatypunk", "Scummy Mummy"]]
+			},
+			{
+				"name": "Lint Varmint",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Rotten Cotton", "Night Mayor"]]
+			},
+			{
+				"name": "Hippoblockomus",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Material Family", "Rank C"],
+					["Night Emperor", "Escudogre"]
+				]
+			},
+			{
+				"name": "Notso Macho",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Demon Family", "Rank C"],
+					["Panda Pilgrim", "Drakularge"],
+					["Sea Dog", "Juggular"]
+				]
+			},
+			{
+				"name": "Greater Platypunk",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Platypunk", "King Slime"]]
+			},
+			{
+				"name": "Jowler",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Nature Family", "Rank C"]]
+			},
+			{
+				"name": "Luneyetic",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Undead Family", "Rank C"],
+					["Cross Eye", "Moai Minstrel"]
+				]
+			},
+			{
+				"name": "Infanticore",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Dragon Family", "Rank C"],
+					["Missing Lynx", "Chimaera"]
+				]
+			},
+			{
+				"name": "Hyperboarean",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Orc King", "Warhog"]]
+			},
+			{
+				"name": "Dark Hare",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [
+					["Spiked Hare", "Hypothermion"],
+					["Beast Family", "Slime Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Gnumesis",
+				"rank": "C",
+				"family": "Beast",
+				"synthesis": [["Beast Family", "Undead Family", "Rank C"]]
+			}
+		],
+		"B": [
+			{
+				"name": "Draguar",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Demon Family", "Rank B"],
+					["Missing Lynx", "Liege Lizard"]
+				]
+			},
+			{
+				"name": "Slon The Rook",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [["Thwarthog", "Drag-goon"]]
+			},
+			{
+				"name": "Dark Sabrecat",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Undead Family", "Rank B"],
+					["Great Sabrecat", "Ashen Ashashin"]
+				]
+			},
+			{
+				"name": "Kon The Knight",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [["Revaulting Horse", "Orobas"]]
+			},
+			{
+				"name": "Don Mole",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Maniacal Mole", "Greater Platypunk"],
+					["Maniacal Mole", "Hammerhood Honcho"]
+				]
+			},
+			{
+				"name": "Eyevory Tusk-Tusk",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Nature Family", "Rank B"],
+					["Napir", "Moosifer"]
+				]
+			},
+			{
+				"name": "Buffalogre",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Material Family", "Rank B"],
+					["Exterminape", "Fowl Beast"],
+					["Fowl Beast", "Crowgre"]
+				]
+			},
+			{
+				"name": "Rebjørn",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [["Bjorn", "Bad Egg"]]
+			},
+			{
+				"name": "Mohawker",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Slime Family", "Rank B"],
+					["Hippoblockomus", "Wild Slime"],
+					["Orc King", "Wild Slime"]
+				]
+			},
+			{
+				"name": "Tantamount",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Beast Family", "Dragon Family", "Rank B"],
+					["Ewwnicorn", "Flamethrower"],
+					["Ewwnicorn", "Rantingen Raven"]
+				]
+			},
+			{
+				"name": "Mogus",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Meowgician", "Shadow Slime"],
+					["Beast Family", "Slime Family", "Rank B"]
+				]
+			},
+			{
+				"name": "Ursa Mega",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [
+					["Ursa Major", "Sintaur"],
+					["Beast Family", "Undead Family", "Rank B"]
+				]
+			},
+			{
+				"name": "Tigergram",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [],
+				"egg": "Gold"
+			},
+			{
+				"name": "Abominable Showman",
+				"rank": "B",
+				"family": "Beast",
+				"synthesis": [["Sweaty Yeti", "Powie Yowie", "Fightgeist", "Frolicker"]]
+			}
+		],
+		"A": [
+			{
+				"name": "Fouler Jowler",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Jowler", "King Slick Slime"]]
+			},
+			{
+				"name": "Purrgatroyd",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Ronin Raccoon", "Robbin' 'Ood"]]
+			},
+			{
+				"name": "Marquis De Léon",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Hellion", "Fouler Jowler"]]
+			},
+			{
+				"name": "Equinox",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Tantamount", "Black Dragon"]]
+			},
+			{
+				"name": "Ronin Raccoon",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Panda Pilgrim", "Mandrake Marshal"]]
+			},
+			{
+				"name": "Evil Sir Leopold",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Dark Sabrecat", "Wight King (Alt)"]]
+			},
+			{
+				"name": "Gnuriel",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Gnumesis", "Grotwyrm"]]
+			},
+			{
+				"name": "Macho Picchu",
+				"rank": "A",
+				"family": "Beast",
+				"synthesis": [["Notso Macho", "Alarmour"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Bjorn",
+				"rank": "S",
+				"family": "Beast",
+				"synthesis": [["Eyevory Tusk-Tusk", "Wyrmhole Dragon"]]
+			},
+			{
+				"name": "Greater Platypink",
+				"rank": "S",
+				"family": "Beast",
+				"synthesis": [
+					["Greater Platypunk", "Platygoth", "Slime Snack", "Bunny Slime"]
+				]
+			}
+		]
+	},
+	"Nature": {
+		"G": [
+			{
+				"name": "Stark Raven",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Bludgerigar", "Skeleton"]]
+			},
+			{
+				"name": "Bantamweight",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Stark Raven", "Crested Viper"]]
+			},
+			{
+				"name": "Ornery Onion",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Nature Family", "Beast Family", "Rank G"]]
+			},
+			{
+				"name": "Swarmtroop (Alt)",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Nature Family", "Demon Family", "Rank G"]]
+			},
+			{
+				"name": "Killerpillar",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Nature Family", "Dragon Family", "Rank G"]]
+			},
+			{
+				"name": "Capsichum",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Cruelcumber", "Ornery Onion"]]
+			},
+			{
+				"name": "Cruelcumber",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Nature Family", "Material Family", "Rank G"]]
+			},
+			{
+				"name": "Mad Mollusk",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Nature Family", "Undead Family", "Rank G"]]
+			},
+			{
+				"name": "Woebergine",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Ornery Onion", "String Fella"]]
+			},
+			{
+				"name": "Kingfuschia",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Bludgerigar", "Vegandragora"]]
+			},
+			{
+				"name": "Bludgerigar",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Mecha-Mynah", "Candy Cat"]]
+			},
+			{
+				"name": "Khalamari Kid",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Nature Family", "Slime Family", "Rank G"]]
+			},
+			{
+				"name": "Toady",
+				"rank": "G",
+				"family": "Nature",
+				"synthesis": [["Khalamari Kid", "Bunicorn"]]
+			}
+		],
+		"F": [
+			{
+				"name": "Midnight Horknight",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [["Gloomy Grublin", "Nature Family"]]
+			},
+			{
+				"name": "Bullfinch",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Beast Family", "Rank F"],
+					["Bantamweight", "Beast Family"]
+				]
+			},
+			{
+				"name": "Scorpion",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Dragon Family", "Rank F"],
+					["Killerpillar", "Killer Gila"]
+				]
+			},
+			{
+				"name": "Suckling Ocker",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [["Khalamari Kid", "Winky"]]
+			},
+			{
+				"name": "Bad Apple",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Undead Family", "Rank F"],
+					["Mad Mollusk", "Piña Marauder"]
+				]
+			},
+			{
+				"name": "Cyclown",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [["Nature Family", "Material Family", "Rank F"]]
+			},
+			{
+				"name": "Odd Cob",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Demon Family", "Rank F"],
+					["Capsichum", "Lunatick"],
+					["Woebergine", "Undead Family"]
+				]
+			},
+			{
+				"name": "Crabid",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [["Scorpion", "Swarmtroop (Alt)"]]
+			},
+			{
+				"name": "Cactiball",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [["Burr Baby", "Nature Family"]]
+			},
+			{
+				"name": "Jingle Bug",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [["Eggsoskeleton", "Nature Family"]]
+			},
+			{
+				"name": "Mitey Oak",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Slime Family", "Rank F"],
+					["Stump Chump", "Bad Egg"]
+				]
+			},
+			{
+				"name": "Leafy Larrikin",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [["Ornery Onion", "Skipper"]]
+			},
+			{
+				"name": "Pogoin' Penguin",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [
+					["Stark Raven", "Skipper"],
+					["Nature Family", "Dragon Family", "Rank F"]
+				]
+			},
+			{
+				"name": "Scissor Beatle",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [["Nature Family", "Material Family", "Rank F"]]
+			},
+			{
+				"name": "Bagworm",
+				"rank": "F",
+				"family": "Nature",
+				"synthesis": [
+					["Eggsoskeleton", "Stump Chump"],
+					["Nature Family", "Beast Family", "Rank F"]
+				]
+			}
+		],
+		"E": [
+			{
+				"name": "Nail Blighter",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Merman", "Jumping Jackal"],
+					["Crabid", "Demon Family"]
+				]
+			},
+			{
+				"name": "Puffpoise",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [["Barracuda", "Burr Baby"]]
+			},
+			{
+				"name": "Wooper Trooper",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Slime Family", "Rank E"],
+					["Suckling Ocker", "Gloomy Grublin"]
+				]
+			},
+			{
+				"name": "Smashin' Crab",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [["Crabid", "Mummy Boy"]]
+			},
+			{
+				"name": "Garuda",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Dragon Family", "Rank E"],
+					["Bullfinch", "Avian Android"],
+					["Bullfinch", "Dragon Family"]
+				]
+			},
+			{
+				"name": "Chimaera",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Demon Family", "Rank E"],
+					["Bullfinch", "Gremlin"]
+				]
+			},
+			{
+				"name": "Bamboo Badboy",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [["Leafy Larrikin", "Bambooligan"]]
+			},
+			{
+				"name": "Octopot",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Material Family", "Rank E"],
+					["Khalamari Kid", "Snail Slime"]
+				]
+			},
+			{
+				"name": "Quack Up",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Undead Family", "Rank E"],
+					["Vampire Cat", "Platypup"]
+				]
+			},
+			{
+				"name": "Barracuda",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Beast Family", "Rank E"],
+					["Mouldfish", "Drag Racer"]
+				]
+			},
+			{
+				"name": "Beanie Meanie",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [["Cruelcumber", "Monolog"]]
+			},
+			{
+				"name": "Scornet",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Scissor Beatle", "Odd Cob"],
+					["Nature Family", "Undead Family", "Rank E"]
+				]
+			},
+			{
+				"name": "Parched Peckerel",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [["Weaken Beakon", "Cactiball"]]
+			},
+			{
+				"name": "Weaken Beakon",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [
+					["Bullfinch", "Putrefido"],
+					["Nature Family", "Beast Family", "Rank E"]
+				]
+			},
+			{
+				"name": "Tree Feller",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [],
+				"egg": "Silver"
+			},
+			{
+				"name": "Awebergine",
+				"rank": "E",
+				"family": "Nature",
+				"synthesis": [["Woebergine", "Pogoin' Penguin"]]
+			}
+		],
+		"D": [
+			{
+				"name": "Spinchilla",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [["Cyclown", "Wyrtle"]]
+			},
+			{
+				"name": "Rotten Apple",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Demon Family", "Rank D"],
+					["Bad Apple", "Peeper"],
+					["Bad Apple", "Bite Bulb"]
+				]
+			},
+			{
+				"name": "Tumbledweeb",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [["Cactiball", "Drygon (Alt)"]]
+			},
+			{
+				"name": "Zaptile",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Dragon Family", "Rank D"],
+					["Raptile", "Wisp-O'-Smoke"]
+				]
+			},
+			{
+				"name": "Crabber Dabber Doo",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Beast Family", "Rank D"],
+					["Crabid", "Drohl Diabolist"]
+				]
+			},
+			{
+				"name": "Mangleclaw",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [["Chimaera", "Firn Fiend"]]
+			},
+			{
+				"name": "Palooka Prawn",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Material Family", "Rank D"],
+					["Smashin' Crab", "Material Family"]
+				]
+			},
+			{
+				"name": "Horknight",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [["Grublin", "Nature Family"]]
+			},
+			{
+				"name": "Carnivine",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Undead Family", "Rank D"],
+					["Treeface", "Cannibox"],
+					["Beanie Meanie", "Undead Family"]
+				]
+			},
+			{
+				"name": "Funky Chicken",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Slime Family", "Rank D"],
+					["Quack Up", "Croc-A-Bugle-Doo"],
+					["Smirking Serpent", "Kingfuschia"]
+				]
+			},
+			{
+				"name": "Kriller Killer",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [["Palooka Prawn", "Merman"]]
+			},
+			{
+				"name": "Rockin' Rockhopper",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [
+					["Hooper Trooper", "Pogoin' Penguin"],
+					["Nature Family", "Demon Family", "Rank D"]
+				]
+			},
+			{
+				"name": "Dangler Fish",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [["Barracuda", "Ratatattack"]]
+			},
+			{
+				"name": "Mortoad",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [],
+				"egg": "Silver"
+			},
+			{
+				"name": "Tuskateer",
+				"rank": "D",
+				"family": "Nature",
+				"synthesis": [
+					["Drakularge", "Merman"],
+					["Nature Family", "Beast Family", "Rank D"]
+				]
+			}
+		],
+		"C": [
+			{
+				"name": "See Slug",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [["Thaumatosaurus", "See Urchin"]]
+			},
+			{
+				"name": "Armoured Scorpion",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Material Family", "Rank C"],
+					["Scorpion", "Knight Errant"]
+				]
+			},
+			{
+				"name": "Brimstone Bulb",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Undead Family", "Rank C"],
+					["Ornery Onion", "Soulspawn"],
+					["Ornery Onion", "Kisser"]
+				]
+			},
+			{
+				"name": "Overtoad",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [["Toady", "Spinchilla"]]
+			},
+			{
+				"name": "Fandangow",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [["Cactiball", "Funky Chicken"]]
+			},
+			{
+				"name": "Crabble-Rouser",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [["Smashin' Crab", "Putric Stinkenheimer (Alt)"]]
+			},
+			{
+				"name": "Air Duckt",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Dragon Family", "Rank C"],
+					["Quack Up", "Night Sneaker"]
+				]
+			},
+			{
+				"name": "Scourgette",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Demon Family", "Rank C"],
+					["Cruelcumber", "Cursed Crooner"]
+				]
+			},
+			{
+				"name": "Fowl Beast",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [["Bullfinch", "Red Mist"]]
+			},
+			{
+				"name": "Foebergine",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Slime Family", "Rank C"],
+					["Woebergine", "Screwy Squirrel"]
+				]
+			},
+			{
+				"name": "Hades Condor",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Garuda", "Abyss Diver"],
+					["Garuda", "Dragon Slime"]
+				]
+			},
+			{
+				"name": "Rantingen Raven",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Beast Family", "Rank C"],
+					["Stark Raven", "Dragon Zombie"]
+				]
+			},
+			{
+				"name": "Tartarus Eagle",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [["Hades Condor", "Gryphon"]]
+			},
+			{
+				"name": "Grillerpillar",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Killerpillar", "Dancing Flame"],
+					["Nature Family", "Dragon Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Tufty Tot",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Mitey Oak", "Ewwnicorn"],
+					["Nature Family", "Slime Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Roistering Rooster",
+				"rank": "C",
+				"family": "Nature",
+				"synthesis": [
+					["Bantamweight", "Saltwater Stallion"],
+					["Nature Family", "Beast Family", "Rank C"]
+				]
+			}
+		],
+		"B": [
+			{
+				"name": "Arachtagon",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [["Armoured Scorpion", "Jerkules"]]
+			},
+			{
+				"name": "Groovy Grouse",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [["Funky Chicken", "Mottle King Slime"]]
+			},
+			{
+				"name": "Clobster",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [
+					["Palooka Prawn", "Golem"],
+					["Palooka Prawn", "Soy Soldier"]
+				]
+			},
+			{
+				"name": "Cosmic Chimaera",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Beast Family", "Rank B"],
+					["Chimaera", "Luneyetic"],
+					["Chimaera", "Drackyma"]
+				]
+			},
+			{
+				"name": "King Squid",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [["Octopot", "Overtoad"]]
+			},
+			{
+				"name": "Serket",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [["Kriller Killer", "Cactolotl"]]
+			},
+			{
+				"name": "Tuffpoise",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Slime Family", "Rank B"],
+					["Puffpoise", "Fandangow"]
+				]
+			},
+			{
+				"name": "Firebird",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Dragon Family", "Rank B"],
+					["Hades Condor", "Flamethrower"]
+				]
+			},
+			{
+				"name": "Baleen Mage",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Demon Family", "Rank B"],
+					["Cactolotl", "Old Man Of The Sea"]
+				]
+			},
+			{
+				"name": "Snowbird",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [["Hades Condor", "Blizzybody"]]
+			},
+			{
+				"name": "Dame Cob",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [["Odd Cob", "Vampire Succubat"]]
+			},
+			{
+				"name": "Chewlip",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Undead Family", "Rank B"],
+					["Carnivine", "Bloodbonnets"],
+					["Carnivine", "Goobonce"]
+				]
+			},
+			{
+				"name": "Gangleclaw",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [
+					["Nature Family", "Material Family", "Rank B"],
+					["Mangleclaw", "Bomboulder"],
+					["Mangleclaw", "Tyrannoceratops"]
+				]
+			},
+			{
+				"name": "Belisha Beakon",
+				"rank": "B",
+				"family": "Nature",
+				"synthesis": [
+					["Weaken Beakon", "Crabber Dabber Doo"],
+					["Nature Family", "Undead Family", "Rank B"]
+				]
+			}
+		],
+		"A": [
+			{
+				"name": "Tentacular",
+				"rank": "A",
+				"family": "Nature",
+				"synthesis": [["King Squid", "Jerkules"]]
+			},
+			{
+				"name": "Mono-Pod",
+				"rank": "A",
+				"family": "Nature",
+				"synthesis": [["Tuffpoise", "Elysian Dragling"]]
+			},
+			{
+				"name": "Phoenix",
+				"rank": "A",
+				"family": "Nature",
+				"synthesis": [
+					["Hades Condor", "Great Dragon"],
+					["Hades Condor", "King Cureslime"]
+				]
+			},
+			{
+				"name": "Metal Scorpion",
+				"rank": "A",
+				"family": "Nature",
+				"synthesis": [["Armoured Scorpion", "Metal King Slime"]]
+			},
+			{
+				"name": "Gripevine",
+				"rank": "A",
+				"family": "Nature",
+				"synthesis": [["Chewlip", "Motley Foozler"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Prism Peacock",
+				"rank": "S",
+				"family": "Nature",
+				"synthesis": [["Firebird", "Snowbird", "Gangleclaw", "Phoenix"]]
+			},
+			{
+				"name": "Snipevine",
+				"rank": "S",
+				"family": "Nature",
+				"synthesis": [["Gripevine", "King Jester Slime"]]
+			}
+		]
+	},
+	"Material": {
+		"G": [
+			{
+				"name": "Eggsoskeleton",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Mecha-Mynah", "Bad Egg"]]
+			},
+			{
+				"name": "Cumaulus",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Material Family", "Nature Family", "Rank G"]]
+			},
+			{
+				"name": "String Fella",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Material Family", "Demon Family", "Rank G"]]
+			},
+			{
+				"name": "Bambooligan",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["String Fella", "Cruelcumber"]]
+			},
+			{
+				"name": "Burr Baby",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Material Family", "Slime Family", "Rank G"]]
+			},
+			{
+				"name": "Sacksquatch",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Material Family", "Undead Family", "Rank G"]]
+			},
+			{
+				"name": "Mud Mannequin",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["String Fella", "Sacksquatch"]]
+			},
+			{
+				"name": "Fromage Fray",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Material Family", "Beast Family", "Rank G"]]
+			},
+			{
+				"name": "Sky Fry",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Cumaulus", "Ghost"]]
+			},
+			{
+				"name": "Mecha-Mynah",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Material Family", "Dragon Family", "Rank G"]]
+			},
+			{
+				"name": "Lampling",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Lunatick", "Wax Murderer"]]
+			},
+			{
+				"name": "Spitnik",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Material Family", "Demon Family", "Rank G"]]
+			},
+			{
+				"name": "Bag O' Laughs",
+				"rank": "G",
+				"family": "Material",
+				"synthesis": [["Material Family", "Slime Family", "Rank G"]]
+			}
+		],
+		"F": [
+			{
+				"name": "Urnexpected",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Eggsoskeleton", "Dancing Devil"]]
+			},
+			{
+				"name": "Foo Dog",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Putrefido", "Material Family"]]
+			},
+			{
+				"name": "Gold Golem",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Pocus Poppet", "Jargon"]]
+			},
+			{
+				"name": "Smog",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Cumaulus", "Will-O'-The-Whips"]]
+			},
+			{
+				"name": "Bongo Drongo",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Material Family", "Undead Family", "Rank F"]]
+			},
+			{
+				"name": "Avian Android",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Beast Family", "Rank F"],
+					["Mecha-Mynah", "Damselfly"],
+					["Kingfuschia", "Material Family"]
+				]
+			},
+			{
+				"name": "Mudraker",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Slime Family", "Rank F"],
+					["Mud Mannequin", "Undead Family"]
+				]
+			},
+			{
+				"name": "Mad Moai",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Material Family", "Dragon Family", "Rank F"]]
+			},
+			{
+				"name": "Erazor Blade",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Demon Family", "Rank F"],
+					["Wax Murderer", "Material Family"]
+				]
+			},
+			{
+				"name": "Cannibox",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Erazor Blade", "Box Slime"]]
+			},
+			{
+				"name": "Pocus Poppet",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Nature Family", "Rank F"],
+					["Mud Mannequin", "Swarmtroop (Alt)"]
+				]
+			},
+			{
+				"name": "Hunter Mech",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Avian Android", "Restless Armour"]]
+			},
+			{
+				"name": "Horrifying Saucers",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [
+					["Wax Murderer", "Dracky"],
+					["Material Family", "Undead Family", "Rank F"]
+				]
+			},
+			{
+				"name": "Chocolate Golem",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["Mud Mannequin", "Goonache Goodie"]]
+			},
+			{
+				"name": "Disfigurine",
+				"rank": "F",
+				"family": "Material",
+				"synthesis": [["String Fella", "Dragonthorn"]]
+			}
+		],
+		"E": [
+			{
+				"name": "Goodybag",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Slime Family", "Rank E"],
+					["Scallop Slime", "Jingle Bug"],
+					["Coconut Slime", "Material Family"]
+				]
+			},
+			{
+				"name": "Clockwork Cuckoo",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [["Mecha-Mynah", "Cyclown"]]
+			},
+			{
+				"name": "Luminous Lampling",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Nature Family", "Rank E"],
+					["Lampling", "Marislime"]
+				]
+			},
+			{
+				"name": "Fromage Fey",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [["Fromage Fray", "Drohl Diabolist"]]
+			},
+			{
+				"name": "Escudogre",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [["Material Family", "Beast Family", "Rank E"]]
+			},
+			{
+				"name": "Harmour",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Demon Family", "Rank E"],
+					["Restless Armour", "Demon Family"]
+				]
+			},
+			{
+				"name": "Lantenant",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Undead Family", "Rank E"],
+					["Bambooligan", "Hangelabra"]
+				]
+			},
+			{
+				"name": "Rockbomb",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Dragon Family", "Rank E"],
+					["Mad Moai", "Gasbagon"]
+				]
+			},
+			{
+				"name": "Ticking Timeburrm",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [["Burr Baby", "Rockbomb"]]
+			},
+			{
+				"name": "Hell Niño",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [["Cumaulus", "Molten Slime"]]
+			},
+			{
+				"name": "Freezing Fog",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [["Cumaulus", "Snowmangler"]]
+			},
+			{
+				"name": "Eggsoskeleton-Man",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": []
+			},
+			{
+				"name": "Prancing Pillar",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [["Pocus Poppet", "Lampling"]]
+			},
+			{
+				"name": "Brollygagger",
+				"rank": "E",
+				"family": "Material",
+				"synthesis": [["Material Family", "Undead Family", "Rank E"]]
+			}
+		],
+		"D": [
+			{
+				"name": "Well Wisher",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Beast Family", "Rank D"],
+					["Urnexpected", "Nail Blighter"]
+				]
+			},
+			{
+				"name": "Living Statue",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [["Mad Moai", "Jockilles"]]
+			},
+			{
+				"name": "Moai Minstrel",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Demon Family", "Rank D"],
+					["Mad Moai", "Jinkster"]
+				]
+			},
+			{
+				"name": "Coralossus",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Dragon Family", "Rank D"],
+					["Gold Golem", "Octopot"]
+				]
+			},
+			{
+				"name": "Stone Golem",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [["Gold Golem", "Rubble Slime"]]
+			},
+			{
+				"name": "Shivery Shrubbery",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Slime Family", "Rank D"],
+					["Freezing Fog", "Leafy Larrikin"]
+				]
+			},
+			{
+				"name": "Firn Fiend",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Frostburn", "Well Wisher"],
+					["Rockbomb", "Undead Family"]
+				]
+			},
+			{
+				"name": "Bag O' Tricks",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [["Goodybag", "Sugarstar Slime"]]
+			},
+			{
+				"name": "Frostburn",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Undead Family", "Rank D"],
+					["Freezing Fog", "Minidemon"]
+				]
+			},
+			{
+				"name": "Dancing Flame",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Nature Family", "Rank D"],
+					["Hell Niño", "Minidemon"]
+				]
+			},
+			{
+				"name": "Magmalice",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Dancing Flame", "Well Wisher"],
+					["Rockbomb", "Dragon Family"]
+				]
+			},
+			{
+				"name": "Abracadabrador",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Foo Dog", "Lump Shaman"],
+					["Material Family", "Beast Family", "Rank D"]
+				]
+			},
+			{
+				"name": "Paralyslicer",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [
+					["Erazor Blade", "Scornet"],
+					["Material Family", "Demon Family", "Rank D"]
+				]
+			},
+			{
+				"name": "Saccharine Sacksquatch",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": [["Sacksquatch", "Scornet"]]
+			},
+			{
+				"name": "Mimic With Cheese",
+				"rank": "D",
+				"family": "Material",
+				"synthesis": []
+			}
+		],
+		"C": [
+			{
+				"name": "Graven Idol",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [["Pocus Poppet", "Crabber Dabber Doo"]]
+			},
+			{
+				"name": "Metal Heavy",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [["Magmalice", "Firn Fiend"]]
+			},
+			{
+				"name": "Penny Pincher",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Bag O' Tricks", "Mimic"],
+					["Eggsoskeleton-Man", "Bag O' Tricks"]
+				]
+			},
+			{
+				"name": "Frighturn",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [["Urnexpected", "Discombombulator"]]
+			},
+			{
+				"name": "Red Mist",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Demon Family", "Rank C"],
+					["Smog", "Flatulent Ferret"]
+				]
+			},
+			{
+				"name": "Blizzybody",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Undead Family", "Rank C"],
+					["Frostburn", "Gargoyle"],
+					["Slimecicle", "Hypothermion"]
+				]
+			},
+			{
+				"name": "Stainless Scrapper",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Nature Family", "Rank C"],
+					["Hunter Mech", "Knight Errant"],
+					["Cyber Slime", "Erazor Blade"]
+				]
+			},
+			{
+				"name": "Flamethrower",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Dragon Family", "Rank C"],
+					["Dancing Flame", "Gargoyle"],
+					["Scuttle Slime", "Hypothermion"]
+				]
+			},
+			{
+				"name": "Bongo Fandango",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Slime Family", "Rank C"],
+					["Bongo Drongo", "Tundragster"]
+				]
+			},
+			{
+				"name": "Mimic",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [["Cannibox", "Rotten Apple"]]
+			},
+			{
+				"name": "Bomboulder",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Beast Family", "Rank C"],
+					["Rockbomb", "Noble Gasbagon"]
+				]
+			},
+			{
+				"name": "Bag O' Sweets",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [["Bag O' Tricks", "Sugar Baddie"]]
+			},
+			{
+				"name": "Flying Saucers",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Horrifying Saucers", "Soulspawn"],
+					["Material Family", "Demon Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Blue Moon",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [["Material Family", "Undead Family", "Rank C"]]
+			},
+			{
+				"name": "Face Invader",
+				"rank": "C",
+				"family": "Material",
+				"synthesis": [
+					["Coralossus", "Skeleton Swordsman"],
+					["Material Family", "Slime Family", "Rank C"]
+				]
+			}
+		],
+		"B": [
+			{
+				"name": "Crystal Harmonyx",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Penny Pincher", "Motley Foozler"],
+					["Flamethrower", "Blizzybody"]
+				]
+			},
+			{
+				"name": "Killing Machine",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Hunter Mech", "Lethal Armour"],
+					["Stainless Scrapper", "Stainless Scrapper"]
+				]
+			},
+			{
+				"name": "Cumulus Rex",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Nature Family", "Rank B"],
+					["Sky Fry", "Professaurus"]
+				]
+			},
+			{
+				"name": "Hard-Boiled Eggsoskeleton",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Slime Family", "Rank B"],
+					["Eggsoskeleton", "Mottle She-Slime"]
+				]
+			},
+			{
+				"name": "Balhib",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [["Magmalice", "Firn Fiend", "Golem", "Coralossus"]]
+			},
+			{
+				"name": "Golem",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Beast Family", "Rank B"],
+					["Stone Golem", "Hippoblockomus"]
+				]
+			},
+			{
+				"name": "Alarmour",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Demon Family", "Rank B"],
+					["Harmour", "Hades Helm"]
+				]
+			},
+			{
+				"name": "Admirer",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Undead Family", "Rank B"],
+					["Mudraker", "Grincinerator"]
+				]
+			},
+			{
+				"name": "Snowgre",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Material Family", "Dragon Family", "Rank B"],
+					["Coralossus", "Blizzybody"]
+				]
+			},
+			{
+				"name": "Ne'er-Do-Well",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [["Well Wisher", "Frighturn"]]
+			},
+			{
+				"name": "Great Keeper",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [["Living Statue", "Balhib"]]
+			},
+			{
+				"name": "Bamboogieman",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [["Hard-Boiled Eggsoskeleton", "Bambooligan"]]
+			},
+			{
+				"name": "Buntzenberner",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Dancing Flame", "Frostburn", "Soulspawn", "Brimstone Bulb"]
+				]
+			},
+			{
+				"name": "A3G15",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [["Killing Machine", "Bamboogieman"]]
+			},
+			{
+				"name": "King Foo Dog",
+				"rank": "B",
+				"family": "Material",
+				"synthesis": [
+					["Abracadabrador", "Crabber Dabber Doo"],
+					["Material Family", "Beast Family", "Rank B"]
+				]
+			}
+		],
+		"A": [
+			{
+				"name": "Overkilling Machine",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [
+					["Killing Machine", "Hell Gladiator"],
+					["Killing Machine", "Killing Machine", "Plus 20"]
+				]
+			},
+			{
+				"name": "Sagittar",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [
+					["Trauminator", "Overkilling Machine", "Dracomech", "Bilhaw"]
+				]
+			},
+			{
+				"name": "Slaughtomaton",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [
+					["Metal Heavy", "Wight Prowler"],
+					["Metal Heavy", "Killing Machine"]
+				]
+			},
+			{
+				"name": "Gyldygga",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [["Balhib", "Buffalogre"]]
+			},
+			{
+				"name": "Dracomech",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [["Slaughtomaton", "Mechan-O'-Wyrm"]]
+			},
+			{
+				"name": "Winter Queen",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [["Blizzybody", "Flamethrower", "Faux Dowager", "Dwight"]]
+			},
+			{
+				"name": "Trauminator",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [["Killing Machine", "Metal Scorpion"]]
+			},
+			{
+				"name": "Pandora's Box",
+				"rank": "A",
+				"family": "Material",
+				"synthesis": [["Mimic", "Ne'er-Do-Well"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Uberkilling Machine",
+				"rank": "S",
+				"family": "Material",
+				"synthesis": [["Overkilling Machine", "Hacksaurus"]]
+			},
+			{
+				"name": "Quartzer Pounder",
+				"rank": "S",
+				"family": "Material",
+				"synthesis": [["Crystal Harmonyx", "Dracomech"]]
+			}
+		],
+		"X": [
+			{
+				"name": "Chiron",
+				"rank": "X",
+				"family": "Material",
+				"synthesis": [["Sagittar", "Uberkilling Machine"]]
+			}
+		]
+	},
+	"Demon": {
+		"G": [
+			{
+				"name": "Winky",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Slime Family", "Rank G"]]
+			},
+			{
+				"name": "Gremlin",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Beast Family", "Rank G"]]
+			},
+			{
+				"name": "Piña Marauder",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Nature Family", "Rank G"]]
+			},
+			{
+				"name": "Dracky",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Dragon Family", "Rank G"]]
+			},
+			{
+				"name": "Lump Wizard",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Undead Family", "Rank G"]]
+			},
+			{
+				"name": "Imp",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Gremlin", "Fromage Fray"]]
+			},
+			{
+				"name": "Lunatick",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Winky", "Healslime"]]
+			},
+			{
+				"name": "Teeny Sanguini",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Dracky", "Platypunk"]]
+			},
+			{
+				"name": "Lips",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Mad Mollusk", "Toady"]]
+			},
+			{
+				"name": "Bodkin Archer",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Material Family", "Rank G"]]
+			},
+			{
+				"name": "Leery Lout",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Material Family", "Rank G"]]
+			},
+			{
+				"name": "Picksy",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Slime Family", "Rank G"]]
+			},
+			{
+				"name": "Blinkster",
+				"rank": "G",
+				"family": "Demon",
+				"synthesis": [["Winky", "Ghost"]]
+			}
+		],
+		"F": [
+			{
+				"name": "Little Devil",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Slime Family", "Rank F"],
+					["Gremlin", "Bodkin Archer"]
+				]
+			},
+			{
+				"name": "Succubat",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Beast Family", "Rank F"]]
+			},
+			{
+				"name": "See Urchin",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Nature Family", "Rank F"],
+					["Lunatick", "Nature Family"]
+				]
+			},
+			{
+				"name": "Greater Dracky",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [
+					["Dracky", "Gasbagon"],
+					["Dracky", "Dracky", "Plus 2"]
+				]
+			},
+			{
+				"name": "Dessert Demon",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [["Imp", "Coconut Slime"]]
+			},
+			{
+				"name": "Hangelabra",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Undead Family", "Rank F"],
+					["Lunatick", "Will-O'-The-Whips"],
+					["Lampling", "Demon Family"]
+				]
+			},
+			{
+				"name": "Dancing Devil",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [
+					["Imp", "Woebergine"],
+					["Imp", "Beast Family"]
+				]
+			},
+			{
+				"name": "Merman",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Dragon Family", "Rank F"]]
+			},
+			{
+				"name": "Prestidigitator (Alt)",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [["Lump Wizard", "Ghost"]]
+			},
+			{
+				"name": "Cannonbrawler",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Material Family", "Rank F"],
+					["Bodkin Archer", "Lampling"]
+				]
+			},
+			{
+				"name": "Soda Fiend",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": []
+			},
+			{
+				"name": "Pickayune",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [
+					["Picksy", "Lampling"],
+					["Demon Family", "Dragon Family", "Rank F"]
+				]
+			},
+			{
+				"name": "Cloud Surfer",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [["Dancing Devil", "Cumaulus"]]
+			},
+			{
+				"name": "Hood",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [["Hammerhood", "Mischievous Mole"]]
+			},
+			{
+				"name": "Whizzard",
+				"rank": "F",
+				"family": "Demon",
+				"synthesis": [["Lump Wizard", "Blinkster"]]
+			}
+		],
+		"E": [
+			{
+				"name": "Bamboo Bopper",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Nature Family", "Rank E"],
+					["Little Devil", "Bambooligan"]
+				]
+			},
+			{
+				"name": "Hulagan",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Beast Family", "Rank E"],
+					["Succubat", "Cactiball"]
+				]
+			},
+			{
+				"name": "Ogre",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Material Family", "Rank E"],
+					["Cannonbrawler", "Hammerhood"]
+				]
+			},
+			{
+				"name": "Lump Shaman",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [["Lump Wizard", "Pocus Poppet"]]
+			},
+			{
+				"name": "Peeper",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [["Winky", "Pocus Poppet"]]
+			},
+			{
+				"name": "Juggular",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Dragon Family", "Rank E"],
+					["Dessert Demon", "Robber Rabbit"],
+					["Soda Fiend", "Weartiger"]
+				]
+			},
+			{
+				"name": "Bodkin Fletcher",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [["Bodkin Archer", "Cauldragon"]]
+			},
+			{
+				"name": "Jinkster",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Undead Family", "Rank E"],
+					["Hangelabra", "Prestidigitator (Alt)"]
+				]
+			},
+			{
+				"name": "Wizened Wizard",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Prestidigitator (Alt)", "Shell Slime"],
+					["Prestidigitator (Alt)", "Undead Family"]
+				]
+			},
+			{
+				"name": "Minidemon",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Slime Family", "Rank E"],
+					["Imp", "Feral Slime"]
+				]
+			},
+			{
+				"name": "V. Great Drackyma",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": []
+			},
+			{
+				"name": "Cyclops",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [["Cross Eye", "Hammerhood"]]
+			},
+			{
+				"name": "Hooper Trooper",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Dancing Devil", "Cyclown"],
+					["Demon Family", "Material Family", "Rank E"]
+				]
+			},
+			{
+				"name": "Sugar Baddie",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Dessert Demon", "Fromage Fey"],
+					["Dessert Demon", "Flurry Fiend"]
+				]
+			},
+			{
+				"name": "Beleth",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Dancing Devil", "Erazor Blade"],
+					["Demon Family", "Dragon Family", "Rank E"]
+				]
+			},
+			{
+				"name": "Drackolyte",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": [
+					["Dracky", "Whizzard"],
+					["Demon Family", "Slime Family", "Rank E"]
+				]
+			},
+			{
+				"name": "Flurry Fiend",
+				"rank": "E",
+				"family": "Demon",
+				"synthesis": []
+			}
+		],
+		"D": [
+			{
+				"name": "Gryphon",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Nature Family", "Rank D"],
+					["Lump Shaman", "Garuda"]
+				]
+			},
+			{
+				"name": "Hypothermion",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Undead Family", "Rank D"],
+					["Ogre", "Dark Sabrecub"]
+				]
+			},
+			{
+				"name": "Dangelabra",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [["Hangelabra", "Float-O-Copier"]]
+			},
+			{
+				"name": "Silvapithecus",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Beast Family", "Rank D"],
+					["Minidemon", "Meowgician"]
+				]
+			},
+			{
+				"name": "Kisser",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Slime Family", "Rank D"],
+					["Lips", "Morphean Mushroom"]
+				]
+			},
+			{
+				"name": "Sculptrice",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [["Silvapithecus", "Foo Dog"]]
+			},
+			{
+				"name": "Boss Troll",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [["Ogre", "Drakularge"]]
+			},
+			{
+				"name": "Jockilles",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Dragon Family", "Rank D"],
+					["Juggular", "Escudogre"]
+				]
+			},
+			{
+				"name": "Samigina",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [["Jumping Jackal", "Demon Family"]]
+			},
+			{
+				"name": "Knight Errant",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Material Family", "Rank D"],
+					["Juggular", "Restless Armour"]
+				]
+			},
+			{
+				"name": "Psaro's Pawn",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [],
+				"egg": "Silver"
+			},
+			{
+				"name": "Low Djinks",
+				"rank": "D",
+				"family": "Demon",
+				"synthesis": [
+					["Cloud Surfer", "Sugar Baddie"],
+					["Demon Family", "Dragon Family", "Rank D"]
+				]
+			}
+		],
+		"C": [
+			{
+				"name": "Moosifer",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Dragon Family", "Rank C"],
+					["Samigina", "Ogre"]
+				]
+			},
+			{
+				"name": "Beastmaster",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Material Family", "Rank C"],
+					["Silvapithecus", "Moai Minstrel"]
+				]
+			},
+			{
+				"name": "Ashen Ashashin",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Undead Family", "Rank C"],
+					["Bamboo Bopper", "Cursed Crooner"]
+				]
+			},
+			{
+				"name": "Sintaur",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Revaulting Horse", "Axesaurus"]]
+			},
+			{
+				"name": "The Time Being",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Beastmaster", "Luneyetic"]]
+			},
+			{
+				"name": "Gander",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Peeper", "Grincinerator"]]
+			},
+			{
+				"name": "Drackyma",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Slime Family", "Rank C"],
+					["Dracky", "Horknight"],
+					["Dracky", "Dangelabra"]
+				]
+			},
+			{
+				"name": "Old Man Of The Sea",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Wizened Wizard", "Spinchilla"]]
+			},
+			{
+				"name": "Malgorhythm",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Hulagan", "Dark King Slime"]]
+			},
+			{
+				"name": "Vampire Succubat",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Succubat", "Red Mist"]]
+			},
+			{
+				"name": "Goobonce",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Nature Family", "Rank C"],
+					["Peeper", "Slimecicle"]
+				]
+			},
+			{
+				"name": "Bloodbonnets",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Beast Family", "Rank C"],
+					["Winky", "Scuttle Slime"]
+				]
+			},
+			{
+				"name": "Grim Keeper",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [
+					["Beleth", "Low Djinks"],
+					["Demon Family", "Undead Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Swingre",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [
+					["Ogre", "Low Djinks"],
+					["Demon Family", "Material Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Togre",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Demon Family", "Beast Family", "Rank C"]]
+			},
+			{
+				"name": "Roseguardin",
+				"rank": "C",
+				"family": "Demon",
+				"synthesis": [["Grim Rider", "Restless Armour"]]
+			}
+		],
+		"B": [
+			{
+				"name": "Archdemon",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Dragon Family", "Rank B"],
+					["Dessert Demon", "Moosifer"],
+					["Dessert Demon", "Bobonga"]
+				]
+			},
+			{
+				"name": "Hocus-Poker",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Undead Family", "Rank B"],
+					["Hellbound Hair-Raiser", "Professaurus"]
+				]
+			},
+			{
+				"name": "Wrecktor",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Hocus-Poker", "Demon-At-Arms"],
+					["Hocus-Poker", "The Time Being"]
+				]
+			},
+			{
+				"name": "Night Clubber",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [["Gigantes", "Great Argon Lizard"]]
+			},
+			{
+				"name": "Gigantes",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Slime Family", "Rank B"],
+					["Boss Troll", "Luneyetic"]
+				]
+			},
+			{
+				"name": "Delusionist",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [["Beastmaster", "Cosmic Candislime"]]
+			},
+			{
+				"name": "Bilhaw",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Beast Family", "Rank B"],
+					["Sintaur", "Flapdragon"]
+				]
+			},
+			{
+				"name": "Faux Dowager",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [["Malgorhythm", "Dame Cob"]]
+			},
+			{
+				"name": "Orobas",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Nature Family", "Rank B"],
+					["Samigina", "Hellion"]
+				]
+			},
+			{
+				"name": "Jerkules",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Demon Family", "Material Family", "Rank B"],
+					["Jockilles", "Great Argon Lizard"],
+					["Jockilles", "Drag-goon"]
+				]
+			},
+			{
+				"name": "Hyperanemon",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [["Hypothermion", "Hellion"]]
+			},
+			{
+				"name": "Jugular Joker",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Jinkster", "Maniacal Mole"],
+					["Demon Family", "Undead Family", "Rank B"]
+				]
+			},
+			{
+				"name": "Stout Troll",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [["Boss Troll", "Noble Gasbagon"]]
+			},
+			{
+				"name": "Grrrgoyle",
+				"rank": "B",
+				"family": "Demon",
+				"synthesis": [
+					["Sculptrice", "Zamtasm"],
+					["Demon Family", "Beast Family", "Rank B"]
+				]
+			}
+		],
+		"A": [
+			{
+				"name": "Atlas",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Gigantes", "Jerkules"]]
+			},
+			{
+				"name": "Pruslas",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Night Clubber", "Drakulard"]]
+			},
+			{
+				"name": "Lieutenant Goresby-Purrvis",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Dark Sabrecat", "Ronin Raccoon"]]
+			},
+			{
+				"name": "Gracos",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Merman", "Belial"]]
+			},
+			{
+				"name": "Gemon",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Gryphon", "Dark Sabrecat"]]
+			},
+			{
+				"name": "Lieutenant Hootingham-Gore",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Gangleclaw", "Wight King (Alt)"]]
+			},
+			{
+				"name": "Lieutenant Goreham-Hogg",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Slon The Rook", "Headless Horseman"]]
+			},
+			{
+				"name": "Knight Abhorrent",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Knight Errant", "Bone Baron"]]
+			},
+			{
+				"name": "Pazuzu",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Silvapithecus", "Hellspawn"]]
+			},
+			{
+				"name": "Belial",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Archdemon", "Buffalogre"]]
+			},
+			{
+				"name": "Barbatos",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Moosifer", "Marquis De Léon"]]
+			},
+			{
+				"name": "Baron Von Bellycose",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [
+					["Delusionist", "Cumulus Rex"],
+					["Delusionist", "Baleen Mage"]
+				]
+			},
+			{
+				"name": "Booga",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Pruslas", "Arachtagon"]]
+			},
+			{
+				"name": "Garboyle",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Sculptrice", "Umbra"]]
+			},
+			{
+				"name": "Rabid Rector",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["The Time Being", "Goomulonimbus"]]
+			},
+			{
+				"name": "Balzack",
+				"rank": "A",
+				"family": "Demon",
+				"synthesis": [["Night Clubber", "Abominable Showman"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Aamon",
+				"rank": "S",
+				"family": "Demon",
+				"synthesis": [["Baramos", "Wrecktor"]]
+			},
+			{
+				"name": "Darkling",
+				"rank": "S",
+				"family": "Demon",
+				"synthesis": [["Scruffy", "Quartzer Pounder"]]
+			}
+		]
+	},
+	"Undead": {
+		"G": [
+			{
+				"name": "Putrefido",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Beast Family", "Rank G"]]
+			},
+			{
+				"name": "Funghoul",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Stump Chump", "Ornery Onion"]]
+			},
+			{
+				"name": "Wax Murderer",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Material Family", "Rank G"]]
+			},
+			{
+				"name": "Skeleton",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Demon Family", "Rank G"]]
+			},
+			{
+				"name": "Stump Chump",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Nature Family", "Rank G"]]
+			},
+			{
+				"name": "Ghost",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Slime Family", "Rank G"]]
+			},
+			{
+				"name": "Skipper",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Bunicorn", "Winky"]]
+			},
+			{
+				"name": "Drohl Drone",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Funghoul", "Mad Mollusk"]]
+			},
+			{
+				"name": "Will-O'-The-Whips",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Firespirit", "Crested Viper"]]
+			},
+			{
+				"name": "Soft Serve Spook",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Ghost", "Goonache Goodie"]]
+			},
+			{
+				"name": "Firespirit",
+				"rank": "G",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Dragon Family", "Rank G"]]
+			}
+		],
+		"F": [
+			{
+				"name": "Scarfish",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Slime Family", "Rank F"],
+					["Funghoul", "Khalamari Kid"]
+				]
+			},
+			{
+				"name": "Walking Corpse",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Beast Family", "Rank F"],
+					["Skeleton", "Putrefido"]
+				]
+			},
+			{
+				"name": "Restless Armour",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [
+					["Slime Knight", "Bambooligan"],
+					["Bambooligan", "Undead Family"]
+				]
+			},
+			{
+				"name": "Shadow",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Demon Family", "Rank F"],
+					["Ghost", "Wax Murderer"]
+				]
+			},
+			{
+				"name": "Skullrider",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Dragon Family", "Rank F"]]
+			},
+			{
+				"name": "Monolog",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [["Stump Chump", "Lunatick"]]
+			},
+			{
+				"name": "Muddy Hand",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Material Family", "Rank F"],
+					["Sacksquatch", "Undead Family"]
+				]
+			},
+			{
+				"name": "Mummy Boy",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [["Skeleton", "String Fella"]]
+			},
+			{
+				"name": "Mouldfish",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Nature Family", "Rank F"]]
+			},
+			{
+				"name": "Hellbound Horror",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [["Will-O'-The-Whips", "Bodkin Archer"]]
+			},
+			{
+				"name": "King Kelp",
+				"rank": "F",
+				"family": "Undead",
+				"synthesis": [
+					["Scarfish", "Woebergine"],
+					["Fromage Fray", "Undead Family"]
+				]
+			}
+		],
+		"E": [
+			{
+				"name": "Grinferno",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Beast Family", "Rank E"],
+					["Firespirit", "Ruff Ruffian"]
+				]
+			},
+			{
+				"name": "Skeleton Soldier",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [["Skeleton", "Erazor Blade"]]
+			},
+			{
+				"name": "Treeface",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [["Stump Chump", "Bad Apple"]]
+			},
+			{
+				"name": "Bona Constrictor",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Dragon Family", "Rank E"],
+					["Skeleton", "Flython"]
+				]
+			},
+			{
+				"name": "Rottenweiler",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [["Putrefido", "Pocus Poppet"]]
+			},
+			{
+				"name": "Wisp-O'-Smoke",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [["Will-O'-The-Whips", "Man O' War"]]
+			},
+			{
+				"name": "Drohl Diabolist",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Slime Family", "Rank E"],
+					["Drohl Drone", "Prestidigitator (Alt)"]
+				]
+			},
+			{
+				"name": "Hex Hellmet",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Material Family", "Rank E"],
+					["Hellbound Horror", "Urnexpected"],
+					["Mouldfish", "Material Family"]
+				]
+			},
+			{
+				"name": "Phantom Fencer",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Shadow", "Stabosaur"],
+					["Erazor Blade", "Undead Family"]
+				]
+			},
+			{
+				"name": "Morphean Mushroom",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Nature Family", "Rank E"],
+					["Funghoul", "Napir"]
+				]
+			},
+			{
+				"name": "Float-O-Copier",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [["Firespirit", "Sugarstar Slime"]]
+			},
+			{
+				"name": "Iron Maiden",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Demon Family", "Rank E"],
+					["Succubat", "Pocus Poppet"]
+				]
+			},
+			{
+				"name": "Dead Resident",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [["Mummy Boy", "Skullrider"]]
+			},
+			{
+				"name": "Chocolate Whisp",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [
+					["Soft Serve Spook", "Chocolate Golem"],
+					["Undead Family", "Slime Family", "Rank E"]
+				]
+			},
+			{
+				"name": "Frightful Conductor",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [],
+				"egg": "Silver"
+			},
+			{
+				"name": "Frolicker",
+				"rank": "E",
+				"family": "Undead",
+				"synthesis": [["Undead Family", "Beast Family", "Rank E"]]
+			}
+		],
+		"D": [
+			{
+				"name": "Scummy Mummy",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Mummy Boy", "Bodkin Fletcher"]]
+			},
+			{
+				"name": "Putric Stinkenheimer (Alt)",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Corpse Corporal", "Fromage Fey"]]
+			},
+			{
+				"name": "Soulspawn",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Demon Family", "Rank D"],
+					["Hex Hellmet", "Sky Fry"],
+					["King Guzzle Slime", "Ghost"]
+				]
+			},
+			{
+				"name": "Skeleton Swordsman",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Skeleton Soldier", "Phantom Fencer"],
+					["Skeleton Soldier", "Demon Family"]
+				]
+			},
+			{
+				"name": "Wight Watchman",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Hellbound Horror", "Nail Blighter"]]
+			},
+			{
+				"name": "Cursed Crooner",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["King Kelp", "Hex Hellmet"]]
+			},
+			{
+				"name": "Wight Prince",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Skeleton Soldier", "Lump Shaman"]]
+			},
+			{
+				"name": "Robo'sun",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Skeleton Soldier", "Cannonbrawler"]]
+			},
+			{
+				"name": "Dragon Zombie",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Dragon Family", "Rank D"],
+					["Bona Constrictor", "Green Dragon"]
+				]
+			},
+			{
+				"name": "Night Sneaker",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Material Family", "Rank D"],
+					["Skipper", "Luminous Lampling"]
+				]
+			},
+			{
+				"name": "Grim Rider",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Beast Family", "Rank D"],
+					["Skullrider", "Harmour"]
+				]
+			},
+			{
+				"name": "Bone Idol",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Nature Family", "Rank D"],
+					["Bona Constrictor", "Dracky"],
+					["Bona Constrictor", "Beast Family"]
+				]
+			},
+			{
+				"name": "Discombombulator",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Slime Family", "Rank D"],
+					["Soft Serve Spook", "Ticking Timeburrm"]
+				]
+			},
+			{
+				"name": "Corpse Gladiator",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Robo'sun", "Lantenant"]]
+			},
+			{
+				"name": "Tortured Soul",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Psaro's Pawn", "Dead Resident"]]
+			},
+			{
+				"name": "Bloody Hand",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Muddy Hand", "Dead Resident"],
+					["Undead Family", "Material Family", "Rank D"]
+				]
+			},
+			{
+				"name": "Corpsickle",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [["Walking Corpse", "Cauldragon"]]
+			},
+			{
+				"name": "Fightgeist",
+				"rank": "D",
+				"family": "Undead",
+				"synthesis": [
+					["Ghost", "Dark Slime"],
+					["Undead Family", "Slime Family", "Rank D"]
+				]
+			}
+		],
+		"C": [
+			{
+				"name": "Lethal Armour",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [["Restless Armour", "Axesaurus"]]
+			},
+			{
+				"name": "Hades Helm",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Demon Family", "Rank C"],
+					["Hex Hellmet", "Hypothermion"]
+				]
+			},
+			{
+				"name": "Hellbound Hair-Raiser",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [["Hellbound Horror", "Zaptile"]]
+			},
+			{
+				"name": "Soy Soldier",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Nature Family", "Rank C"],
+					["Beanie Meanie", "Drygon (Alt)"]
+				]
+			},
+			{
+				"name": "Phantom Swordsman",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [["Phantom Fencer", "Samigina"]]
+			},
+			{
+				"name": "Dullahan",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Material Family", "Rank C"],
+					["Knight Errant", "Ogre"]
+				]
+			},
+			{
+				"name": "Skellyfish",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Slime Family", "Rank C"],
+					["Bone Idol", "Man O' War"]
+				]
+			},
+			{
+				"name": "Fright Knight",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [["Skeleton Swordsman", "Harmour"]]
+			},
+			{
+				"name": "Night Mayor",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Hex Hellmet", "Sculptrice"],
+					["Hex Hellmet", "Living Statue"]
+				]
+			},
+			{
+				"name": "Grincinerator",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Dragon Family", "Rank C"],
+					["Grinferno", "Dangelabra"]
+				]
+			},
+			{
+				"name": "Corpse Corporal",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Beast Family", "Rank C"],
+					["Walking Corpse", "Crabber Dabber Doo"],
+					["Walking Corpse", "Flatulent Ferret"]
+				]
+			},
+			{
+				"name": "Treevil",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Treeface", "Bloody Hand"],
+					["Undead Family", "Nature Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Sekerleton",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [
+					["Skeleton Soldier", "Cursed Crooner"],
+					["Undead Family", "Demon Family", "Rank C"]
+				]
+			},
+			{
+				"name": "Zamtasm",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [["Float-O-Copier", "Soulspawn"]]
+			},
+			{
+				"name": "Marrow Escapee",
+				"rank": "C",
+				"family": "Undead",
+				"synthesis": [["Dead Resident", "Corpsickle"]]
+			}
+		],
+		"B": [
+			{
+				"name": "Haunted Housekeeper",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Prestidigitator (Alt)", "Cross Bones"]]
+			},
+			{
+				"name": "Wight Prowler",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Wight Watchman", "Brimstone Bulb"],
+					["Wight Watchman", "Graven Idol"]
+				]
+			},
+			{
+				"name": "Bone Baron",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Beast Family", "Rank B"],
+					["Grim Rider", "Fright Knight"]
+				]
+			},
+			{
+				"name": "Drakenstein",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Dragon Family", "Rank B"],
+					["Dragon Zombie", "Infanticore"]
+				]
+			},
+			{
+				"name": "Headless Horseman",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Dullahan", "Grim Rider"]]
+			},
+			{
+				"name": "Motley Foozler",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Material Family", "Rank B"],
+					["Skellyfish", "Scourgette"]
+				]
+			},
+			{
+				"name": "Hellspawn",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Slime Family", "Rank B"],
+					["Soulspawn", "Grincinerator"],
+					["Soulspawn", "Gander"]
+				]
+			},
+			{
+				"name": "Demon-At-Arms",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Demon Family", "Rank B"],
+					["Skeleton Swordsman", "Sintaur"],
+					["Skeleton Swordsman", "Metal Heavy"]
+				]
+			},
+			{
+				"name": "Dora-In-Grey",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Iron Maiden", "Chewlip"]]
+			},
+			{
+				"name": "Cross Bones",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Undead Family", "Nature Family", "Rank B"],
+					["Robo'sun", "Old Man Of The Sea"]
+				]
+			},
+			{
+				"name": "Wight King (Alt)",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Wight Prince", "Dread Dragooner"]]
+			},
+			{
+				"name": "Green Bogey",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Zamtasm", "Shadow"]]
+			},
+			{
+				"name": "Skelegon",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Grotwyrm", "Marrow Escapee"]]
+			},
+			{
+				"name": "Drooling Ghoul",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Frolicker", "Shadow Slime"],
+					["Undead Family", "Slime Family", "Rank B"]
+				]
+			},
+			{
+				"name": "One-Man Army",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Skeleton Swordsman", "Phantom Swordsman"]]
+			},
+			{
+				"name": "Grotwyrm",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [
+					["Flapdragon", "Putrefido"],
+					["Undead Family", "Dragon Family", "Rank B"]
+				]
+			},
+			{
+				"name": "Wight King",
+				"rank": "B",
+				"family": "Undead",
+				"synthesis": [["Tortured Soul", "King Slick Slime"]]
+			}
+		],
+		"A": [
+			{
+				"name": "Tyriant",
+				"rank": "A",
+				"family": "Undead",
+				"synthesis": [["Night Knight", "Serket"]]
+			},
+			{
+				"name": "Night Knight",
+				"rank": "A",
+				"family": "Undead",
+				"synthesis": [["Fright Knight", "Alarmour"]]
+			},
+			{
+				"name": "Hell Gladiator",
+				"rank": "A",
+				"family": "Undead",
+				"synthesis": [
+					["Demon-At-Arms", "Dread Dragooner"],
+					["Demon-At-Arms", "Ne'er-Do-Well"]
+				]
+			},
+			{
+				"name": "Umbra",
+				"rank": "A",
+				"family": "Undead",
+				"synthesis": [["Shadow", "Demon-At-Arms"]]
+			},
+			{
+				"name": "Mariella",
+				"rank": "A",
+				"family": "Undead",
+				"synthesis": [["Dora-In-Grey", "Crystal Harmonyx"]]
+			},
+			{
+				"name": "Cetacean Sorcerer",
+				"rank": "A",
+				"family": "Undead",
+				"synthesis": [["Baleen Mage", "King Slick Slime"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Bones Of Baramos",
+				"rank": "S",
+				"family": "Undead",
+				"synthesis": [["Baramos", "Drakenstein"]]
+			}
+		]
+	},
+	"???": {
+		"D": [
+			{
+				"name": "Dwight",
+				"rank": "D",
+				"family": "???",
+				"synthesis": [["Brownie", "Slime Knight"]]
+			}
+		],
+		"C": [
+			{
+				"name": "Robbin' 'Ood",
+				"rank": "C",
+				"family": "???",
+				"synthesis": [["Dwight", "Hammerhood Honcho"]]
+			}
+		],
+		"A": [
+			{
+				"name": "Kamashki",
+				"rank": "A",
+				"family": "???",
+				"synthesis": [["Krystalinda", "Mono-Pod"]]
+			},
+			{
+				"name": "Klashmi",
+				"rank": "A",
+				"family": "???",
+				"synthesis": [["Vampire Succubat", "Mariella"]]
+			},
+			{
+				"name": "Thespidor",
+				"rank": "A",
+				"family": "???",
+				"synthesis": [
+					["Tumbledweeb", "Corpse Gladiator", "Lint Varmint", "Malgorhythm"]
+				]
+			},
+			{
+				"name": "Damniuni",
+				"rank": "A",
+				"family": "???",
+				"synthesis": [["Kamashki", "Klashmi", "Blamara", "Baron Von Bellycose"]]
+			},
+			{
+				"name": "Baramos",
+				"rank": "A",
+				"family": "???",
+				"synthesis": [["Garboyle", "Boss Troll"]]
+			},
+			{
+				"name": "Blamara",
+				"rank": "A",
+				"family": "???",
+				"synthesis": [["Robbin' 'Ood", "Gracos"]]
+			},
+			{
+				"name": "Krystalinda",
+				"rank": "A",
+				"family": "???",
+				"synthesis": [["Winter Queen", "Dora-In-Grey"]]
+			}
+		],
+		"S": [
+			{
+				"name": "Rhapthorne II",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Dhoulmagus", "Gemon"]]
+			},
+			{
+				"name": "Orgodemir",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [
+					["The Time Being", "Slaughtomaton", "Gracos", "Baron Von Bellycose"]
+				]
+			},
+			{
+				"name": "Thespidor Revival",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Thespidor", "Quartzer Pounder"]]
+			},
+			{
+				"name": "Bishop Ladja",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [
+					[
+						"Slon The Rook",
+						"Kon The Knight",
+						"Haunted Housekeeper",
+						"Winter Queen"
+					]
+				]
+			},
+			{
+				"name": "Malroth",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Hargon", "True Dragonlord"]]
+			},
+			{
+				"name": "Lucifus, The Fallen Eagle",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["The Archeagle Lucifus", "Thespidor Revival"]]
+			},
+			{
+				"name": "Razerburn",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Purrgatroyd", "Mohawker"]]
+			},
+			{
+				"name": "The Archeagle Michelos",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Prism Peacock", "Mono-Pod"]]
+			},
+			{
+				"name": "The Archeagle Lucifus",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["The Archeagle Michelos", "Fluffy", "Scruffy", "Fuzzy"]]
+			},
+			{
+				"name": "Mordegon, Lord Of Shadows",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Jasper Unbound", "Alizarin", "Gyldygga", "Booga"]]
+			},
+			{
+				"name": "Corvus",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [
+					[
+						"Barbarus",
+						"Lieutenant Goresby-Purrvis",
+						"Lieutenant Goreham-Hogg",
+						"Lieutenant Hootingham-Gore"
+					]
+				]
+			},
+			{
+				"name": "Mortamor",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Murdaw", "Uberkilling Machine"]]
+			},
+			{
+				"name": "Psaro The Manslayer",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Aamon", "Pruslas", "Rashaverak", "Barbatos"]]
+			},
+			{
+				"name": "Dhoulmagus",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Evil Sir Leopold", "Don Mole"]]
+			},
+			{
+				"name": "Hargon",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Atlas", "Pazuzu", "Belial", "Mariella"]]
+			},
+			{
+				"name": "Fuzzy",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Greater Platypink", "Klashmi"]]
+			},
+			{
+				"name": "Jasper Unbound",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Indignus", "Tyriant"]]
+			},
+			{
+				"name": "Nimzo",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["King Korol", "Bishop Ladja"]]
+			},
+			{
+				"name": "Murdaw",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Hell Gladiator", "Baramos"]]
+			},
+			{
+				"name": "Nelgel The Netherfiend",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Corvus", "Razerburn"]]
+			},
+			{
+				"name": "Randolfo The Tyrant",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [
+					["Aamon", "Wyrmhole Dragon", "Marquis De Léon", "Razerburn"]
+				]
+			},
+			{
+				"name": "Fluffy",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Prism Peacock", "Kamashki"]]
+			},
+			{
+				"name": "Scruffy",
+				"rank": "S",
+				"family": "???",
+				"synthesis": [["Grandpa Slime", "Blamara"]]
+			}
+		],
+		"X": [
+			{
+				"name": "Estark",
+				"rank": "X",
+				"family": "???",
+				"synthesis": [
+					["Psaro The Manslayer", "Randolfo The Tyrant", "Nimzo", "Bjorn"]
+				]
+			},
+			{
+				"name": "The Almighty",
+				"rank": "X",
+				"family": "???",
+				"synthesis": [["Orgodemir", "Damniuni"]]
+			},
+			{
+				"name": "Nokturnus",
+				"rank": "X",
+				"family": "???",
+				"synthesis": [
+					[
+						"Mortamor",
+						"Lord Of The Dragovians",
+						"Indignus",
+						"Psaro The Manslayer"
+					]
+				]
+			},
+			{
+				"name": "Zoma",
+				"rank": "X",
+				"family": "???",
+				"synthesis": [["Calasmos", "Malroth", "King Hydra", "Bones Of Baramos"]]
+			},
+			{
+				"name": "Ramia",
+				"rank": "X",
+				"family": "???",
+				"synthesis": [["Xenlon", "The Archeagle Lucifus"]]
+			},
+			{
+				"name": "Calasmos",
+				"rank": "X",
+				"family": "???",
+				"synthesis": [
+					[
+						"Mordegon, Lord Of Shadows",
+						"Darkling",
+						"Nelgel The Netherfiend",
+						"Chiron"
+					]
+				]
+			},
+			{
+				"name": "Lucifus, Eagle Of Death",
+				"rank": "X",
+				"family": "???",
+				"synthesis": [
+					["Lucifus, The Fallen Eagle", "Zoma", "Estark", "Nokturnus"]
+				]
+			}
+		]
+	}
+}

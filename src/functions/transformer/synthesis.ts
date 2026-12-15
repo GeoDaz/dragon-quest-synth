@@ -15,6 +15,7 @@ export const indexMonsters = (families: Families): Monsters => {
 
 const gameMonsterTranslations: { [game: string]: string } = {
 	DQM4: 'DQM4MonsterTranslations',
+	DQM4Pro: 'DQM4MonsterTranslations',
 };
 
 export const reverseSynth = (families: Families, game?: string): void => {

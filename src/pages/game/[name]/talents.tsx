@@ -19,7 +19,7 @@ import { DetailsContext, emptyTalents, emptyTerms } from '@/context/details';
 import { FiltersContext } from '@/context/filter';
 import { GameTalent, GameTalents, GameTerms } from '@/types/MonsterDetails';
 import { Game } from '@/types/Game';
-import { games, gameMetaImage } from '@/functions/games';
+import { games, gameMetaImage, listedGames } from '@/functions/games';
 import { makeClassName, stringToKey } from '@/functions';
 import useTranslate from '@/hooks/useTranslate';
 import useHash from '@/hooks/useHash';
@@ -268,6 +268,7 @@ const TalentsPage: React.FC<Props> = ({
 	return (
 		<Layout
 			noGoBack
+			noindex={game.hidden}
 			title={
 				<>
 					{translateUI('Skill sets')} {translateGame(game)}
@@ -292,24 +293,22 @@ const TalentsPage: React.FC<Props> = ({
 		>
 			<ScrollUp />
 			<div className="row mb-4">
-				{Object.values(games)
-					.filter(_game => _game.available)
-					.map((_game: Game) => (
-						<div
-							key={_game.key}
-							className="game-card-col col-4 col-sm-3 d-flex mb-2 mb-md-3 mb-lg-4"
-						>
-							<GameCard
-								game={_game}
-								currentGame={game.key}
-								href={
-									talentGames.includes(_game.key)
-										? `/game/${_game.key}/talents`
-										: undefined
-								}
-							/>
-						</div>
-					))}
+				{listedGames(game.key).map((_game: Game) => (
+					<div
+						key={_game.key}
+						className="game-card-col col-4 col-sm-3 d-flex mb-2 mb-md-3 mb-lg-4"
+					>
+						<GameCard
+							game={_game}
+							currentGame={game.key}
+							href={
+								talentGames.includes(_game.key)
+									? `/game/${_game.key}/talents`
+									: undefined
+							}
+						/>
+					</div>
+				))}
 			</div>
 			<GameTabs game={game.key} active="talents" hasAreas={hasAreas} />
 			<div ref={filtersRef} className="synthesis-filters mb-4">

@@ -52,7 +52,7 @@ import useReserve from '@/hooks/useReserve';
 import ScrollUp from '@/components/ScrollUp';
 import GameCard from '@/components/GameCard';
 import { Game } from '@/types/Game';
-import { games, gameMetaDescription, gameMetaImage } from '@/functions/games';
+import { listedGames, gameMetaDescription, gameMetaImage } from '@/functions/games';
 import Rank from '@/components/Monster/Rank';
 import useFamilyAccordion from '@/hooks/useFamilyAccordion';
 import useStickyBar from '@/hooks/useStickyBar';
@@ -461,6 +461,7 @@ const PageLines: React.FC<Props> = props => {
 	return (
 		<Layout
 			noGoBack
+			noindex={game.hidden}
 			title={
 				<>
 					{translateUI('Synthesis')} {translateGame(game)}
@@ -484,16 +485,14 @@ const PageLines: React.FC<Props> = props => {
 		>
 			<ScrollUp />
 			<div className="row mb-4">
-				{Object.values(games)
-					.filter(game => game.available)
-					.map((_game: Game) => (
-						<div
-							key={_game.key}
-							className="game-card-col col-4 col-sm-3 d-flex mb-2 mb-md-3 mb-lg-4"
-						>
-							<GameCard game={_game} currentGame={game.key} />
-						</div>
-					))}
+				{listedGames(game.key).map((_game: Game) => (
+					<div
+						key={_game.key}
+						className="game-card-col col-4 col-sm-3 d-flex mb-2 mb-md-3 mb-lg-4"
+					>
+						<GameCard game={_game} currentGame={game.key} />
+					</div>
+				))}
 			</div>
 			<GameTabs
 				game={game.key}

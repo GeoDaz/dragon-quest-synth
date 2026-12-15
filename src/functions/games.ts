@@ -1,4 +1,3 @@
-import { DEV } from '@/consts/env';
 import { Game } from '@/types/Game';
 import gamesJson from '@/json/games.json';
 
@@ -7,11 +6,16 @@ const CUSTOM_GAME: Game = {
 	series: 'custom',
 	title: 'Custom',
 	available: true,
+	hidden: true,
 	ranks: ['X', 'S', 'A', 'B', 'C', 'D', 'E', 'F', 'G'],
 };
 
-export const games: Record<string, Game> =
-	process.env.NODE_ENV === DEV ? { ...gamesJson, Custom: CUSTOM_GAME } : gamesJson;
+export const games: Record<string, Game> = { ...gamesJson, Custom: CUSTOM_GAME };
+
+export const listedGames = (currentGame?: string): Game[] =>
+	Object.values(games).filter(
+		game => game.available && (!game.hidden || game.key == currentGame)
+	);
 
 export const gameTitle = (game: Game, isFr: boolean): string =>
 	isFr ? (game.titleFr || game.title).replace(/ ?:/g, ' :') : game.title;

@@ -47,6 +47,7 @@ const PageAreas: React.FC<Props> = ({ game, areas, images, hasTalents, areaGames
 	return (
 		<Layout
 			noGoBack
+			noindex={game.hidden}
 			title={
 				<>
 					{translateUI('Areas')} {title}

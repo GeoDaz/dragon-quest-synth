@@ -21,6 +21,7 @@ interface Props {
 	className?: string;
 	breadcrumb?: { name: string; path: string }[];
 	twitterCard?: 'summary' | 'summary_large_image';
+	noindex?: boolean;
 }
 const Layout: React.FC<Props> = ({
 	title,
@@ -34,6 +35,7 @@ const Layout: React.FC<Props> = ({
 	className,
 	breadcrumb,
 	twitterCard = 'summary_large_image',
+	noindex = false,
 }) => {
 	const router = useRouter();
 	const trueMetaTitle = !metatitle
@@ -47,7 +49,7 @@ const Layout: React.FC<Props> = ({
 			? `${SITE_URL}/fr${page == '/' ? '' : page}`
 			: `${SITE_URL}${page}`;
 	const url = localeUrl(router.locale);
-	const indexable = router.pathname != '/404';
+	const indexable = !noindex && router.pathname != '/404';
 	const image = /^https?:/.test(metaimg)
 		? metaimg
 		: metaimg.startsWith('/')
@@ -72,6 +74,7 @@ const Layout: React.FC<Props> = ({
 			<Head>
 				<title>{trueMetaTitle}</title>
 				<meta property="og:title" content={trueMetaTitle} />
+				{noindex && <meta name="robots" content="noindex, nofollow" />}
 				{indexable && <link rel="canonical" href={url} />}
 				{indexable && <meta property="og:url" content={url} />}
 				{indexable &&

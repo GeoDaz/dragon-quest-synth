@@ -34,6 +34,7 @@ const STAT_SCALE: { [game: string]: number } = {
 	DQM2: 2000,
 	DQM3: 1500,
 	DQM4: 1500,
+	DQM4Pro: 1500,
 	DQMJ1: 1000,
 	DQMJ2: 2600,
 	DQMJ3: 2000,

@@ -45,12 +45,16 @@ const GameCard = ({
 					/>
 				) : (
 					<h2 className="text-primary text-center fw-bold mb-0 p-4">
-						<Icon
-							name="discord"
-							className="display-4"
-							style={{ verticalAlign: 'sub' }}
-						/>{' '}
-						{title}
+						{game.series == 'custom' && (
+							<>
+								<Icon
+									name="discord"
+									className="display-4"
+									style={{ verticalAlign: 'sub' }}
+								/>{' '}
+							</>
+						)}
+						{game.shortTitle || title}
 					</h2>
 				)}
 			</div>

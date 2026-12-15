@@ -7,5 +7,6 @@ export interface Game {
 	series: string;
 	extension?: Exclude<string, 'webp'>;
 	available: boolean;
+	hidden?: boolean;
 	ranks: string[];
 }

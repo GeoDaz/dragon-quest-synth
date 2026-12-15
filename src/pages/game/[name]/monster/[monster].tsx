@@ -90,6 +90,7 @@ const PageMonster: React.FC<Props> = props => {
 	return (
 		<Layout
 			noTitle
+			noindex={game.hidden}
 			title={name}
 			metatitle={t(
 				`${name} – ${shortGame} synthesis recipe`,

@@ -8,16 +8,19 @@ import { gameTitle } from '@/functions/games';
 const translatedMonsters = require('../json/monsterTranslations.json');
 const gameTranslatedMonsters: { [game: string]: StringObject } = {
 	DQM4: require('../json/DQM4MonsterTranslations.json'),
+	DQM4Pro: require('../json/DQM4MonsterTranslations.json'),
 };
 const translatedMoves: StringObject = require('../json/movesTranslations.json');
 const gameTranslatedMoves: { [game: string]: StringObject } = {
 	DQM4: require('../json/DQM4MovesTranslations.json'),
+	DQM4Pro: require('../json/DQM4MovesTranslations.json'),
 };
 const translatedSkills: StringObject = require('../json/skillsTranslations.json');
 const gameTranslatedSkills: { [game: string]: StringObject } = {
 	DQM1: require('../json/DQM1SkillsTranslations.json'),
 	DQM2: require('../json/DQM2SkillsTranslations.json'),
 	DQM4: require('../json/DQM4SkillsTranslations.json'),
+	DQM4Pro: require('../json/DQM4SkillsTranslations.json'),
 	DQMJ1: require('../json/DQMJ1SkillsTranslations.json'),
 	DQMJ2: require('../json/DQMJ2SkillsTranslations.json'),
 	DQMJ3: require('../json/DQMJ3SkillsTranslations.json'),
@@ -25,6 +28,7 @@ const gameTranslatedSkills: { [game: string]: StringObject } = {
 const translatedTraits: StringObject = require('../json/traitsTranslations.json');
 const gameTranslatedTraits: { [game: string]: StringObject } = {
 	DQM4: require('../json/DQM4TraitsTranslations.json'),
+	DQM4Pro: require('../json/DQM4TraitsTranslations.json'),
 };
 const translatedAreas: StringObject = require('../json/areasTranslations.json');
 

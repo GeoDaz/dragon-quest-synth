@@ -77,7 +77,7 @@ const hasAreas = game => {
 
 const games = Object.values(
 	JSON.parse(fs.readFileSync(path.join(JSON_DIR, 'games.json'), 'utf8'))
-).filter(game => game.available);
+).filter(game => game.available && !game.hidden);
 
 const pages = [
 	['/', 1, pageDate('index.tsx')],
