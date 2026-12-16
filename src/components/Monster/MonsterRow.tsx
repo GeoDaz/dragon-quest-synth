@@ -48,11 +48,11 @@ export const parseRecipe = (list: string[]): ParsedRecipe => {
 		?.split(' ')
 		.pop();
 	const tokens = list.filter(token => !isCondition(token));
-	const anyRank = !rank && tokens.some(token => token.includes('Family'));
+	const anyRank = !rank && tokens.some(token => token.match(/ Family$/));
 	const ranked = rankRule(list)?.families || [];
 	const parents = tokens.map(token => {
 		if (token == LOWER) return { lower: true };
-		if (!token.includes('Family')) return { name: token };
+		if (!token.match(/ Family$/)) return { name: token };
 		const family = token.replace(' Family', '');
 		return { family, rank: ranked.includes(family) ? rank : undefined };
 	});
@@ -72,29 +72,29 @@ export const Recipe = ({ list, child }: { list: string[]; child: string }) => {
 	const rule = rankRule(list);
 	const rankName = rank && (rank.length > 1 ? translateUI(rank) : rank);
 	const rules = [
-		...(rule
-			? [
-					translateUI(
-						RANK_RULES[
-							rule.bound == 'exact' && rule.families.length > 1
-								? 'shared'
-								: rule.bound
-						]
-					)
-						.replace(/\{rank\}/g, rule.rank)
-						.replace(
-							/\{family\}/g,
-							rule.families.map(family => translateUI(family)).join(', ')
-						),
-				]
-			: []),
-		...(plus
-			? [
-					translateUI(
-						'The synthesis must reach +{plus}: a single parent at +{plus} is enough.'
-					).replace(/\{plus\}/g, plus),
-				]
-			: []),
+		...(rule ?
+			[
+				translateUI(
+					RANK_RULES[
+						rule.bound == 'exact' && rule.families.length > 1 ?
+							'shared'
+						:	rule.bound
+					]
+				)
+					.replace(/\{rank\}/g, rule.rank)
+					.replace(
+						/\{family\}/g,
+						rule.families.map(family => translateUI(family)).join(', ')
+					),
+			]
+		:	[]),
+		...(plus ?
+			[
+				translateUI(
+					'The synthesis must reach +{plus}: a single parent at +{plus} is enough.'
+				).replace(/\{plus\}/g, plus),
+			]
+		:	[]),
 	];
 	const recipe = (
 		<div className={makeClassName('recipe', rules.length > 0 && 'ruled')}>
@@ -297,7 +297,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 					{/* </div> */}
 				</div>
 				{open &&
-					(hasDetails ? (
+					(hasDetails ?
 						<MonsterDetailsModal
 							monster={monster}
 							details={details[monster.name]}
@@ -307,15 +307,13 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 							open
 							handleClose={() => setOpen(false)}
 						/>
-					) : (
-						<MonsterImgModal
+					:	<MonsterImgModal
 							name={monster.name}
 							title={displayName}
 							href={game ? monsterPath(game, monster.name) : undefined}
 							open
 							handleClose={() => setOpen(false)}
-						/>
-					))}
+						/>)}
 			</td>
 			<td className="cell-family">
 				<div className="family-rank">
@@ -331,15 +329,13 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 			</td>
 			{hasSkills && (
 				<td className="cell-skill">
-					{skills.length ? (
+					{skills.length ?
 						skills.map(skill => (
 							<div key={skill}>
 								<Talent name={skill} />
 							</div>
 						))
-					) : (
-						<span className="cell-empty">&mdash;</span>
-					)}
+					:	<span className="cell-empty">&mdash;</span>}
 				</td>
 			)}
 			<td className="cell-synthesis">
@@ -368,7 +364,7 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 				)}
 			</td>
 			<td className="cell-rev-synthesis">
-				{monster.revSynthesis?.length > 0 ? (
+				{monster.revSynthesis?.length > 0 ?
 					<div className="into-tiles">
 						{monster.revSynthesis.map((name: string, i: number) => (
 							<AnchorLink
@@ -389,17 +385,13 @@ const MemoizedMonsterCells = memo(function MonsterCells({
 							</AnchorLink>
 						))}
 					</div>
-				) : (
-					<span className="cell-empty">&mdash;</span>
-				)}
+				:	<span className="cell-empty">&mdash;</span>}
 			</td>
 			{hasSpawns && (
 				<td className="cell-spawn">
-					{places?.length ? (
+					{places?.length ?
 						<SpawnList places={places} />
-					) : (
-						<span className="cell-empty">&mdash;</span>
-					)}
+					:	<span className="cell-empty">&mdash;</span>}
 				</td>
 			)}
 		</>
@@ -550,24 +542,22 @@ export const ParentChip = ({
 				<span className="sr-only">{family}</span>
 			</>
 		);
-		return linkedGame ? (
-			<Link
-				href={`/game/${linkedGame}#${hash}`}
-				className="parent-chip bare"
-				title={family}
-			>
-				{content}
-			</Link>
-		) : (
-			<AnchorLink
-				hash={hash}
-				className="parent-chip bare"
-				title={family}
-				onNavigate={onNavigate}
-			>
-				{content}
-			</AnchorLink>
-		);
+		return linkedGame ?
+				<Link
+					href={`/game/${linkedGame}#${hash}`}
+					className="parent-chip bare"
+					title={family}
+				>
+					{content}
+				</Link>
+			:	<AnchorLink
+					hash={hash}
+					className="parent-chip bare"
+					title={family}
+					onNavigate={onNavigate}
+				>
+					{content}
+				</AnchorLink>;
 	}
 
 	const name = parent.name as string;
@@ -578,24 +568,22 @@ export const ParentChip = ({
 			<span className="sr-only">{label}</span>
 		</>
 	);
-	return linkedGame ? (
-		<Link
-			href={monsterPath(linkedGame, name)}
-			className="parent-tile line-point pictured"
-			title={label}
-		>
-			{content}
-		</Link>
-	) : (
-		<AnchorLink
-			hash={name}
-			className="parent-tile line-point pictured"
-			title={label}
-			onNavigate={onNavigate}
-		>
-			{content}
-		</AnchorLink>
-	);
+	return linkedGame ?
+			<Link
+				href={monsterPath(linkedGame, name)}
+				className="parent-tile line-point pictured"
+				title={label}
+			>
+				{content}
+			</Link>
+		:	<AnchorLink
+				hash={name}
+				className="parent-tile line-point pictured"
+				title={label}
+				onNavigate={onNavigate}
+			>
+				{content}
+			</AnchorLink>;
 };
 
 export default MonsterRow;
